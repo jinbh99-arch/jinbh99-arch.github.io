@@ -71,7 +71,7 @@
   else bx.append(el('p','lv-rule',SN[subj]+(subj==='science'?'은':'는')+' 아직 항목마다 확인 문제가 1개라, 여러 번 풀어 올리는 단계는 문제를 늘린 뒤 시작해요.'));
   var row=el('div','lv-act');var sb=el('button','lv-share','레벨 카드 저장·공유');sb.type='button';sb.addEventListener('click',function(){shareLv(level(),row)});row.append(sb);
   if(r.hi>=cur*10+8&&cur<6&&items(cur+1).length){var nb=el('button','lv-next',(cur+1)+'학년 레벨 도전 →');nb.type='button';nb.addEventListener('click',function(){pick(cur+1,true)});row.append(nb)}
-  bx.append(row,el('p','lv-note','참고용 레벨이에요. AI가 만든 점검 질문(교사 검토 전) 결과로 계산하며 학교 성적이나 공식 평가가 아니에요. 기록은 이 휴대폰에만 저장돼요.'))}
+  bx.append(row,el('p','lv-note','참고용 레벨이에요. AI가 만든 점검 질문 결과로 계산하며 학교 성적이나 공식 평가가 아니에요. 기록은 이 휴대폰에만 저장돼요.'))}
 
  /* 개념 사다리 1.3판(v0.43, 다섯 과목): 학년이 높은 개념부터 낮은 개념 순서(위→아래), 출발점=가장 기초인 '몰라요', 앞뒤가 안 맞는 답 안내 */
  function ladder(it){var K=subj==='math'?window.URIAI_CONCEPTS:subj==='english'?window.URIAI_CONCEPTS_EN:((window.URIAI_CONCEPTS_BY||{})[subj]||null);if(!K)return null;var own=K.concepts.filter(function(x){return x.checks.indexOf(it.id)>=0});if(!own.length)return null;
@@ -95,7 +95,7 @@
    var row=el('div','ld-row');[['k','알아요'],['u','몰라요']].forEach(function(b){var bt=el('button','ld-btn ld-'+b[0],b[1]);bt.type='button';bt.setAttribute('aria-pressed',String(state['L:'+x.id]===b[0]));
     bt.addEventListener('click',function(){if(state['L:'+x.id]===b[0])delete state['L:'+x.id];else state['L:'+x.id]=b[0];save(cur);row.querySelectorAll('.ld-btn').forEach(function(z){z.setAttribute('aria-pressed',String(state['L:'+x.id]===z.dataset.v))});upd()});bt.dataset.v=b[0];row.append(bt)});
    li.append(ab,an,row);ol.append(li)});
-  d.append(ol,res,warn,el('p','ld-note',K.scope+' · 개념 나누기와 질문은 AI 예시(교사 검토 전)'));upd();return d}
+  d.append(ol,res,warn,el('p','ld-note',K.scope+' · 개념 나누기와 질문은 AI 예시'));upd();return d}
 
  /* 그림 설명(무엇을·왜) v3.0(2026-11-29): 받아내림/받아올림을 화살표로 "어디서 왔는지" 직접 연결해 보여줌(말풍선 텍스트 대신 그림 자체로). 프레임은 고정, 숫자(top/bottom)만 바꿔 다른 개념에도 재사용 가능 */
  var EV_CW=56,EV_GAP=14; /* 칸 너비·간격 px — 모바일 폭 제한 기준. ev-row CSS와 숫자를 맞춰야 화살표 위치가 맞음 */
@@ -221,7 +221,7 @@
   var w1=el('p','');w1.append(el('b','','무엇을 배우나요 · '),document.createTextNode(ex.what));
   var w2=el('p','');w2.append(el('b','','왜 배우나요 · '),document.createTextNode(ex.why));
   body.append(w1,w2);
-  d.append(body,el('p','ex-note','그림 설명은 더 가르쳐 보고 싶을 때만 펼쳐 보면 돼요. AI 예시(교사 검토 전)입니다.'));
+  d.append(body,el('p','ex-note','그림 설명은 더 가르쳐 보고 싶을 때만 펼쳐 보면 돼요. AI 예시입니다.'));
   return d}
  function sayBtn(s){if(subj!=='english'||!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined')return null;var m=s.match(/“[^”]*[A-Za-z][^”]*”/g);if(!m)return null;
   var txt=m.map(function(x){return x.slice(1,-1).replace(/\(\s*_+\s*\)/g,' blank ').replace(/\s_\s/g,' blank ')}).join('. ');
