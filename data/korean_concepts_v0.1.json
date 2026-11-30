@@ -1,0 +1,1048 @@
+{
+ "version": "0.1",
+ "built": "2026-11-06",
+ "subject": "korean",
+ "scope": "1~6학년 국어",
+ "note": "개념 이름·연결·이유·질문은 AI가 만든 것으로 교사 검토 전입니다. 단원은 점검 항목·연결 자료의 단원 이름을 따릅니다.",
+ "concepts": [
+  {
+   "id": "ck01",
+   "unit_key": "1-1 1. 글자를 만들어요",
+   "grade": 1,
+   "semester": 1,
+   "name": "자음과 모음 알기",
+   "ask": "ㄱ, ㄴ, ㅏ 가운데 모음은 무엇일까요?",
+   "answer": "ㅏ",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "ck02",
+   "unit_key": "1-1 1. 글자를 만들어요",
+   "grade": 1,
+   "semester": 1,
+   "name": "자음과 모음으로 글자 만들기",
+   "ask": "ㄴ과 ㅏ를 합치면 어떤 글자가 될까요?",
+   "answer": "나",
+   "calc_checked": false,
+   "checks": [
+    "k1-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck03",
+   "unit_key": "1-1 2. 받침이 있는 글자를 읽어요",
+   "grade": 1,
+   "semester": 1,
+   "name": "받침이 있는 글자",
+   "ask": "‘곰’의 받침은 무엇일까요?",
+   "answer": "ㅁ",
+   "calc_checked": false,
+   "checks": [
+    "k1-1",
+    "k1-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck04",
+   "unit_key": "1-1 2. 받침이 있는 글자를 읽어요",
+   "grade": 1,
+   "semester": 1,
+   "name": "받침이 뒤로 넘어가 소리 나는 낱말",
+   "ask": "‘옷이’는 어떻게 소리 날까요?",
+   "answer": "[오시]",
+   "calc_checked": false,
+   "checks": [
+    "k1-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck05",
+   "unit_key": "1-1 5. 반갑게 인사해요",
+   "grade": 1,
+   "semester": 1,
+   "name": "상황에 맞는 인사",
+   "ask": "아침에 웃어른을 만나면 어떻게 인사할까요?",
+   "answer": "안녕하세요?",
+   "calc_checked": false,
+   "checks": [
+    "k1-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck06",
+   "unit_key": "1-1 6. 또박또박 읽어요",
+   "grade": 1,
+   "semester": 1,
+   "name": "낱말 사이 띄어쓰기",
+   "ask": "‘나는학교에간다’를 바르게 띄어 쓰면 어떻게 될까요?",
+   "answer": "나는 학교에 간다",
+   "calc_checked": false,
+   "checks": [
+    "k1-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck07",
+   "unit_key": "1-2 6. 문장을 읽고 써요",
+   "grade": 1,
+   "semester": 2,
+   "name": "누가 + 무엇을 한다 문장",
+   "ask": "‘강아지가 뛴다’에서 ‘누가’는 무엇일까요?",
+   "answer": "강아지가",
+   "calc_checked": false,
+   "checks": [
+    "k1-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck08",
+   "unit_key": "1-2 6. 문장을 읽고 써요",
+   "grade": 1,
+   "semester": 2,
+   "name": "문장 부호(. ? !)",
+   "ask": "묻는 문장 끝에 쓰는 문장 부호는 무엇일까요?",
+   "answer": "?",
+   "calc_checked": false,
+   "checks": [
+    "k1-6",
+    "k2-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck09",
+   "unit_key": "1-2 3. 그림일기를 써요",
+   "grade": 1,
+   "semester": 2,
+   "name": "겪은 일 쓰기",
+   "ask": "그림일기에는 무엇을 쓸까요?",
+   "answer": "겪은 일과 생각·느낌",
+   "calc_checked": false,
+   "checks": [
+    "k1-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck10",
+   "unit_key": "1-2 7. 무엇이 중요할까요",
+   "grade": 1,
+   "semester": 2,
+   "name": "일이 일어난 차례",
+   "ask": "‘씨를 심었다. 물을 주었다. 싹이 났다.’에서 처음 일은 무엇일까요?",
+   "answer": "씨를 심었다",
+   "calc_checked": false,
+   "checks": [
+    "k1-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck11",
+   "unit_key": "2-1 3. 겪은 일을 나타내요",
+   "grade": 2,
+   "semester": 1,
+   "name": "차례를 나타내는 말",
+   "ask": "‘먼저’ 다음에 쓰는 차례 말은 무엇일까요?",
+   "answer": "그다음",
+   "calc_checked": false,
+   "checks": [
+    "k2-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck12",
+   "unit_key": "2-1 4. 분위기를 살려 읽어요",
+   "grade": 2,
+   "semester": 1,
+   "name": "소리와 쓰는 모양이 다른 낱말",
+   "ask": "[가치]라고 소리 나는 ‘함께’라는 뜻의 낱말을 써 볼까요?",
+   "answer": "같이",
+   "calc_checked": false,
+   "checks": [
+    "k2-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck13",
+   "unit_key": "2-1 5. 마음을 짐작해요",
+   "grade": 2,
+   "semester": 1,
+   "name": "말과 행동으로 마음 짐작하기",
+   "ask": "눈물을 뚝뚝 흘리는 인물의 마음은 어떨까요?",
+   "answer": "슬프다",
+   "calc_checked": false,
+   "checks": [
+    "k2-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck14",
+   "unit_key": "2-1 7. 마음을 담아서 말해요",
+   "grade": 2,
+   "semester": 1,
+   "name": "상대의 기분을 생각하는 말",
+   "ask": "넘어져 아파하는 친구에게 무엇이라고 말할까요?",
+   "answer": "괜찮아? 많이 아프겠다.",
+   "calc_checked": false,
+   "checks": [
+    "k2-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck15",
+   "unit_key": "2-2 1. 장면을 상상하며",
+   "grade": 2,
+   "semester": 2,
+   "name": "흉내 내는 말과 장면 떠올리기",
+   "ask": "‘눈이 펑펑 내린다’에서 ‘펑펑’은 무엇을 흉내 낸 말일까요?",
+   "answer": "눈이 많이 내리는 모양",
+   "calc_checked": false,
+   "checks": [
+    "k2-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck16",
+   "unit_key": "2-2 3. 내용을 살펴요",
+   "grade": 2,
+   "semester": 2,
+   "name": "무엇에 대한 글인지 찾기",
+   "ask": "‘기린은 목이 길다. 높은 잎을 먹는다.’는 무엇에 대한 글일까요?",
+   "answer": "기린",
+   "calc_checked": false,
+   "checks": [
+    "k2-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck17",
+   "unit_key": "2-2 4. 마음을 전해요",
+   "grade": 2,
+   "semester": 2,
+   "name": "마음을 전하는 짧은 글",
+   "ask": "마음을 전하는 쪽지에 들어갈 세 가지는 무엇일까요?",
+   "answer": "받는 사람, 전할 마음, 쓴 사람",
+   "calc_checked": false,
+   "checks": [
+    "k2-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck18",
+   "unit_key": "3-1 2. 분명하고 유창하게",
+   "grade": 3,
+   "semester": 1,
+   "name": "문장 부호에 맞춰 띄어 읽기",
+   "ask": "쉼표(,)가 있는 곳에서는 어떻게 읽을까요?",
+   "answer": "조금 쉬어 읽는다",
+   "calc_checked": false,
+   "checks": [
+    "k3-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck19",
+   "unit_key": "3-1 4. 중요한 내용을 찾아요",
+   "grade": 3,
+   "semester": 1,
+   "name": "중심 문장과 뒷받침 문장",
+   "ask": "문단 전체의 중심 내용을 담은 문장을 무엇이라고 할까요?",
+   "answer": "중심 문장",
+   "calc_checked": false,
+   "checks": [
+    "k3-2",
+    "k3-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck20",
+   "unit_key": "3-1 5. 인물에게 마음을 전해요",
+   "grade": 3,
+   "semester": 1,
+   "name": "높임 표현",
+   "ask": "‘밥’의 높임말은 무엇일까요?",
+   "answer": "진지",
+   "calc_checked": false,
+   "checks": [
+    "k3-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck21",
+   "unit_key": "3-1 6. 자신 있게 읽고 써요",
+   "grade": 3,
+   "semester": 1,
+   "name": "사실과 의견",
+   "ask": "‘여름이 가장 좋은 계절이다.’는 사실일까요, 의견일까요?",
+   "answer": "의견",
+   "calc_checked": false,
+   "checks": [
+    "k3-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck22",
+   "unit_key": "3-2 4. 서로 존중하며 대화해요",
+   "grade": 3,
+   "semester": 2,
+   "name": "존중하며 대화하기",
+   "ask": "친구와 의견이 다를 때 어떻게 말하면 좋을까요?",
+   "answer": "네 생각도 좋지만 나는 이렇게 생각해.",
+   "calc_checked": false,
+   "checks": [
+    "k3-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck23",
+   "unit_key": "3-2 5. 사전으로 여는 세상",
+   "grade": 3,
+   "semester": 2,
+   "name": "기본형으로 사전 찾기",
+   "ask": "‘먹었다’를 사전에서 찾으려면 어떤 말로 찾을까요?",
+   "answer": "먹다",
+   "calc_checked": false,
+   "checks": [
+    "k3-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck24",
+   "unit_key": "3-2 6. 감상과 표현의 즐거움",
+   "grade": 3,
+   "semester": 2,
+   "name": "한 문단 쓰기",
+   "ask": "새 문단을 시작할 때 첫 줄은 어떻게 쓸까요?",
+   "answer": "한 칸 들여 쓴다",
+   "calc_checked": false,
+   "checks": [
+    "k3-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck25",
+   "unit_key": "4-1 1. 깊이 있게 읽어요",
+   "grade": 4,
+   "semester": 1,
+   "name": "예상하며 읽기",
+   "ask": "책 제목과 표지 그림을 보고 무엇을 할 수 있을까요?",
+   "answer": "내용을 예상한다",
+   "calc_checked": false,
+   "checks": [
+    "k4-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck26",
+   "unit_key": "4-1 2. 서로 다른 의견",
+   "grade": 4,
+   "semester": 1,
+   "name": "의견과 까닭",
+   "ask": "의견을 말할 때 함께 말해야 할 것은 무엇일까요?",
+   "answer": "까닭",
+   "calc_checked": false,
+   "checks": [
+    "k4-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck27",
+   "unit_key": "4-1 3. 자세하게 살펴요",
+   "grade": 4,
+   "semester": 1,
+   "name": "순서와 결과가 드러나게 설명하기",
+   "ask": "순서를 나타내는 말 세 가지를 말해 볼까요?",
+   "answer": "먼저, 그다음, 마지막으로",
+   "calc_checked": false,
+   "checks": [
+    "k4-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck28",
+   "unit_key": "4-1 4. 뜻을 파악하며 읽어요",
+   "grade": 4,
+   "semester": 1,
+   "name": "문장의 짜임(누가 + 어찌하다)",
+   "ask": "‘새가 난다.’에서 ‘어찌하다’는 무엇일까요?",
+   "answer": "난다",
+   "calc_checked": false,
+   "checks": [
+    "k4-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck29",
+   "unit_key": "4-2 1. 비교하며 읽어요",
+   "grade": 4,
+   "semester": 2,
+   "name": "글의 종류와 목적 비교",
+   "ask": "동화와 백과사전 중 사실을 알려 주는 글은 무엇일까요?",
+   "answer": "백과사전",
+   "calc_checked": false,
+   "checks": [
+    "k4-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck30",
+   "unit_key": "4-2 2. 우리말 우리글",
+   "grade": 4,
+   "semester": 2,
+   "name": "중심 생각 찾아 간추리기",
+   "ask": "글의 중심 생각을 찾으려면 무엇을 모으면 될까요?",
+   "answer": "각 문단의 중심 문장",
+   "calc_checked": false,
+   "checks": [
+    "k4-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck31",
+   "unit_key": "4-2 3. 의견을 모아서",
+   "grade": 4,
+   "semester": 2,
+   "name": "토의 절차",
+   "ask": "토의에서 맨 먼저 정할 것은 무엇일까요?",
+   "answer": "토의 주제",
+   "calc_checked": false,
+   "checks": [
+    "k4-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck32",
+   "unit_key": "5-1 1. 짐작하며 대화해요",
+   "grade": 5,
+   "semester": 1,
+   "name": "말의 속뜻",
+   "ask": "창문을 보며 “와, 덥다.” 하는 친구의 속뜻은 무엇일까요?",
+   "answer": "창문을 열어 달라",
+   "calc_checked": false,
+   "checks": [
+    "k5-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck33",
+   "unit_key": "5-1 4. 대상을 설명해요",
+   "grade": 5,
+   "semester": 1,
+   "name": "설명 방법(비교·대조·예시)",
+   "ask": "예를 들어 설명하는 방법을 무엇이라고 할까요?",
+   "answer": "예시",
+   "calc_checked": false,
+   "checks": [
+    "k5-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck34",
+   "unit_key": "5-1 5. 의논하며 토의해요",
+   "grade": 5,
+   "semester": 1,
+   "name": "의견 조정하기",
+   "ask": "토의에서 의견이 반반으로 나뉘면 어떻게 할까요?",
+   "answer": "좋은 점을 비교하고 서로 양보해 조정한다",
+   "calc_checked": false,
+   "checks": [
+    "k5-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck35",
+   "unit_key": "5-1 6. 빗대어 표현해요",
+   "grade": 5,
+   "semester": 1,
+   "name": "비유 표현",
+   "ask": "‘호수 같은 눈’은 무엇을 무엇에 빗댄 표현일까요?",
+   "answer": "눈을 호수에",
+   "calc_checked": false,
+   "checks": [
+    "k5-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck36",
+   "unit_key": "5-2 2. 올바른 문장으로 글을 써요",
+   "grade": 5,
+   "semester": 2,
+   "name": "앞뒤가 어울리는 문장(호응)",
+   "ask": "‘결코’ 뒤에는 어떤 말이 어울릴까요?",
+   "answer": "~하지 않는다",
+   "calc_checked": false,
+   "checks": [
+    "k5-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck37",
+   "unit_key": "5-2 3. 추론하며 읽어요",
+   "grade": 5,
+   "semester": 2,
+   "name": "단서로 짐작하기(추론)",
+   "ask": "젖은 우산을 들고 들어온 친구를 보면 밖의 날씨는 어떨까요?",
+   "answer": "비가 온다",
+   "calc_checked": false,
+   "checks": [
+    "k5-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck38",
+   "unit_key": "5-2 4. 표준어와 방언을 알아봐요",
+   "grade": 5,
+   "semester": 2,
+   "name": "표준어와 지역말",
+   "ask": "여러 사람 앞에서 발표할 때는 무엇을 쓸까요?",
+   "answer": "표준어",
+   "calc_checked": false,
+   "checks": [
+    "k5-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck39",
+   "unit_key": "5-2 매체 단원 · 평가하며 이용해요",
+   "grade": 5,
+   "semester": 2,
+   "name": "정보가 믿을 만한지 따지기",
+   "ask": "인터넷 글에서 먼저 확인할 것은 무엇일까요?",
+   "answer": "글쓴이와 출처",
+   "calc_checked": false,
+   "checks": [
+    "k5-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck40",
+   "unit_key": "6-1 2. 바르게 고쳐 써요",
+   "grade": 6,
+   "semester": 1,
+   "name": "맞춤법과 고쳐 쓰기",
+   "ask": "‘오랜만에’와 ‘오랫만에’ 중 바른 것은 무엇일까요?",
+   "answer": "오랜만에",
+   "calc_checked": false,
+   "checks": [
+    "k6-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck41",
+   "unit_key": "6-1 3. 절차를 지키며 토론해요",
+   "grade": 6,
+   "semester": 1,
+   "name": "주장과 근거",
+   "ask": "주장을 뒷받침하는 내용을 무엇이라고 할까요?",
+   "answer": "근거",
+   "calc_checked": false,
+   "checks": [
+    "k6-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck42",
+   "unit_key": "6-1 4. 비판적으로 읽어요",
+   "grade": 6,
+   "semester": 1,
+   "name": "근거가 타당한지 판단하기",
+   "ask": "근거가 타당한지 볼 때 무엇을 따질까요?",
+   "answer": "주장과 관련 있고 믿을 만한지",
+   "calc_checked": false,
+   "checks": [
+    "k6-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck43",
+   "unit_key": "6-1 5. 관용 표현을 이해하고 생각을 표현해요",
+   "grade": 6,
+   "semester": 1,
+   "name": "관용 표현",
+   "ask": "‘발이 넓다’는 무슨 뜻일까요?",
+   "answer": "아는 사람이 많다",
+   "calc_checked": false,
+   "checks": [
+    "k6-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck44",
+   "unit_key": "6-2 1. 작가의 의도를 파악해요",
+   "grade": 6,
+   "semester": 2,
+   "name": "주제와 작가의 의도",
+   "ask": "이야기에서 작가가 전하려는 중심 생각을 무엇이라고 할까요?",
+   "answer": "주제",
+   "calc_checked": false,
+   "checks": [
+    "k6-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck45",
+   "unit_key": "6-2 2. 궁금한 점을 해결해요",
+   "grade": 6,
+   "semester": 2,
+   "name": "면담 준비와 질문",
+   "ask": "면담하기 전에 무엇을 준비할까요?",
+   "answer": "면담 목적과 질문",
+   "calc_checked": false,
+   "checks": [
+    "k6-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck46",
+   "unit_key": "6-2 4. 우리말의 아름다움을 느껴요",
+   "grade": 6,
+   "semester": 2,
+   "name": "고유어·한자어·외래어",
+   "ask": "‘하늘’은 고유어일까요, 한자어일까요?",
+   "answer": "고유어",
+   "calc_checked": false,
+   "checks": [
+    "k6-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck47",
+   "unit_key": "6-2 매체 단원 · 나를 돌아봐요",
+   "grade": 6,
+   "semester": 2,
+   "name": "매체 이용 습관 돌아보기",
+   "ask": "매체 이용 습관을 돌아볼 때 무엇을 기록할까요?",
+   "answer": "이용 시간과 까닭",
+   "calc_checked": false,
+   "checks": [
+    "k6-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "ck48",
+   "unit_key": "1-1 5. 반갑게 인사해요",
+   "grade": 1,
+   "semester": 1,
+   "name": "여러 가지 인사말 알기",
+   "ask": "고마울 때 하는 말은 무엇일까요?",
+   "answer": "고마워(고맙습니다)",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "ck49",
+   "unit_key": "1-2 7. 무엇이 중요할까요",
+   "grade": 1,
+   "semester": 2,
+   "name": "이야기에 나온 인물 말하기",
+   "ask": "‘토끼가 당근을 먹었어요.’에 나온 인물은 누구일까요?",
+   "answer": "토끼",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "ck50",
+   "unit_key": "1-2 3. 그림일기를 써요",
+   "grade": 1,
+   "semester": 2,
+   "name": "기분을 나타내는 말",
+   "ask": "선물을 받았을 때의 기분을 나타내는 말은 무엇일까요?",
+   "answer": "기쁘다",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  }
+ ],
+ "edges": [
+  {
+   "from": "ck01",
+   "to": "ck02",
+   "why": "자음·모음을 알아야 글자를 만들어요",
+   "by": "AI"
+  },
+  {
+   "from": "ck02",
+   "to": "ck03",
+   "why": "받침을 더해 글자를 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "ck03",
+   "to": "ck04",
+   "why": "받침 소리가 넘어가는 것을 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "ck03",
+   "to": "ck06",
+   "why": "글자를 읽어야 낱말 덩이로 읽어요",
+   "by": "AI"
+  },
+  {
+   "from": "ck06",
+   "to": "ck07",
+   "why": "낱말을 띄어야 문장을 써요",
+   "by": "AI"
+  },
+  {
+   "from": "ck07",
+   "to": "ck08",
+   "why": "문장 끝에 부호를 붙여요",
+   "by": "AI"
+  },
+  {
+   "from": "ck07",
+   "to": "ck09",
+   "why": "문장을 써야 겪은 일을 써요",
+   "by": "AI"
+  },
+  {
+   "from": "ck10",
+   "to": "ck11",
+   "why": "차례를 알아야 차례 말을 써요",
+   "by": "AI"
+  },
+  {
+   "from": "ck09",
+   "to": "ck11",
+   "why": "겪은 일을 차례대로 써요",
+   "by": "AI"
+  },
+  {
+   "from": "ck04",
+   "to": "ck12",
+   "why": "소리와 글자가 다른 낱말을 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "ck05",
+   "to": "ck14",
+   "why": "인사에서 마음을 담은 말로",
+   "by": "AI"
+  },
+  {
+   "from": "ck13",
+   "to": "ck14",
+   "why": "마음을 짐작해야 알맞게 말해요",
+   "by": "AI"
+  },
+  {
+   "from": "ck07",
+   "to": "ck15",
+   "why": "문장을 읽고 장면을 떠올려요",
+   "by": "AI"
+  },
+  {
+   "from": "ck10",
+   "to": "ck16",
+   "why": "중요한 일을 찾는 눈을 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "ck08",
+   "to": "ck17",
+   "why": "문장 부호로 마음을 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "ck09",
+   "to": "ck17",
+   "why": "겪은 일과 마음을 글로 써요",
+   "by": "AI"
+  },
+  {
+   "from": "ck06",
+   "to": "ck18",
+   "why": "띄어 읽기에서 유창하게 읽기로",
+   "by": "AI"
+  },
+  {
+   "from": "ck08",
+   "to": "ck18",
+   "why": "문장 부호에 맞춰 쉬어 읽어요",
+   "by": "AI"
+  },
+  {
+   "from": "ck16",
+   "to": "ck19",
+   "why": "무엇에 대한 글인지에서 중심 문장으로",
+   "by": "AI"
+  },
+  {
+   "from": "ck05",
+   "to": "ck20",
+   "why": "웃어른께 하는 인사에서 높임말로",
+   "by": "AI"
+  },
+  {
+   "from": "ck16",
+   "to": "ck21",
+   "why": "글 내용을 파악해야 사실과 의견을 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "ck14",
+   "to": "ck22",
+   "why": "상대를 생각하는 말을 대화로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "ck12",
+   "to": "ck23",
+   "why": "낱말의 모양을 살펴요",
+   "by": "AI"
+  },
+  {
+   "from": "ck19",
+   "to": "ck24",
+   "why": "중심 문장과 뒷받침 문장으로 문단을 써요",
+   "by": "AI"
+  },
+  {
+   "from": "ck15",
+   "to": "ck25",
+   "why": "장면 떠올리기에서 예상하기로",
+   "by": "AI"
+  },
+  {
+   "from": "ck21",
+   "to": "ck26",
+   "why": "의견을 알아야 까닭을 붙여요",
+   "by": "AI"
+  },
+  {
+   "from": "ck11",
+   "to": "ck27",
+   "why": "차례 말로 설명해요",
+   "by": "AI"
+  },
+  {
+   "from": "ck07",
+   "to": "ck28",
+   "why": "문장의 짜임을 알아봐요",
+   "by": "AI"
+  },
+  {
+   "from": "ck21",
+   "to": "ck29",
+   "why": "사실·의견에서 글의 종류로",
+   "by": "AI"
+  },
+  {
+   "from": "ck19",
+   "to": "ck30",
+   "why": "중심 문장을 모아 중심 생각을 찾아요",
+   "by": "AI"
+  },
+  {
+   "from": "ck22",
+   "to": "ck31",
+   "why": "존중하는 대화에서 토의로",
+   "by": "AI"
+  },
+  {
+   "from": "ck26",
+   "to": "ck31",
+   "why": "의견과 까닭을 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "ck13",
+   "to": "ck32",
+   "why": "마음 짐작에서 속뜻 짐작으로",
+   "by": "AI"
+  },
+  {
+   "from": "ck27",
+   "to": "ck33",
+   "why": "설명하는 방법을 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "ck31",
+   "to": "ck34",
+   "why": "토의에서 의견을 조정해요",
+   "by": "AI"
+  },
+  {
+   "from": "ck15",
+   "to": "ck35",
+   "why": "흉내 말 표현에서 빗댄 표현으로",
+   "by": "AI"
+  },
+  {
+   "from": "ck28",
+   "to": "ck36",
+   "why": "문장 짜임에서 호응으로",
+   "by": "AI"
+  },
+  {
+   "from": "ck25",
+   "to": "ck37",
+   "why": "예상하기에서 추론하기로",
+   "by": "AI"
+  },
+  {
+   "from": "ck32",
+   "to": "ck37",
+   "why": "단서로 짐작해요",
+   "by": "AI"
+  },
+  {
+   "from": "ck22",
+   "to": "ck38",
+   "why": "상황에 맞게 말해요",
+   "by": "AI"
+  },
+  {
+   "from": "ck29",
+   "to": "ck39",
+   "why": "글의 목적을 따져요",
+   "by": "AI"
+  },
+  {
+   "from": "ck21",
+   "to": "ck39",
+   "why": "사실과 의견을 가려요",
+   "by": "AI"
+  },
+  {
+   "from": "ck23",
+   "to": "ck40",
+   "why": "낱말의 기본 모양을 알아야 바르게 써요",
+   "by": "AI"
+  },
+  {
+   "from": "ck36",
+   "to": "ck40",
+   "why": "바른 문장으로 고쳐 써요",
+   "by": "AI"
+  },
+  {
+   "from": "ck26",
+   "to": "ck41",
+   "why": "의견과 까닭에서 주장과 근거로",
+   "by": "AI"
+  },
+  {
+   "from": "ck41",
+   "to": "ck42",
+   "why": "근거를 따져 봐요",
+   "by": "AI"
+  },
+  {
+   "from": "ck39",
+   "to": "ck42",
+   "why": "믿을 만한지 따져 봐요",
+   "by": "AI"
+  },
+  {
+   "from": "ck35",
+   "to": "ck43",
+   "why": "빗댄 표현에서 관용 표현으로",
+   "by": "AI"
+  },
+  {
+   "from": "ck30",
+   "to": "ck44",
+   "why": "중심 생각에서 주제로",
+   "by": "AI"
+  },
+  {
+   "from": "ck37",
+   "to": "ck44",
+   "why": "숨은 뜻을 짐작해요",
+   "by": "AI"
+  },
+  {
+   "from": "ck22",
+   "to": "ck45",
+   "why": "예의 있게 묻고 들어요",
+   "by": "AI"
+  },
+  {
+   "from": "ck23",
+   "to": "ck46",
+   "why": "낱말 공부를 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "ck38",
+   "to": "ck46",
+   "why": "우리말의 갈래를 알아봐요",
+   "by": "AI"
+  },
+  {
+   "from": "ck39",
+   "to": "ck47",
+   "why": "매체를 따져 보는 눈으로 나를 돌아봐요",
+   "by": "AI"
+  },
+  {
+   "from": "ck48",
+   "to": "ck05",
+   "why": "인사말을 알아야 상황에 맞게 인사해요",
+   "by": "AI"
+  },
+  {
+   "from": "ck49",
+   "to": "ck10",
+   "why": "인물과 일을 알아야 차례를 말해요",
+   "by": "AI"
+  },
+  {
+   "from": "ck50",
+   "to": "ck13",
+   "why": "기분을 나타내는 말을 알아야 마음을 짐작해요",
+   "by": "AI"
+  }
+ ]
+}

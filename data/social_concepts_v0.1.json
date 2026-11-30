@@ -1,0 +1,770 @@
+{
+ "version": "0.1",
+ "built": "2026-11-06",
+ "subject": "social",
+ "scope": "3~6학년 사회",
+ "note": "개념 이름·연결·이유·질문은 AI가 만든 것으로 교사 검토 전입니다. 단원은 점검 항목·연결 자료의 단원 이름을 따릅니다.",
+ "concepts": [
+  {
+   "id": "cc01",
+   "unit_key": "3-1 우리가 사는 곳",
+   "grade": 3,
+   "semester": 1,
+   "name": "우리 동네의 여러 장소",
+   "ask": "우리 동네에서 책을 빌릴 수 있는 곳은 어디일까요?",
+   "answer": "도서관",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cc02",
+   "unit_key": "3-1 우리가 사는 곳",
+   "grade": 3,
+   "semester": 1,
+   "name": "그림지도로 나타내기",
+   "ask": "그림지도에 학교를 나타낼 때 무엇을 쓰면 좋을까요?",
+   "answer": "알아보기 쉬운 그림이나 기호",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cc03",
+   "unit_key": "3-1 우리가 사는 곳",
+   "grade": 3,
+   "semester": 1,
+   "name": "동네 문제를 함께 해결하기",
+   "ask": "놀이터가 더러우면 어떻게 하면 좋을까요?",
+   "answer": "함께 치우고 관리하는 곳에 알린다",
+   "calc_checked": false,
+   "checks": [
+    "c3-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc04",
+   "unit_key": "3-1 일상에서 만나는 과거",
+   "grade": 3,
+   "semester": 1,
+   "name": "옛 물건·자료로 과거 알기",
+   "ask": "할머니의 옛 사진으로 알 수 있는 것은 무엇일까요?",
+   "answer": "옛날 생활 모습",
+   "calc_checked": false,
+   "checks": [
+    "c3-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc05",
+   "unit_key": "3-2 옛날과 오늘날의 생활 모습",
+   "grade": 3,
+   "semester": 2,
+   "name": "교통·통신의 변화",
+   "ask": "옛날 소식을 전하던 봉수는 무엇을 이용했을까요?",
+   "answer": "불과 연기",
+   "calc_checked": false,
+   "checks": [
+    "c3-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc06",
+   "unit_key": "3-2 사회 변화와 다양한 문화",
+   "grade": 3,
+   "semester": 2,
+   "name": "문화의 다양성과 존중",
+   "ask": "다른 나라 친구의 음식을 보면 어떻게 말하면 좋을까요?",
+   "answer": "궁금해하며 존중하는 말",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cc07",
+   "unit_key": "3-2 사회 변화와 다양한 문화",
+   "grade": 3,
+   "semester": 2,
+   "name": "편견과 차별",
+   "ask": "“남자는 울면 안 돼.”는 어떤 말일까요?",
+   "answer": "편견이 담긴 말",
+   "calc_checked": false,
+   "checks": [
+    "c3-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc08",
+   "unit_key": "4-1 지도로 만나는 우리 지역",
+   "grade": 4,
+   "semester": 1,
+   "name": "방위",
+   "ask": "방위표가 없는 지도에서 위쪽은 어느 방향일까요?",
+   "answer": "북쪽",
+   "calc_checked": false,
+   "checks": [
+    "c4-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc09",
+   "unit_key": "4-1 지도로 만나는 우리 지역",
+   "grade": 4,
+   "semester": 1,
+   "name": "기호와 범례",
+   "ask": "지도 기호의 뜻을 모아 둔 곳은 무엇일까요?",
+   "answer": "범례",
+   "calc_checked": false,
+   "checks": [
+    "c4-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc10",
+   "unit_key": "4-1 지도로 만나는 우리 지역",
+   "grade": 4,
+   "semester": 1,
+   "name": "축척과 등고선",
+   "ask": "실제 거리를 지도에 얼마나 줄였는지 나타낸 것은 무엇일까요?",
+   "answer": "축척",
+   "calc_checked": false,
+   "checks": [
+    "c4-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc11",
+   "unit_key": "4-1 우리 지역의 국가유산",
+   "grade": 4,
+   "semester": 1,
+   "name": "국가유산의 뜻과 보존",
+   "ask": "조상이 남긴 소중한 유산을 지키는 방법을 하나 말해 볼까요?",
+   "answer": "낙서하지 않고 관람 규칙을 지킨다",
+   "calc_checked": false,
+   "checks": [
+    "c4-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc12",
+   "unit_key": "4-1 경제활동과 지역 간 교류",
+   "grade": 4,
+   "semester": 1,
+   "name": "합리적 선택",
+   "ask": "돈이 모자랄 때 무엇을 먼저 따져 골라야 할까요?",
+   "answer": "꼭 필요한 정도와 값",
+   "calc_checked": false,
+   "checks": [
+    "c4-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc13",
+   "unit_key": "4-1 경제활동과 지역 간 교류",
+   "grade": 4,
+   "semester": 1,
+   "name": "생산·소비와 지역 간 교류",
+   "ask": "지역끼리 필요한 물건을 주고받는 것을 무엇이라고 할까요?",
+   "answer": "교류",
+   "calc_checked": false,
+   "checks": [
+    "c4-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc14",
+   "unit_key": "4-2 민주주의와 자치",
+   "grade": 4,
+   "semester": 2,
+   "name": "민주적으로 정하기(대화·다수결)",
+   "ask": "의견이 하나로 모이지 않을 때 쓰는 방법은 무엇일까요?",
+   "answer": "다수결(적은 쪽 의견도 존중)",
+   "calc_checked": false,
+   "checks": [
+    "c4-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc15",
+   "unit_key": "4-2 민주주의와 자치",
+   "grade": 4,
+   "semester": 2,
+   "name": "지방 자치",
+   "ask": "지역의 일을 주민이 스스로 결정하는 것을 무엇이라고 할까요?",
+   "answer": "지방 자치",
+   "calc_checked": false,
+   "checks": [
+    "c4-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc16",
+   "unit_key": "4-2 지역문제를 해결하고 지역을 알리는 노력",
+   "grade": 4,
+   "semester": 2,
+   "name": "문제 해결 순서",
+   "ask": "문제를 해결할 때 맨 먼저 할 일은 무엇일까요?",
+   "answer": "무슨 문제인지 확인하기",
+   "calc_checked": false,
+   "checks": [
+    "c4-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc17",
+   "unit_key": "4-2 다양한 환경과 삶의 모습",
+   "grade": 4,
+   "semester": 2,
+   "name": "촌락과 도시",
+   "ask": "사람이 많이 모여 살고 상업이 발달한 곳은 어디일까요?",
+   "answer": "도시",
+   "calc_checked": false,
+   "checks": [
+    "c4-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc18",
+   "unit_key": "5-1 우리나라 국토여행",
+   "grade": 5,
+   "semester": 1,
+   "name": "우리 국토의 위치와 영역",
+   "ask": "세 면이 바다로 둘러싸인 땅을 무엇이라고 할까요?",
+   "answer": "반도",
+   "calc_checked": false,
+   "checks": [
+    "c5-1",
+    "c5-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc19",
+   "unit_key": "5-1 우리나라 국토여행",
+   "grade": 5,
+   "semester": 1,
+   "name": "독도",
+   "ask": "독도는 어느 바다에 있을까요?",
+   "answer": "동해",
+   "calc_checked": false,
+   "checks": [
+    "c5-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc20",
+   "unit_key": "5-1 우리나라 국토여행",
+   "grade": 5,
+   "semester": 1,
+   "name": "우리나라 지형(동쪽이 높음)",
+   "ask": "우리나라는 동쪽과 서쪽 중 어느 쪽이 더 높을까요?",
+   "answer": "동쪽",
+   "calc_checked": false,
+   "checks": [
+    "c5-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc21",
+   "unit_key": "5-1 우리나라 지리탐구",
+   "grade": 5,
+   "semester": 1,
+   "name": "계절별 기후",
+   "ask": "우리나라 여름 날씨의 특징은 무엇일까요?",
+   "answer": "덥고 비가 많다",
+   "calc_checked": false,
+   "checks": [
+    "c5-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc22",
+   "unit_key": "5-1 법과 인권의 보장",
+   "grade": 5,
+   "semester": 1,
+   "name": "인권",
+   "ask": "모든 사람이 사람답게 살 권리를 무엇이라고 할까요?",
+   "answer": "인권",
+   "calc_checked": false,
+   "checks": [
+    "c5-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc23",
+   "unit_key": "5-1 법과 인권의 보장",
+   "grade": 5,
+   "semester": 1,
+   "name": "법의 역할",
+   "ask": "법은 무엇을 지켜 줄까요?",
+   "answer": "사회 질서와 사람들의 권리",
+   "calc_checked": false,
+   "checks": [
+    "c5-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc24",
+   "unit_key": "5-2 유적과 유물로 살펴본 옛 사람들의 생활",
+   "grade": 5,
+   "semester": 2,
+   "name": "선사 시대의 생활",
+   "ask": "선사 시대 사람들이 처음 도구로 많이 쓴 재료는 무엇일까요?",
+   "answer": "돌",
+   "calc_checked": false,
+   "checks": [
+    "c5-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc25",
+   "unit_key": "5-2 달라지는 시대, 변화하는 생활 모습",
+   "grade": 5,
+   "semester": 2,
+   "name": "조선과 유교",
+   "ask": "조선 시대에 중심이 된 가르침은 무엇일까요?",
+   "answer": "유교",
+   "calc_checked": false,
+   "checks": [
+    "c5-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc26",
+   "unit_key": "5-2 식민 통치와 저항, 전쟁이 바꾼 사회와 생활",
+   "grade": 5,
+   "semester": 2,
+   "name": "독립운동과 광복",
+   "ask": "1919년에 일어난 독립 만세 운동은 무엇일까요?",
+   "answer": "3·1 운동",
+   "calc_checked": false,
+   "checks": [
+    "c5-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc27",
+   "unit_key": "6-1 평화 통일을 위한 노력, 민주화와 산업화",
+   "grade": 6,
+   "semester": 1,
+   "name": "분단과 통일 노력",
+   "ask": "남북 분단으로 생긴 어려움을 하나 말해 볼까요?",
+   "answer": "헤어진 가족이 만나기 어렵다",
+   "calc_checked": false,
+   "checks": [
+    "c6-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc28",
+   "unit_key": "6-1 민주주의와 시민 참여",
+   "grade": 6,
+   "semester": 1,
+   "name": "선거와 국민 주권",
+   "ask": "국민이 대표를 직접 뽑는 일을 무엇이라고 할까요?",
+   "answer": "선거",
+   "calc_checked": false,
+   "checks": [
+    "c6-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc29",
+   "unit_key": "6-1 민주주의와 시민 참여",
+   "grade": 6,
+   "semester": 1,
+   "name": "국회·행정부·법원",
+   "ask": "법을 만드는 국가 기관은 어디일까요?",
+   "answer": "국회",
+   "calc_checked": false,
+   "checks": [
+    "c6-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc30",
+   "unit_key": "6-1 지구, 대륙 그리고 국가들",
+   "grade": 6,
+   "semester": 1,
+   "name": "대륙과 대양",
+   "ask": "세계에서 가장 넓은 바다는 무엇일까요?",
+   "answer": "태평양",
+   "calc_checked": false,
+   "checks": [
+    "c6-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc31",
+   "unit_key": "6-2 세계의 자연환경",
+   "grade": 6,
+   "semester": 2,
+   "name": "기후에 따른 생활",
+   "ask": "일 년 내내 더운 곳 사람들은 어떤 옷을 입을까요?",
+   "answer": "얇고 시원한 옷",
+   "calc_checked": false,
+   "checks": [
+    "c6-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc32",
+   "unit_key": "6-2 시장경제와 국가 간 거래",
+   "grade": 6,
+   "semester": 2,
+   "name": "가계와 기업",
+   "ask": "물건을 만들어 파는 곳을 무엇이라고 할까요?",
+   "answer": "기업",
+   "calc_checked": false,
+   "checks": [
+    "c6-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc33",
+   "unit_key": "6-2 시장경제와 국가 간 거래",
+   "grade": 6,
+   "semester": 2,
+   "name": "무역(수출과 수입)",
+   "ask": "다른 나라에 물건을 파는 것을 무엇이라고 할까요?",
+   "answer": "수출",
+   "calc_checked": false,
+   "checks": [
+    "c6-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc34",
+   "unit_key": "6-2 지구촌 사람들",
+   "grade": 6,
+   "semester": 2,
+   "name": "지구촌 문제와 협력",
+   "ask": "지구 전체가 함께 겪는 환경 문제를 하나 말해 볼까요?",
+   "answer": "지구 온난화",
+   "calc_checked": false,
+   "checks": [
+    "c6-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cc35",
+   "unit_key": "3-1 일상에서 만나는 과거",
+   "grade": 3,
+   "semester": 1,
+   "name": "과거와 현재 구별하기",
+   "ask": "할머니가 어렸을 때는 과거일까요, 현재일까요?",
+   "answer": "과거",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cc36",
+   "unit_key": "4-1 경제활동과 지역 간 교류",
+   "grade": 4,
+   "semester": 1,
+   "name": "희소성(원하는 것은 많고 돈은 한정)",
+   "ask": "갖고 싶은 것은 많은데 쓸 수 있는 돈이 모자란 것을 무엇이라고 할까요?",
+   "answer": "희소성",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  }
+ ],
+ "edges": [
+  {
+   "from": "cc01",
+   "to": "cc02",
+   "why": "장소를 알아야 지도로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "cc01",
+   "to": "cc03",
+   "why": "동네를 알아야 문제를 찾아요",
+   "by": "AI"
+  },
+  {
+   "from": "cc04",
+   "to": "cc05",
+   "why": "옛 자료로 옛날과 오늘을 비교해요",
+   "by": "AI"
+  },
+  {
+   "from": "cc06",
+   "to": "cc07",
+   "why": "다양성을 알아야 편견을 알아봐요",
+   "by": "AI"
+  },
+  {
+   "from": "cc02",
+   "to": "cc08",
+   "why": "그림지도에서 방위로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc02",
+   "to": "cc09",
+   "why": "그림 표시에서 기호로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc08",
+   "to": "cc10",
+   "why": "지도 읽기를 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc09",
+   "to": "cc10",
+   "why": "지도 읽기를 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc04",
+   "to": "cc11",
+   "why": "옛 물건에서 국가유산으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc12",
+   "to": "cc13",
+   "why": "필요한 것을 얻으려는 선택이 교류로 이어져요",
+   "by": "AI"
+  },
+  {
+   "from": "cc03",
+   "to": "cc14",
+   "why": "함께 해결한 경험에서 민주적 결정으로",
+   "by": "AI"
+  },
+  {
+   "from": "cc14",
+   "to": "cc15",
+   "why": "함께 정하는 방법을 지역으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc03",
+   "to": "cc16",
+   "why": "동네 문제에서 지역 문제로",
+   "by": "AI"
+  },
+  {
+   "from": "cc14",
+   "to": "cc16",
+   "why": "함께 정하는 방법을 써요",
+   "by": "AI"
+  },
+  {
+   "from": "cc01",
+   "to": "cc17",
+   "why": "우리 동네에서 여러 지역 환경으로",
+   "by": "AI"
+  },
+  {
+   "from": "cc13",
+   "to": "cc17",
+   "why": "지역마다 하는 일이 달라요",
+   "by": "AI"
+  },
+  {
+   "from": "cc10",
+   "to": "cc18",
+   "why": "지도를 읽어야 국토의 위치를 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "cc18",
+   "to": "cc19",
+   "why": "국토의 영역을 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "cc18",
+   "to": "cc20",
+   "why": "국토의 모습을 살펴요",
+   "by": "AI"
+  },
+  {
+   "from": "cc10",
+   "to": "cc20",
+   "why": "등고선으로 높낮이를 봐요",
+   "by": "AI"
+  },
+  {
+   "from": "cc18",
+   "to": "cc21",
+   "why": "위치에 따라 기후가 정해져요",
+   "by": "AI"
+  },
+  {
+   "from": "cc07",
+   "to": "cc22",
+   "why": "편견·차별을 알아야 인권을 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cc22",
+   "to": "cc23",
+   "why": "법은 인권을 지켜 줘요",
+   "by": "AI"
+  },
+  {
+   "from": "cc14",
+   "to": "cc23",
+   "why": "함께 정한 규칙에서 법으로",
+   "by": "AI"
+  },
+  {
+   "from": "cc04",
+   "to": "cc24",
+   "why": "유물로 옛 생활을 짐작해요",
+   "by": "AI"
+  },
+  {
+   "from": "cc11",
+   "to": "cc24",
+   "why": "유적·유물도 국가유산이에요",
+   "by": "AI"
+  },
+  {
+   "from": "cc24",
+   "to": "cc25",
+   "why": "시대 순서를 따라가요",
+   "by": "AI"
+  },
+  {
+   "from": "cc25",
+   "to": "cc26",
+   "why": "시대 순서를 따라가요",
+   "by": "AI"
+  },
+  {
+   "from": "cc26",
+   "to": "cc27",
+   "why": "광복과 전쟁 뒤 분단으로 이어져요",
+   "by": "AI"
+  },
+  {
+   "from": "cc23",
+   "to": "cc28",
+   "why": "법과 권리에서 국민 주권으로",
+   "by": "AI"
+  },
+  {
+   "from": "cc14",
+   "to": "cc28",
+   "why": "다수결과 대표 뽑기를 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc28",
+   "to": "cc29",
+   "why": "국민이 뽑은 대표가 나랏일을 해요",
+   "by": "AI"
+  },
+  {
+   "from": "cc23",
+   "to": "cc29",
+   "why": "법을 만드는 곳을 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "cc18",
+   "to": "cc30",
+   "why": "우리 국토에서 세계로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc10",
+   "to": "cc30",
+   "why": "지도 읽기를 지구본으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc21",
+   "to": "cc31",
+   "why": "우리 기후에서 세계 기후로",
+   "by": "AI"
+  },
+  {
+   "from": "cc30",
+   "to": "cc31",
+   "why": "대륙별 자연환경을 살펴요",
+   "by": "AI"
+  },
+  {
+   "from": "cc12",
+   "to": "cc32",
+   "why": "합리적 선택에서 가계·기업으로",
+   "by": "AI"
+  },
+  {
+   "from": "cc13",
+   "to": "cc33",
+   "why": "지역 교류에서 나라 간 교류로",
+   "by": "AI"
+  },
+  {
+   "from": "cc32",
+   "to": "cc33",
+   "why": "시장에서 나라 밖 거래로",
+   "by": "AI"
+  },
+  {
+   "from": "cc31",
+   "to": "cc34",
+   "why": "세계 환경 문제로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cc33",
+   "to": "cc34",
+   "why": "나라끼리 서로 얽혀 있어요",
+   "by": "AI"
+  },
+  {
+   "from": "cc35",
+   "to": "cc04",
+   "why": "과거와 현재를 구별해야 옛 자료를 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cc36",
+   "to": "cc12",
+   "why": "돈이 한정되어 있어서 골라야 해요",
+   "by": "AI"
+  }
+ ]
+}

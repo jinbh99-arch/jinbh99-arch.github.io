@@ -1,0 +1,3037 @@
+{
+ "version": "0.3",
+ "built": "2026-11-06",
+ "subject": "math",
+ "scope": "1~6학년 수학 전체(수와 연산·도형과 측정·자료와 가능성·변화와 관계)",
+ "note": "개념 이름·연결·이유·질문은 AI가 만든 것으로 교사 검토 전입니다. 계산 답은 코드로 확인했습니다. 단원(노드)은 수학 연결 자료 v1.0(경기도교육청 연결표 기준)을 따릅니다.",
+ "concepts": [
+  {
+   "id": "c01",
+   "unit": "m11-1",
+   "unit_key": "1-1 9까지의 수",
+   "grade": 1,
+   "semester": 1,
+   "name": "1~9를 세고 읽고 쓰기",
+   "ask": "●●●●●●● 는 몇 개일까요?",
+   "answer": "7",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c02",
+   "unit": "m11-1",
+   "unit_key": "1-1 9까지의 수",
+   "grade": 1,
+   "semester": 1,
+   "name": "0의 뜻",
+   "ask": "접시에 사과가 하나도 없으면 몇 개라고 할까요?",
+   "answer": "0",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c03",
+   "unit": "m11-1",
+   "unit_key": "1-1 9까지의 수",
+   "grade": 1,
+   "semester": 1,
+   "name": "9까지 수의 순서(하나 더, 하나 덜)",
+   "ask": "6보다 1 큰 수는 얼마일까요?",
+   "answer": "7",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c04",
+   "unit": "m11-3",
+   "unit_key": "1-1 덧셈과 뺄셈",
+   "grade": 1,
+   "semester": 1,
+   "name": "9까지 모으기·가르기",
+   "ask": "5는 2와 몇으로 가를 수 있을까요?",
+   "answer": "3",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c05",
+   "unit": "m11-3",
+   "unit_key": "1-1 덧셈과 뺄셈",
+   "grade": 1,
+   "semester": 1,
+   "name": "한 자리 수 덧셈(합 9까지)",
+   "ask": "3 + 4는 얼마일까요?",
+   "answer": "7",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c06",
+   "unit": "m11-3",
+   "unit_key": "1-1 덧셈과 뺄셈",
+   "grade": 1,
+   "semester": 1,
+   "name": "한 자리 수 뺄셈",
+   "ask": "8 − 5는 얼마일까요?",
+   "answer": "3",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c07",
+   "unit": "m11-5",
+   "unit_key": "1-1 50까지의 수",
+   "grade": 1,
+   "semester": 1,
+   "name": "10개씩 묶음과 낱개",
+   "ask": "10개씩 묶음 3개와 낱개 4개는 몇 개일까요?",
+   "answer": "34",
+   "calc_checked": true,
+   "checks": [
+    "m1-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c08",
+   "unit": "m11-5",
+   "unit_key": "1-1 50까지의 수",
+   "grade": 1,
+   "semester": 1,
+   "name": "50까지 수의 순서와 크기",
+   "ask": "37과 41 중 더 큰 수는 무엇일까요?",
+   "answer": "41",
+   "calc_checked": true,
+   "checks": [
+    "m1-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c09",
+   "unit": "m12-1",
+   "unit_key": "1-2 100까지의 수",
+   "grade": 1,
+   "semester": 2,
+   "name": "100까지 수의 자릿값",
+   "ask": "86에서 숫자 8은 얼마를 나타낼까요?",
+   "answer": "80",
+   "calc_checked": true,
+   "checks": [
+    "m1-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c10",
+   "unit": "m12-1",
+   "unit_key": "1-2 100까지의 수",
+   "grade": 1,
+   "semester": 2,
+   "name": "뛰어 세기·짝수와 홀수",
+   "ask": "2씩 뛰어 세면 2, 4, 6 다음은 무엇일까요?",
+   "answer": "8",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c11",
+   "unit": "m12-2",
+   "unit_key": "1-2 덧셈과 뺄셈(1)",
+   "grade": 1,
+   "semester": 2,
+   "name": "받아올림 없는 두 자리 수 덧셈",
+   "ask": "32 + 15는 얼마일까요?",
+   "answer": "47",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c12",
+   "unit": "m12-2",
+   "unit_key": "1-2 덧셈과 뺄셈(1)",
+   "grade": 1,
+   "semester": 2,
+   "name": "받아내림 없는 두 자리 수 뺄셈",
+   "ask": "58 − 23은 얼마일까요?",
+   "answer": "35",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c13",
+   "unit": "m12-4",
+   "unit_key": "1-2 덧셈과 뺄셈(2)",
+   "grade": 1,
+   "semester": 2,
+   "name": "10이 되는 두 수",
+   "ask": "7 + □ = 10에서 □는 얼마일까요?",
+   "answer": "3",
+   "calc_checked": true,
+   "checks": [
+    "m1-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c14",
+   "unit": "m12-4",
+   "unit_key": "1-2 덧셈과 뺄셈(2)",
+   "grade": 1,
+   "semester": 2,
+   "name": "10에서 빼기",
+   "ask": "10 − 6은 얼마일까요?",
+   "answer": "4",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c15",
+   "unit": "m12-4",
+   "unit_key": "1-2 덧셈과 뺄셈(2)",
+   "grade": 1,
+   "semester": 2,
+   "name": "10을 만들어 더하기(받아올림 한 자리)",
+   "ask": "8 + 5는 얼마일까요?",
+   "answer": "13",
+   "calc_checked": true,
+   "checks": [
+    "m1-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c16",
+   "unit": "m12-6",
+   "unit_key": "1-2 덧셈과 뺄셈(3)",
+   "grade": 1,
+   "semester": 2,
+   "name": "받아내림 있는 (십몇) − (몇)",
+   "ask": "13 − 7은 얼마일까요?",
+   "answer": "6",
+   "calc_checked": true,
+   "checks": [
+    "m1-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c17",
+   "unit": "m12-6",
+   "unit_key": "1-2 덧셈과 뺄셈(3)",
+   "grade": 1,
+   "semester": 2,
+   "name": "세 수의 덧셈과 뺄셈",
+   "ask": "4 + 6 + 3은 얼마일까요?",
+   "answer": "13",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c18",
+   "unit": "m21-1",
+   "unit_key": "2-1 세 자리 수",
+   "grade": 2,
+   "semester": 1,
+   "name": "세 자리 수의 자릿값",
+   "ask": "100이 3개, 10이 4개, 1이 5개이면 얼마일까요?",
+   "answer": "345",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c19",
+   "unit": "m21-1",
+   "unit_key": "2-1 세 자리 수",
+   "grade": 2,
+   "semester": 1,
+   "name": "세 자리 수의 크기 비교",
+   "ask": "527과 572 중 더 큰 수는 무엇일까요?",
+   "answer": "572",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c20",
+   "unit": "m21-3",
+   "unit_key": "2-1 덧셈과 뺄셈",
+   "grade": 2,
+   "semester": 1,
+   "name": "받아올림 있는 두 자리 수 덧셈",
+   "ask": "38 + 47은 얼마일까요?",
+   "answer": "85",
+   "calc_checked": true,
+   "checks": [
+    "m2-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c21",
+   "unit": "m21-3",
+   "unit_key": "2-1 덧셈과 뺄셈",
+   "grade": 2,
+   "semester": 1,
+   "name": "받아내림 있는 두 자리 수 뺄셈",
+   "ask": "62 − 28은 얼마일까요?",
+   "answer": "34",
+   "calc_checked": true,
+   "checks": [
+    "m2-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c22",
+   "unit": "m21-3",
+   "unit_key": "2-1 덧셈과 뺄셈",
+   "grade": 2,
+   "semester": 1,
+   "name": "덧셈과 뺄셈의 관계(□ 구하기)",
+   "ask": "□ + 25 = 61에서 □는 얼마일까요?",
+   "answer": "36",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c23",
+   "unit": "m21-6",
+   "unit_key": "2-1 곱셈",
+   "grade": 2,
+   "semester": 1,
+   "name": "묶어 세기(몇씩 몇 묶음)",
+   "ask": "3개씩 4묶음은 모두 몇 개일까요?",
+   "answer": "12",
+   "calc_checked": true,
+   "checks": [
+    "m2-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c24",
+   "unit": "m21-6",
+   "unit_key": "2-1 곱셈",
+   "grade": 2,
+   "semester": 1,
+   "name": "곱셈의 뜻(같은 수를 여러 번 더하기)",
+   "ask": "4 + 4 + 4를 곱셈식으로 나타내면 무엇일까요?",
+   "answer": "4 × 3",
+   "calc_checked": false,
+   "checks": [
+    "m2-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c25",
+   "unit": "m22-1",
+   "unit_key": "2-2 네 자리 수",
+   "grade": 2,
+   "semester": 2,
+   "name": "네 자리 수의 자릿값",
+   "ask": "1000이 2개, 10이 5개, 1이 3개이면 얼마일까요?",
+   "answer": "2053",
+   "calc_checked": true,
+   "checks": [
+    "m2-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c26",
+   "unit": "m22-1",
+   "unit_key": "2-2 네 자리 수",
+   "grade": 2,
+   "semester": 2,
+   "name": "네 자리 수 뛰어 세기",
+   "ask": "3450에서 100씩 뛰어 세면 다음 수는 무엇일까요?",
+   "answer": "3550",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c27",
+   "unit": "m22-2",
+   "unit_key": "2-2 곱셈 구구",
+   "grade": 2,
+   "semester": 2,
+   "name": "2단·5단 곱셈구구",
+   "ask": "5 × 7은 얼마일까요?",
+   "answer": "35",
+   "calc_checked": true,
+   "checks": [
+    "m2-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c28",
+   "unit": "m22-2",
+   "unit_key": "2-2 곱셈 구구",
+   "grade": 2,
+   "semester": 2,
+   "name": "3단·4단·6단 곱셈구구",
+   "ask": "6 × 4는 얼마일까요?",
+   "answer": "24",
+   "calc_checked": true,
+   "checks": [
+    "m2-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c29",
+   "unit": "m22-2",
+   "unit_key": "2-2 곱셈 구구",
+   "grade": 2,
+   "semester": 2,
+   "name": "7단·8단·9단, 1과 0의 곱",
+   "ask": "8 × 7은 얼마일까요?",
+   "answer": "56",
+   "calc_checked": true,
+   "checks": [
+    "m2-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c30",
+   "unit": "m31-1",
+   "unit_key": "3-1 덧셈과 뺄셈",
+   "grade": 3,
+   "semester": 1,
+   "name": "받아올림 있는 세 자리 수 덧셈",
+   "ask": "365 + 287은 얼마일까요?",
+   "answer": "652",
+   "calc_checked": true,
+   "checks": [
+    "m3-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c31",
+   "unit": "m31-1",
+   "unit_key": "3-1 덧셈과 뺄셈",
+   "grade": 3,
+   "semester": 1,
+   "name": "받아내림 있는 세 자리 수 뺄셈",
+   "ask": "503 − 268은 얼마일까요?",
+   "answer": "235",
+   "calc_checked": true,
+   "checks": [
+    "m3-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c32",
+   "unit": "m31-3",
+   "unit_key": "3-1 나눗셈",
+   "grade": 3,
+   "semester": 1,
+   "name": "똑같이 나누기(나눗셈의 뜻)",
+   "ask": "사탕 12개를 3명이 똑같이 나누면 한 명이 몇 개씩 가질까요?",
+   "answer": "4",
+   "calc_checked": true,
+   "checks": [
+    "m3-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c33",
+   "unit": "m31-3",
+   "unit_key": "3-1 나눗셈",
+   "grade": 3,
+   "semester": 1,
+   "name": "곱셈구구로 몫 구하기",
+   "ask": "24 ÷ 6은 얼마일까요?",
+   "answer": "4",
+   "calc_checked": true,
+   "checks": [
+    "m3-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c34",
+   "unit": "m31-4",
+   "unit_key": "3-1 곱셈",
+   "grade": 3,
+   "semester": 1,
+   "name": "(몇십) × (몇)",
+   "ask": "30 × 4는 얼마일까요?",
+   "answer": "120",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c35",
+   "unit": "m31-4",
+   "unit_key": "3-1 곱셈",
+   "grade": 3,
+   "semester": 1,
+   "name": "올림 있는 (두 자리 수) × (한 자리 수)",
+   "ask": "27 × 4는 얼마일까요?",
+   "answer": "108",
+   "calc_checked": true,
+   "checks": [
+    "m3-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c36",
+   "unit": "m31-6",
+   "unit_key": "3-1 분수와 소수",
+   "grade": 3,
+   "semester": 1,
+   "name": "분수의 뜻(똑같이 나눈 것 중의 몇)",
+   "ask": "피자를 4조각으로 똑같이 나눈 것 중 1조각은 전체의 얼마일까요?",
+   "answer": "4분의 1",
+   "calc_checked": true,
+   "checks": [
+    "m3-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c37",
+   "unit": "m31-6",
+   "unit_key": "3-1 분수와 소수",
+   "grade": 3,
+   "semester": 1,
+   "name": "분모가 같은 분수의 크기 비교",
+   "ask": "5분의 2와 5분의 4 중 더 큰 것은 무엇일까요?",
+   "answer": "5분의 4",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c38",
+   "unit": "m31-6",
+   "unit_key": "3-1 분수와 소수",
+   "grade": 3,
+   "semester": 1,
+   "name": "소수 한 자리(0.1이 몇 개)",
+   "ask": "0.1이 7개이면 얼마일까요?",
+   "answer": "0.7",
+   "calc_checked": true,
+   "checks": [
+    "m3-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c39",
+   "unit": "m32-1",
+   "unit_key": "3-2 곱셈",
+   "grade": 3,
+   "semester": 2,
+   "name": "(세 자리 수) × (한 자리 수)",
+   "ask": "213 × 3은 얼마일까요?",
+   "answer": "639",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c40",
+   "unit": "m32-1",
+   "unit_key": "3-2 곱셈",
+   "grade": 3,
+   "semester": 2,
+   "name": "(두 자리 수) × (두 자리 수)",
+   "ask": "24 × 13은 얼마일까요?",
+   "answer": "312",
+   "calc_checked": true,
+   "checks": [
+    "m3-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c41",
+   "unit": "m32-2",
+   "unit_key": "3-2 나눗셈",
+   "grade": 3,
+   "semester": 2,
+   "name": "(몇십) ÷ (몇)",
+   "ask": "60 ÷ 3은 얼마일까요?",
+   "answer": "20",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c42",
+   "unit": "m32-2",
+   "unit_key": "3-2 나눗셈",
+   "grade": 3,
+   "semester": 2,
+   "name": "나머지가 있는 나눗셈",
+   "ask": "31 ÷ 4의 몫과 나머지는 얼마일까요?",
+   "answer": "몫 7, 나머지 3",
+   "calc_checked": true,
+   "checks": [
+    "m3-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c43",
+   "unit": "m32-2",
+   "unit_key": "3-2 나눗셈",
+   "grade": 3,
+   "semester": 2,
+   "name": "(두 자리 수) ÷ (한 자리 수)",
+   "ask": "72 ÷ 3은 얼마일까요?",
+   "answer": "24",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c44",
+   "unit": "m32-4",
+   "unit_key": "3-2 분수",
+   "grade": 3,
+   "semester": 2,
+   "name": "진분수·가분수·대분수",
+   "ask": "4분의 7을 대분수로 나타내면 무엇일까요?",
+   "answer": "1과 4분의 3",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c45",
+   "unit": "m32-4",
+   "unit_key": "3-2 분수",
+   "grade": 3,
+   "semester": 2,
+   "name": "전체의 분수만큼",
+   "ask": "12의 3분의 1은 얼마일까요?",
+   "answer": "4",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c46",
+   "unit": "m41-1",
+   "unit_key": "4-1 큰 수",
+   "grade": 4,
+   "semester": 1,
+   "name": "만 단위(다섯 자리 수)",
+   "ask": "10000이 3개, 1000이 5개이면 얼마일까요?",
+   "answer": "35000",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c47",
+   "unit": "m41-1",
+   "unit_key": "4-1 큰 수",
+   "grade": 4,
+   "semester": 1,
+   "name": "억·조 단위 읽고 쓰기",
+   "ask": "1억은 1만의 몇 배일까요?",
+   "answer": "10000",
+   "calc_checked": true,
+   "checks": [
+    "m4-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c48",
+   "unit": "m41-3",
+   "unit_key": "4-1 곱셈과 나눗셈",
+   "grade": 4,
+   "semester": 1,
+   "name": "(세 자리 수) × (두 자리 수)",
+   "ask": "124 × 23은 얼마일까요?",
+   "answer": "2852",
+   "calc_checked": true,
+   "checks": [
+    "m4-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c49",
+   "unit": "m41-3",
+   "unit_key": "4-1 곱셈과 나눗셈",
+   "grade": 4,
+   "semester": 1,
+   "name": "(몇백몇십) ÷ (몇십)",
+   "ask": "240 ÷ 30은 얼마일까요?",
+   "answer": "8",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c50",
+   "unit": "m41-3",
+   "unit_key": "4-1 곱셈과 나눗셈",
+   "grade": 4,
+   "semester": 1,
+   "name": "(세 자리 수) ÷ (두 자리 수)",
+   "ask": "158 ÷ 12의 몫과 나머지는 얼마일까요?",
+   "answer": "몫 13, 나머지 2",
+   "calc_checked": true,
+   "checks": [
+    "m4-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c51",
+   "unit": "m42-1",
+   "unit_key": "4-2 분수의 덧셈과 뺄셈",
+   "grade": 4,
+   "semester": 2,
+   "name": "분모가 같은 진분수의 덧셈",
+   "ask": "7분의 2 + 7분의 3은 얼마일까요?",
+   "answer": "7분의 5",
+   "calc_checked": true,
+   "checks": [
+    "m4-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c52",
+   "unit": "m42-1",
+   "unit_key": "4-2 분수의 덧셈과 뺄셈",
+   "grade": 4,
+   "semester": 2,
+   "name": "분모가 같은 분수의 뺄셈(자연수에서 빼기)",
+   "ask": "3 − 4분의 1은 얼마일까요?",
+   "answer": "2와 4분의 3",
+   "calc_checked": true,
+   "checks": [
+    "m4-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c53",
+   "unit": "m42-3",
+   "unit_key": "4-2 소수의 덧셈과 뺄셈",
+   "grade": 4,
+   "semester": 2,
+   "name": "소수 두 자리의 자릿값",
+   "ask": "0.01이 35개이면 얼마일까요?",
+   "answer": "0.35",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c54",
+   "unit": "m42-3",
+   "unit_key": "4-2 소수의 덧셈과 뺄셈",
+   "grade": 4,
+   "semester": 2,
+   "name": "소수 두 자리의 덧셈",
+   "ask": "1.25 + 0.6은 얼마일까요?",
+   "answer": "1.85",
+   "calc_checked": true,
+   "checks": [
+    "m4-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c55",
+   "unit": "m42-3",
+   "unit_key": "4-2 소수의 덧셈과 뺄셈",
+   "grade": 4,
+   "semester": 2,
+   "name": "소수 두 자리의 뺄셈",
+   "ask": "3.4 − 1.25는 얼마일까요?",
+   "answer": "2.15",
+   "calc_checked": true,
+   "checks": [
+    "m4-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c56",
+   "unit": "m51-1",
+   "unit_key": "5-1 자연수의 혼합 계산",
+   "grade": 5,
+   "semester": 1,
+   "name": "곱셈을 먼저 하는 혼합 계산",
+   "ask": "8 + 6 × 3은 얼마일까요?",
+   "answer": "26",
+   "calc_checked": true,
+   "checks": [
+    "m5-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c57",
+   "unit": "m51-1",
+   "unit_key": "5-1 자연수의 혼합 계산",
+   "grade": 5,
+   "semester": 1,
+   "name": "괄호를 먼저 하는 혼합 계산",
+   "ask": "(8 + 6) × 3은 얼마일까요?",
+   "answer": "42",
+   "calc_checked": true,
+   "checks": [
+    "m5-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c58",
+   "unit": "m51-2",
+   "unit_key": "5-1 약수와 배수",
+   "grade": 5,
+   "semester": 1,
+   "name": "약수",
+   "ask": "12의 약수는 모두 몇 개일까요?",
+   "answer": "6",
+   "calc_checked": true,
+   "checks": [
+    "m5-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c59",
+   "unit": "m51-2",
+   "unit_key": "5-1 약수와 배수",
+   "grade": 5,
+   "semester": 1,
+   "name": "배수",
+   "ask": "4의 배수 중 가장 작은 두 자리 수는 무엇일까요?",
+   "answer": "12",
+   "calc_checked": true,
+   "checks": [
+    "m5-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c60",
+   "unit": "m51-2",
+   "unit_key": "5-1 약수와 배수",
+   "grade": 5,
+   "semester": 1,
+   "name": "최대공약수와 최소공배수",
+   "ask": "6과 8의 최소공배수는 얼마일까요?",
+   "answer": "24",
+   "calc_checked": true,
+   "checks": [
+    "m5-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c61",
+   "unit": "m51-4",
+   "unit_key": "5-1 약분과 통분",
+   "grade": 5,
+   "semester": 1,
+   "name": "크기가 같은 분수",
+   "ask": "3분의 1과 크기가 같은 분수는 6분의 몇일까요?",
+   "answer": "2",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c62",
+   "unit": "m51-4",
+   "unit_key": "5-1 약분과 통분",
+   "grade": 5,
+   "semester": 1,
+   "name": "약분(기약분수로 나타내기)",
+   "ask": "12분의 8을 기약분수로 나타내면 무엇일까요?",
+   "answer": "3분의 2",
+   "calc_checked": true,
+   "checks": [
+    "m5-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c63",
+   "unit": "m51-4",
+   "unit_key": "5-1 약분과 통분",
+   "grade": 5,
+   "semester": 1,
+   "name": "통분해서 분수의 크기 비교",
+   "ask": "3분의 2와 4분의 3 중 더 큰 것은 무엇일까요?",
+   "answer": "4분의 3",
+   "calc_checked": true,
+   "checks": [
+    "m5-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c64",
+   "unit": "m51-5",
+   "unit_key": "5-1 분수의 덧셈과 뺄셈",
+   "grade": 5,
+   "semester": 1,
+   "name": "분모가 다른 진분수의 덧셈",
+   "ask": "2분의 1 + 3분의 1은 얼마일까요?",
+   "answer": "6분의 5",
+   "calc_checked": true,
+   "checks": [
+    "m5-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c65",
+   "unit": "m51-5",
+   "unit_key": "5-1 분수의 덧셈과 뺄셈",
+   "grade": 5,
+   "semester": 1,
+   "name": "분모가 다른 대분수의 뺄셈",
+   "ask": "2와 3분의 1 − 2분의 1은 얼마일까요?",
+   "answer": "1과 6분의 5",
+   "calc_checked": true,
+   "checks": [
+    "m5-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c66",
+   "unit": "m52-1",
+   "unit_key": "5-2 수의 범위와 올림, 버림, 반올림",
+   "grade": 5,
+   "semester": 2,
+   "name": "이상·이하·초과·미만",
+   "ask": "10 이상 13 미만인 자연수는 모두 몇 개일까요?",
+   "answer": "3",
+   "calc_checked": true,
+   "checks": [
+    "m5-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c67",
+   "unit": "m52-1",
+   "unit_key": "5-2 수의 범위와 올림, 버림, 반올림",
+   "grade": 5,
+   "semester": 2,
+   "name": "올림·버림·반올림",
+   "ask": "2751을 반올림하여 백의 자리까지 나타내면 얼마일까요?",
+   "answer": "2800",
+   "calc_checked": true,
+   "checks": [
+    "m5-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c68",
+   "unit": "m52-2",
+   "unit_key": "5-2 분수의 곱셈",
+   "grade": 5,
+   "semester": 2,
+   "name": "(분수) × (자연수)",
+   "ask": "5분의 2 × 3은 얼마일까요?",
+   "answer": "1과 5분의 1",
+   "calc_checked": true,
+   "checks": [
+    "m5-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c69",
+   "unit": "m52-2",
+   "unit_key": "5-2 분수의 곱셈",
+   "grade": 5,
+   "semester": 2,
+   "name": "(분수) × (분수)",
+   "ask": "3분의 2 × 4분의 3은 얼마일까요?",
+   "answer": "2분의 1",
+   "calc_checked": true,
+   "checks": [
+    "m5-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c70",
+   "unit": "m52-4",
+   "unit_key": "5-2 소수의 곱셈",
+   "grade": 5,
+   "semester": 2,
+   "name": "(소수) × (자연수)",
+   "ask": "0.3 × 4는 얼마일까요?",
+   "answer": "1.2",
+   "calc_checked": true,
+   "checks": [
+    "m5-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c71",
+   "unit": "m52-4",
+   "unit_key": "5-2 소수의 곱셈",
+   "grade": 5,
+   "semester": 2,
+   "name": "(소수) × (소수)와 소수점 위치",
+   "ask": "0.6 × 0.7은 얼마일까요?",
+   "answer": "0.42",
+   "calc_checked": true,
+   "checks": [
+    "m5-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c72",
+   "unit": "m61-1",
+   "unit_key": "6-1 분수의 나눗셈",
+   "grade": 6,
+   "semester": 1,
+   "name": "(분수) ÷ (자연수)",
+   "ask": "5분의 4 ÷ 2는 얼마일까요?",
+   "answer": "5분의 2",
+   "calc_checked": true,
+   "checks": [
+    "m6-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c73",
+   "unit": "m61-3",
+   "unit_key": "6-1 소수의 나눗셈",
+   "grade": 6,
+   "semester": 1,
+   "name": "(소수) ÷ (자연수)",
+   "ask": "4.8 ÷ 4는 얼마일까요?",
+   "answer": "1.2",
+   "calc_checked": true,
+   "checks": [
+    "m6-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c74",
+   "unit": "m62-1",
+   "unit_key": "6-2 분수의 나눗셈",
+   "grade": 6,
+   "semester": 2,
+   "name": "분모가 같은 (분수) ÷ (분수)",
+   "ask": "5분의 4 ÷ 5분의 2는 얼마일까요?",
+   "answer": "2",
+   "calc_checked": true,
+   "checks": [
+    "m6-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c75",
+   "unit": "m62-1",
+   "unit_key": "6-2 분수의 나눗셈",
+   "grade": 6,
+   "semester": 2,
+   "name": "(분수) ÷ (분수)를 곱셈으로 바꾸기",
+   "ask": "3분의 2 ÷ 4분의 1은 얼마일까요?",
+   "answer": "2와 3분의 2",
+   "calc_checked": true,
+   "checks": [
+    "m6-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c76",
+   "unit": "m62-3",
+   "unit_key": "6-2 소수의 나눗셈",
+   "grade": 6,
+   "semester": 2,
+   "name": "(소수) ÷ (소수)",
+   "ask": "2.4 ÷ 0.6은 얼마일까요?",
+   "answer": "4",
+   "calc_checked": true,
+   "checks": [
+    "m6-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c77",
+   "unit": "m62-3",
+   "unit_key": "6-2 소수의 나눗셈",
+   "grade": 6,
+   "semester": 2,
+   "name": "몫을 반올림해 나타내기",
+   "ask": "10 ÷ 3의 몫을 반올림하여 소수 첫째 자리까지 나타내면 얼마일까요?",
+   "answer": "3.3",
+   "calc_checked": true,
+   "checks": [
+    "m6-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c78",
+   "unit": "m11-2",
+   "unit_key": "1-1 여러 가지 모양",
+   "grade": 1,
+   "semester": 1,
+   "name": "여러 가지 모양(상자·둥근기둥·공 모양)",
+   "ask": "음료수 캔은 상자 모양, 둥근기둥 모양, 공 모양 중 무엇일까요?",
+   "answer": "둥근기둥 모양",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c79",
+   "unit": "m12-3",
+   "unit_key": "1-2 모양과 시각",
+   "grade": 1,
+   "semester": 2,
+   "name": "평면 모양(□·△·○)",
+   "ask": "뾰족한 곳이 없고 둥근 모양은 □, △, ○ 중 무엇일까요?",
+   "answer": "○",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c80",
+   "unit": "m21-2",
+   "unit_key": "2-1 여러 가지 도형",
+   "grade": 2,
+   "semester": 1,
+   "name": "삼각형·사각형·원의 변과 꼭짓점",
+   "ask": "사각형의 꼭짓점은 몇 개일까요?",
+   "answer": "4개",
+   "calc_checked": true,
+   "checks": [
+    "m2-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c81",
+   "unit": "m31-2",
+   "unit_key": "3-1 평면도형",
+   "grade": 3,
+   "semester": 1,
+   "name": "직각",
+   "ask": "직사각형에는 직각이 몇 개 있을까요?",
+   "answer": "4개",
+   "calc_checked": true,
+   "checks": [
+    "m3-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c82",
+   "unit": "m31-2",
+   "unit_key": "3-1 평면도형",
+   "grade": 3,
+   "semester": 1,
+   "name": "직사각형과 정사각형",
+   "ask": "네 변의 길이가 모두 같고 네 각이 모두 직각인 사각형은 무엇일까요?",
+   "answer": "정사각형",
+   "calc_checked": false,
+   "checks": [
+    "m3-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c83",
+   "unit": "m32-3",
+   "unit_key": "3-2 원",
+   "grade": 3,
+   "semester": 2,
+   "name": "원의 중심·반지름·지름",
+   "ask": "반지름이 5cm인 원의 지름은 몇 cm일까요?",
+   "answer": "10cm",
+   "calc_checked": true,
+   "checks": [
+    "m3-9"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c84",
+   "unit": "m41-2",
+   "unit_key": "4-1 각도",
+   "grade": 4,
+   "semester": 1,
+   "name": "각의 크기(도)",
+   "ask": "직각은 몇 도일까요?",
+   "answer": "90°",
+   "calc_checked": true,
+   "checks": [
+    "m4-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c85",
+   "unit": "m41-2",
+   "unit_key": "4-1 각도",
+   "grade": 4,
+   "semester": 1,
+   "name": "예각과 둔각",
+   "ask": "120°는 예각, 직각, 둔각 중 무엇일까요?",
+   "answer": "둔각",
+   "calc_checked": false,
+   "checks": [
+    "m4-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c86",
+   "unit": "m41-2",
+   "unit_key": "4-1 각도",
+   "grade": 4,
+   "semester": 1,
+   "name": "삼각형 세 각의 크기의 합",
+   "ask": "삼각형의 세 각의 크기를 모두 더하면 몇 도일까요?",
+   "answer": "180°",
+   "calc_checked": true,
+   "checks": [
+    "m4-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c87",
+   "unit": "m42-2",
+   "unit_key": "4-2 삼각형",
+   "grade": 4,
+   "semester": 2,
+   "name": "이등변삼각형과 정삼각형",
+   "ask": "세 변의 길이가 모두 같은 삼각형은 무엇일까요?",
+   "answer": "정삼각형",
+   "calc_checked": false,
+   "checks": [
+    "m4-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c88",
+   "unit": "m42-2",
+   "unit_key": "4-2 삼각형",
+   "grade": 4,
+   "semester": 2,
+   "name": "예각·직각·둔각삼각형",
+   "ask": "한 각이 100°인 삼각형은 무엇일까요?",
+   "answer": "둔각삼각형",
+   "calc_checked": false,
+   "checks": [
+    "m4-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c89",
+   "unit": "m42-4",
+   "unit_key": "4-2 사각형",
+   "grade": 4,
+   "semester": 2,
+   "name": "수직과 평행",
+   "ask": "아무리 늘여도 서로 만나지 않는 두 직선을 무엇이라고 할까요?",
+   "answer": "평행",
+   "calc_checked": false,
+   "checks": [
+    "m4-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c90",
+   "unit": "m42-4",
+   "unit_key": "4-2 사각형",
+   "grade": 4,
+   "semester": 2,
+   "name": "여러 가지 사각형(사다리꼴·평행사변형·마름모)",
+   "ask": "마주 보는 두 쌍의 변이 서로 평행한 사각형은 무엇일까요?",
+   "answer": "평행사변형",
+   "calc_checked": false,
+   "checks": [
+    "m4-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c91",
+   "unit": "m42-6",
+   "unit_key": "4-2 다각형",
+   "grade": 4,
+   "semester": 2,
+   "name": "다각형과 정다각형",
+   "ask": "변이 6개인 다각형을 무엇이라고 할까요?",
+   "answer": "육각형",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c92",
+   "unit": "m51-6",
+   "unit_key": "5-1 다각형의 둘레와 넓이",
+   "grade": 5,
+   "semester": 1,
+   "name": "직사각형의 둘레",
+   "ask": "가로 5cm, 세로 3cm인 직사각형의 둘레는 몇 cm일까요?",
+   "answer": "16cm",
+   "calc_checked": true,
+   "checks": [
+    "m5-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c93",
+   "unit": "m51-6",
+   "unit_key": "5-1 다각형의 둘레와 넓이",
+   "grade": 5,
+   "semester": 1,
+   "name": "직사각형의 넓이",
+   "ask": "가로 5cm, 세로 3cm인 직사각형의 넓이는 몇 cm²일까요?",
+   "answer": "15cm²",
+   "calc_checked": true,
+   "checks": [
+    "m5-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c94",
+   "unit": "m51-6",
+   "unit_key": "5-1 다각형의 둘레와 넓이",
+   "grade": 5,
+   "semester": 1,
+   "name": "삼각형·평행사변형의 넓이",
+   "ask": "밑변이 6cm, 높이가 4cm인 삼각형의 넓이는 몇 cm²일까요?",
+   "answer": "12cm²",
+   "calc_checked": true,
+   "checks": [
+    "m5-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c95",
+   "unit": "m52-5",
+   "unit_key": "5-2 직육면체와 정육면체",
+   "grade": 5,
+   "semester": 2,
+   "name": "직육면체의 면·모서리·꼭짓점",
+   "ask": "직육면체의 면은 몇 개일까요?",
+   "answer": "6개",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c96",
+   "unit": "m61-6",
+   "unit_key": "6-1 직육면체의 겉넓이와 부피",
+   "grade": 6,
+   "semester": 1,
+   "name": "직육면체의 부피",
+   "ask": "가로 3cm, 세로 2cm, 높이 4cm인 직육면체의 부피는 몇 cm³일까요?",
+   "answer": "24cm³",
+   "calc_checked": true,
+   "checks": [
+    "m6-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c97",
+   "unit": "m61-6",
+   "unit_key": "6-1 직육면체의 겉넓이와 부피",
+   "grade": 6,
+   "semester": 1,
+   "name": "직육면체의 겉넓이",
+   "ask": "한 모서리가 2cm인 정육면체의 겉넓이는 몇 cm²일까요?",
+   "answer": "24cm²",
+   "calc_checked": true,
+   "checks": [
+    "m6-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c98",
+   "unit": "m61-2",
+   "unit_key": "6-1 각기둥과 각뿔",
+   "grade": 6,
+   "semester": 1,
+   "name": "각기둥의 구성 요소",
+   "ask": "삼각기둥의 옆면은 몇 개일까요?",
+   "answer": "3개",
+   "calc_checked": true,
+   "checks": [
+    "m6-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c99",
+   "unit": "m61-2",
+   "unit_key": "6-1 각기둥과 각뿔",
+   "grade": 6,
+   "semester": 1,
+   "name": "각뿔의 구성 요소",
+   "ask": "사각뿔의 꼭짓점은 몇 개일까요?",
+   "answer": "5개",
+   "calc_checked": true,
+   "checks": [
+    "m6-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c100",
+   "unit": "m62-5",
+   "unit_key": "6-2 원의 둘레와 넓이",
+   "grade": 6,
+   "semester": 2,
+   "name": "원주율과 원의 둘레",
+   "ask": "지름이 10cm인 원의 둘레는 몇 cm일까요? (원주율 3.14)",
+   "answer": "31.4cm",
+   "calc_checked": true,
+   "checks": [
+    "m6-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c101",
+   "unit": "m62-5",
+   "unit_key": "6-2 원의 둘레와 넓이",
+   "grade": 6,
+   "semester": 2,
+   "name": "원의 넓이",
+   "ask": "반지름이 2cm인 원의 넓이는 몇 cm²일까요? (원주율 3.14)",
+   "answer": "12.56cm²",
+   "calc_checked": true,
+   "checks": [
+    "m6-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c102",
+   "unit": "m11-4",
+   "unit_key": "1-1 비교하기",
+   "grade": 1,
+   "semester": 1,
+   "name": "길이·무게 비교하기",
+   "ask": "연필과 크레파스의 한쪽 끝을 맞추었을 때 다른 쪽 끝이 더 나온 것은 어떻다고 할까요?",
+   "answer": "더 길다",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c103",
+   "unit": "m21-4",
+   "unit_key": "2-1 길이 재기",
+   "grade": 2,
+   "semester": 1,
+   "name": "1cm 알고 자로 재기",
+   "ask": "1cm가 5번이면 몇 cm일까요?",
+   "answer": "5cm",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c104",
+   "unit": "m22-3",
+   "unit_key": "2-2 길이 재기",
+   "grade": 2,
+   "semester": 2,
+   "name": "1m = 100cm",
+   "ask": "1m는 몇 cm일까요?",
+   "answer": "100cm",
+   "calc_checked": true,
+   "checks": [
+    "m2-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c105",
+   "unit": "m22-3",
+   "unit_key": "2-2 길이 재기",
+   "grade": 2,
+   "semester": 2,
+   "name": "m와 cm 바꾸기",
+   "ask": "1m 20cm는 몇 cm일까요?",
+   "answer": "120cm",
+   "calc_checked": true,
+   "checks": [
+    "m2-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c106",
+   "unit": "m12-3",
+   "unit_key": "1-2 모양과 시각",
+   "grade": 1,
+   "semester": 2,
+   "name": "몇 시, 몇 시 30분 읽기",
+   "ask": "긴바늘이 12, 짧은바늘이 3을 가리키면 몇 시일까요?",
+   "answer": "3시",
+   "calc_checked": true,
+   "checks": [
+    "m1-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c107",
+   "unit": "m22-4",
+   "unit_key": "2-2 시각과 시간",
+   "grade": 2,
+   "semester": 2,
+   "name": "몇 시 몇 분 읽기",
+   "ask": "긴바늘이 숫자 4를 가리키면 몇 분일까요?",
+   "answer": "20분",
+   "calc_checked": true,
+   "checks": [
+    "m2-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c108",
+   "unit": "m22-4",
+   "unit_key": "2-2 시각과 시간",
+   "grade": 2,
+   "semester": 2,
+   "name": "1시간 = 60분",
+   "ask": "1시간은 몇 분일까요?",
+   "answer": "60분",
+   "calc_checked": true,
+   "checks": [
+    "m2-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c109",
+   "unit": "m31-5",
+   "unit_key": "3-1 길이와 시간",
+   "grade": 3,
+   "semester": 1,
+   "name": "시간의 덧셈과 뺄셈",
+   "ask": "1시간 40분에 30분을 더하면 몇 시간 몇 분일까요?",
+   "answer": "2시간 10분",
+   "calc_checked": false,
+   "checks": [
+    "m3-10"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c110",
+   "unit": "m31-5",
+   "unit_key": "3-1 길이와 시간",
+   "grade": 3,
+   "semester": 1,
+   "name": "1분 = 60초",
+   "ask": "1분은 몇 초일까요?",
+   "answer": "60초",
+   "calc_checked": true,
+   "checks": [
+    "m3-10"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c111",
+   "unit": "m32-5",
+   "unit_key": "3-2 들이와 무게",
+   "grade": 3,
+   "semester": 2,
+   "name": "1L = 1000mL",
+   "ask": "1L는 몇 mL일까요?",
+   "answer": "1000mL",
+   "calc_checked": true,
+   "checks": [
+    "m3-11"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c112",
+   "unit": "m32-5",
+   "unit_key": "3-2 들이와 무게",
+   "grade": 3,
+   "semester": 2,
+   "name": "1kg = 1000g",
+   "ask": "2kg 300g은 몇 g일까요?",
+   "answer": "2300g",
+   "calc_checked": true,
+   "checks": [
+    "m3-11"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c113",
+   "unit": "m21-5",
+   "unit_key": "2-1 분류하기",
+   "grade": 2,
+   "semester": 1,
+   "name": "기준을 정해 분류하기",
+   "ask": "빨간 공 3개, 파란 공 2개, 빨간 블록 4개를 색깔로 나누면 빨간색은 몇 개일까요?",
+   "answer": "7개",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c114",
+   "unit": "m22-5",
+   "unit_key": "2-2 표와 그래프",
+   "grade": 2,
+   "semester": 2,
+   "name": "표로 정리하기",
+   "ask": "사과 3명, 배 2명, 포도 4명이 좋아한다고 표에 적었어요. 모두 몇 명일까요?",
+   "answer": "9명",
+   "calc_checked": true,
+   "checks": [
+    "m2-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c115",
+   "unit": "m22-5",
+   "unit_key": "2-2 표와 그래프",
+   "grade": 2,
+   "semester": 2,
+   "name": "그래프로 나타내기",
+   "ask": "○로 나타낸 그래프에서 가장 높이 쌓인 것은 무엇을 뜻할까요?",
+   "answer": "가장 많은 것",
+   "calc_checked": false,
+   "checks": [
+    "m2-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c116",
+   "unit": "m32-6",
+   "unit_key": "3-2 그림그래프",
+   "grade": 3,
+   "semester": 2,
+   "name": "그림그래프",
+   "ask": "큰 그림 1개가 10, 작은 그림 1개가 1일 때 큰 그림 2개와 작은 그림 3개는 얼마일까요?",
+   "answer": "23",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c117",
+   "unit": "m41-5",
+   "unit_key": "4-1 막대그래프",
+   "grade": 4,
+   "semester": 1,
+   "name": "막대그래프 읽기",
+   "ask": "세로 눈금 한 칸이 2명일 때 막대가 5칸이면 몇 명일까요?",
+   "answer": "10명",
+   "calc_checked": true,
+   "checks": [
+    "m4-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c118",
+   "unit": "m42-5",
+   "unit_key": "4-2 꺾은선그래프",
+   "grade": 4,
+   "semester": 2,
+   "name": "꺾은선그래프",
+   "ask": "하루 동안 기온이 어떻게 변하는지 나타내기에 알맞은 그래프는 무엇일까요?",
+   "answer": "꺾은선그래프",
+   "calc_checked": false,
+   "checks": [
+    "m4-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c119",
+   "unit": "m52-6",
+   "unit_key": "5-2 평균과 가능성",
+   "grade": 5,
+   "semester": 2,
+   "name": "평균",
+   "ask": "4, 6, 8의 평균은 얼마일까요?",
+   "answer": "6",
+   "calc_checked": true,
+   "checks": [
+    "m5-9"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c120",
+   "unit": "m52-6",
+   "unit_key": "5-2 평균과 가능성",
+   "grade": 5,
+   "semester": 2,
+   "name": "일이 일어날 가능성",
+   "ask": "주사위를 던져 7이 나올 가능성은 어떨까요?",
+   "answer": "불가능하다",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c121",
+   "unit": "m61-5",
+   "unit_key": "6-1 여러 가지 그래프",
+   "grade": 6,
+   "semester": 1,
+   "name": "띠그래프와 원그래프",
+   "ask": "원그래프에서 전체는 몇 %일까요?",
+   "answer": "100%",
+   "calc_checked": true,
+   "checks": [
+    "m6-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c122",
+   "unit": "m61-5",
+   "unit_key": "6-1 여러 가지 그래프",
+   "grade": 6,
+   "semester": 1,
+   "name": "그래프에서 비율 읽기",
+   "ask": "원그래프에서 25%는 전체의 몇 분의 1일까요?",
+   "answer": "4분의 1",
+   "calc_checked": true,
+   "checks": [
+    "m6-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c123",
+   "unit": "m12-5",
+   "unit_key": "1-2 규칙 찾기",
+   "grade": 1,
+   "semester": 2,
+   "name": "되풀이되는 규칙 찾기",
+   "ask": "○ △ ○ △ ○ 다음에 올 모양은 무엇일까요?",
+   "answer": "△",
+   "calc_checked": false,
+   "checks": [
+    "m1-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c124",
+   "unit": "m22-6",
+   "unit_key": "2-2 규칙 찾기",
+   "grade": 2,
+   "semester": 2,
+   "name": "수 배열의 규칙",
+   "ask": "2, 4, 6, 8 다음에 올 수는 무엇일까요?",
+   "answer": "10",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c125",
+   "unit": "m41-6",
+   "unit_key": "4-1 규칙 찾기",
+   "grade": 4,
+   "semester": 1,
+   "name": "곱으로 커지는 규칙",
+   "ask": "5, 10, 20, 40 다음에 올 수는 무엇일까요?",
+   "answer": "80",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c126",
+   "unit": "m51-3",
+   "unit_key": "5-1 대응 관계",
+   "grade": 5,
+   "semester": 1,
+   "name": "대응 관계",
+   "ask": "의자 1개에 다리가 4개예요. 의자 5개의 다리는 몇 개일까요?",
+   "answer": "20개",
+   "calc_checked": true,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "c127",
+   "unit": "m61-4",
+   "unit_key": "6-1 비와 비율",
+   "grade": 6,
+   "semester": 1,
+   "name": "비와 비율",
+   "ask": "3 : 5의 비율을 분수로 나타내면 무엇일까요?",
+   "answer": "5분의 3",
+   "calc_checked": true,
+   "checks": [
+    "m6-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c128",
+   "unit": "m61-4",
+   "unit_key": "6-1 비와 비율",
+   "grade": 6,
+   "semester": 1,
+   "name": "백분율",
+   "ask": "비율 0.25를 백분율로 나타내면 몇 %일까요?",
+   "answer": "25%",
+   "calc_checked": true,
+   "checks": [
+    "m6-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c129",
+   "unit": "m62-4",
+   "unit_key": "6-2 비례식과 비례배분",
+   "grade": 6,
+   "semester": 2,
+   "name": "비례식",
+   "ask": "2 : 3 = 4 : □에서 □는 얼마일까요?",
+   "answer": "6",
+   "calc_checked": true,
+   "checks": [
+    "m6-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "c130",
+   "unit": "m62-4",
+   "unit_key": "6-2 비례식과 비례배분",
+   "grade": 6,
+   "semester": 2,
+   "name": "비례배분",
+   "ask": "사탕 10개를 2 : 3으로 나누면 적은 쪽은 몇 개일까요?",
+   "answer": "4개",
+   "calc_checked": true,
+   "checks": [
+    "m6-4"
+   ],
+   "by": "AI"
+  }
+ ],
+ "edges": [
+  {
+   "from": "c01",
+   "to": "c02",
+   "why": "수를 셀 줄 알아야 하나도 없는 것을 0으로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c01",
+   "to": "c03",
+   "why": "수를 순서대로 세어야 하나 더·하나 덜을 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "c03",
+   "to": "c04",
+   "why": "수의 순서를 알아야 모으고 가를 수 있어요",
+   "by": "AI"
+  },
+  {
+   "from": "c04",
+   "to": "c05",
+   "why": "모으기가 덧셈의 바탕이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c04",
+   "to": "c06",
+   "why": "가르기가 뺄셈의 바탕이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c01",
+   "to": "c07",
+   "why": "9까지 세기를 10개씩 묶음으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c07",
+   "to": "c08",
+   "why": "묶음과 낱개로 수의 크기를 비교해요",
+   "by": "AI"
+  },
+  {
+   "from": "c08",
+   "to": "c09",
+   "why": "10개씩 묶음 수가 십의 자리가 돼요",
+   "by": "AI"
+  },
+  {
+   "from": "c09",
+   "to": "c10",
+   "why": "자릿값을 알면 몇씩 뛰어 세기가 쉬워요",
+   "by": "AI"
+  },
+  {
+   "from": "c05",
+   "to": "c11",
+   "why": "한 자리 덧셈을 일의 자리끼리 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c09",
+   "to": "c11",
+   "why": "십의 자리·일의 자리를 나누어 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c06",
+   "to": "c12",
+   "why": "한 자리 뺄셈을 일의 자리끼리 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c09",
+   "to": "c12",
+   "why": "십의 자리·일의 자리를 나누어 빼요",
+   "by": "AI"
+  },
+  {
+   "from": "c04",
+   "to": "c13",
+   "why": "10을 모으고 가르는 것이 10이 되는 두 수예요",
+   "by": "AI"
+  },
+  {
+   "from": "c13",
+   "to": "c14",
+   "why": "10이 되는 두 수를 알면 10에서 뺄 수 있어요",
+   "by": "AI"
+  },
+  {
+   "from": "c13",
+   "to": "c15",
+   "why": "8에 2를 더해 10을 만들고 남은 3을 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c05",
+   "to": "c15",
+   "why": "한 자리 덧셈이 바탕이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c14",
+   "to": "c16",
+   "why": "13−7은 10에서 7을 빼고 3을 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c06",
+   "to": "c16",
+   "why": "한 자리 뺄셈이 바탕이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c15",
+   "to": "c17",
+   "why": "10 만들기로 세 수를 계산해요",
+   "by": "AI"
+  },
+  {
+   "from": "c16",
+   "to": "c17",
+   "why": "뺄셈이 섞인 세 수 계산에 써요",
+   "by": "AI"
+  },
+  {
+   "from": "c09",
+   "to": "c18",
+   "why": "두 자리 자릿값을 백의 자리로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c18",
+   "to": "c19",
+   "why": "높은 자리부터 비교해요",
+   "by": "AI"
+  },
+  {
+   "from": "c15",
+   "to": "c20",
+   "why": "일의 자리 합이 10을 넘으면 받아올려요",
+   "by": "AI"
+  },
+  {
+   "from": "c11",
+   "to": "c20",
+   "why": "두 자리 덧셈의 순서는 같아요",
+   "by": "AI"
+  },
+  {
+   "from": "c16",
+   "to": "c21",
+   "why": "일의 자리끼리 뺄 수 없으면 10을 받아내려요",
+   "by": "AI"
+  },
+  {
+   "from": "c12",
+   "to": "c21",
+   "why": "두 자리 뺄셈의 순서는 같아요",
+   "by": "AI"
+  },
+  {
+   "from": "c20",
+   "to": "c22",
+   "why": "덧셈식을 뺄셈식으로 바꾸어 □를 구해요",
+   "by": "AI"
+  },
+  {
+   "from": "c21",
+   "to": "c22",
+   "why": "뺄셈을 할 수 있어야 □를 구해요",
+   "by": "AI"
+  },
+  {
+   "from": "c10",
+   "to": "c23",
+   "why": "몇씩 뛰어 세기가 묶어 세기예요",
+   "by": "AI"
+  },
+  {
+   "from": "c23",
+   "to": "c24",
+   "why": "몇씩 몇 묶음을 곱셈식으로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c18",
+   "to": "c25",
+   "why": "자릿값을 천의 자리로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c25",
+   "to": "c26",
+   "why": "자릿값을 알아야 100씩 뛰어 셀 수 있어요",
+   "by": "AI"
+  },
+  {
+   "from": "c19",
+   "to": "c26",
+   "why": "크기 비교를 네 자리로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c24",
+   "to": "c27",
+   "why": "곱셈의 뜻을 알아야 구구를 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "c27",
+   "to": "c28",
+   "why": "쉬운 단부터 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c28",
+   "to": "c29",
+   "why": "앞 단의 규칙으로 큰 단을 익혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c20",
+   "to": "c30",
+   "why": "받아올림을 세 자리로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c18",
+   "to": "c30",
+   "why": "세 자리 자릿값을 알아야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c21",
+   "to": "c31",
+   "why": "받아내림을 세 자리로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c18",
+   "to": "c31",
+   "why": "세 자리 자릿값을 알아야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c23",
+   "to": "c32",
+   "why": "묶음으로 나누는 것이 똑같이 나누기예요",
+   "by": "AI"
+  },
+  {
+   "from": "c06",
+   "to": "c32",
+   "why": "덜어 내기(뺄셈)로 똑같이 나눌 수도 있어요",
+   "by": "AI"
+  },
+  {
+   "from": "c32",
+   "to": "c33",
+   "why": "나눗셈의 뜻을 곱셈구구로 계산해요",
+   "by": "AI"
+  },
+  {
+   "from": "c29",
+   "to": "c33",
+   "why": "몫은 곱셈구구로 구해요",
+   "by": "AI"
+  },
+  {
+   "from": "c28",
+   "to": "c33",
+   "why": "몫은 곱셈구구로 구해요",
+   "by": "AI"
+  },
+  {
+   "from": "c29",
+   "to": "c34",
+   "why": "몇 × 몇을 몇십 × 몇으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c09",
+   "to": "c34",
+   "why": "몇십의 자릿값을 알아야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c34",
+   "to": "c35",
+   "why": "십의 자리 곱과 일의 자리 곱을 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c20",
+   "to": "c35",
+   "why": "올림한 수를 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c32",
+   "to": "c36",
+   "why": "똑같이 나누기가 분수의 출발이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c36",
+   "to": "c37",
+   "why": "분모가 같으면 분자로 크기를 비교해요",
+   "by": "AI"
+  },
+  {
+   "from": "c36",
+   "to": "c38",
+   "why": "전체를 10으로 똑같이 나눈 하나가 0.1이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c35",
+   "to": "c39",
+   "why": "곱하는 자리를 세 자리로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c30",
+   "to": "c39",
+   "why": "올림한 수를 세 자리에서 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c35",
+   "to": "c40",
+   "why": "두 자리 × 한 자리를 두 번 해서 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c34",
+   "to": "c40",
+   "why": "몇십을 곱하는 계산이 들어가요",
+   "by": "AI"
+  },
+  {
+   "from": "c33",
+   "to": "c41",
+   "why": "구구로 몫을 구해 몇십으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c34",
+   "to": "c41",
+   "why": "몇십 × 몇의 거꾸로예요",
+   "by": "AI"
+  },
+  {
+   "from": "c33",
+   "to": "c42",
+   "why": "구구에서 넘지 않는 가장 가까운 수를 찾아요",
+   "by": "AI"
+  },
+  {
+   "from": "c41",
+   "to": "c43",
+   "why": "몇십을 먼저 나누고 남은 수를 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "c42",
+   "to": "c43",
+   "why": "나누고 남은 수를 다음 자리로 넘겨요",
+   "by": "AI"
+  },
+  {
+   "from": "c37",
+   "to": "c44",
+   "why": "분수의 크기를 알아야 1보다 큰 분수를 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c36",
+   "to": "c45",
+   "why": "똑같이 나눈 것 중의 몇이 분수만큼이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c33",
+   "to": "c45",
+   "why": "12를 3으로 나누어 구해요",
+   "by": "AI"
+  },
+  {
+   "from": "c25",
+   "to": "c46",
+   "why": "네 자리 자릿값을 만의 자리로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c46",
+   "to": "c47",
+   "why": "네 자리씩 끊어 읽기를 억·조로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c39",
+   "to": "c48",
+   "why": "세 자리 × 한 자리를 두 번 해서 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c40",
+   "to": "c48",
+   "why": "두 자리 × 두 자리 계산 방법을 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c41",
+   "to": "c49",
+   "why": "(몇십) ÷ (몇)을 (몇백몇십) ÷ (몇십)으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c43",
+   "to": "c50",
+   "why": "나누는 수가 두 자리로 커져요",
+   "by": "AI"
+  },
+  {
+   "from": "c42",
+   "to": "c50",
+   "why": "나머지를 구하는 방법은 같아요",
+   "by": "AI"
+  },
+  {
+   "from": "c49",
+   "to": "c50",
+   "why": "몇십으로 나누어 몫을 어림해요",
+   "by": "AI"
+  },
+  {
+   "from": "c36",
+   "to": "c51",
+   "why": "분수의 뜻을 알아야 더할 수 있어요",
+   "by": "AI"
+  },
+  {
+   "from": "c37",
+   "to": "c51",
+   "why": "분모가 같으면 분자로 계산해요",
+   "by": "AI"
+  },
+  {
+   "from": "c51",
+   "to": "c52",
+   "why": "덧셈을 거꾸로 하면 뺄셈이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c44",
+   "to": "c52",
+   "why": "자연수를 가분수·대분수로 바꾸어 빼요",
+   "by": "AI"
+  },
+  {
+   "from": "c38",
+   "to": "c53",
+   "why": "0.1을 0.01로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c53",
+   "to": "c54",
+   "why": "같은 자리끼리 줄을 맞춰 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c30",
+   "to": "c54",
+   "why": "받아올림 방법은 자연수와 같아요",
+   "by": "AI"
+  },
+  {
+   "from": "c54",
+   "to": "c55",
+   "why": "덧셈을 거꾸로 하면 뺄셈이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c31",
+   "to": "c55",
+   "why": "받아내림 방법은 자연수와 같아요",
+   "by": "AI"
+  },
+  {
+   "from": "c17",
+   "to": "c56",
+   "why": "세 수를 계산하는 순서를 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c29",
+   "to": "c56",
+   "why": "곱셈을 할 수 있어야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c56",
+   "to": "c57",
+   "why": "괄호가 있으면 괄호 안을 먼저 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c33",
+   "to": "c58",
+   "why": "나누어떨어지는지 알아야 약수를 찾아요",
+   "by": "AI"
+  },
+  {
+   "from": "c29",
+   "to": "c59",
+   "why": "곱셈구구로 배수를 찾아요",
+   "by": "AI"
+  },
+  {
+   "from": "c58",
+   "to": "c60",
+   "why": "공약수 중 가장 큰 수예요",
+   "by": "AI"
+  },
+  {
+   "from": "c59",
+   "to": "c60",
+   "why": "공배수 중 가장 작은 수예요",
+   "by": "AI"
+  },
+  {
+   "from": "c36",
+   "to": "c61",
+   "why": "분모와 분자에 같은 수를 곱해도 크기가 같아요",
+   "by": "AI"
+  },
+  {
+   "from": "c58",
+   "to": "c62",
+   "why": "분모와 분자의 공약수로 나누어요",
+   "by": "AI"
+  },
+  {
+   "from": "c61",
+   "to": "c62",
+   "why": "크기가 같은 분수를 찾는 방법이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c60",
+   "to": "c63",
+   "why": "최소공배수로 통분해요",
+   "by": "AI"
+  },
+  {
+   "from": "c61",
+   "to": "c63",
+   "why": "크기가 같은 분수로 바꾸어 비교해요",
+   "by": "AI"
+  },
+  {
+   "from": "c63",
+   "to": "c64",
+   "why": "통분한 뒤 분자끼리 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c51",
+   "to": "c64",
+   "why": "분모가 같은 덧셈이 바탕이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c64",
+   "to": "c65",
+   "why": "대분수도 통분해서 계산해요",
+   "by": "AI"
+  },
+  {
+   "from": "c52",
+   "to": "c65",
+   "why": "자연수 부분에서 빌려 와요",
+   "by": "AI"
+  },
+  {
+   "from": "c19",
+   "to": "c66",
+   "why": "수의 크기 비교를 범위로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c66",
+   "to": "c67",
+   "why": "어느 자리까지 나타낼지 정해요",
+   "by": "AI"
+  },
+  {
+   "from": "c25",
+   "to": "c67",
+   "why": "자릿값을 알아야 어림해요",
+   "by": "AI"
+  },
+  {
+   "from": "c45",
+   "to": "c68",
+   "why": "전체의 분수만큼을 곱셈으로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c51",
+   "to": "c68",
+   "why": "같은 분수를 여러 번 더하는 것과 같아요",
+   "by": "AI"
+  },
+  {
+   "from": "c68",
+   "to": "c69",
+   "why": "분자끼리, 분모끼리 곱해요",
+   "by": "AI"
+  },
+  {
+   "from": "c62",
+   "to": "c69",
+   "why": "계산한 뒤 약분해요",
+   "by": "AI"
+  },
+  {
+   "from": "c38",
+   "to": "c70",
+   "why": "소수의 크기를 알아야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c35",
+   "to": "c70",
+   "why": "자연수처럼 곱한 뒤 소수점을 찍어요",
+   "by": "AI"
+  },
+  {
+   "from": "c70",
+   "to": "c71",
+   "why": "소수점 아래 자리 수를 더해 찍어요",
+   "by": "AI"
+  },
+  {
+   "from": "c53",
+   "to": "c71",
+   "why": "소수 두 자리를 알아야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c69",
+   "to": "c72",
+   "why": "÷ 자연수를 × 1/자연수로 바꾸어요",
+   "by": "AI"
+  },
+  {
+   "from": "c62",
+   "to": "c72",
+   "why": "계산한 뒤 약분해요",
+   "by": "AI"
+  },
+  {
+   "from": "c72",
+   "to": "c74",
+   "why": "분모가 같으면 분자끼리 나누어요",
+   "by": "AI"
+  },
+  {
+   "from": "c74",
+   "to": "c75",
+   "why": "나누는 분수를 뒤집어 곱해요",
+   "by": "AI"
+  },
+  {
+   "from": "c69",
+   "to": "c75",
+   "why": "분수의 곱셈으로 바꾸어 계산해요",
+   "by": "AI"
+  },
+  {
+   "from": "c43",
+   "to": "c73",
+   "why": "자연수의 나눗셈처럼 계산해요",
+   "by": "AI"
+  },
+  {
+   "from": "c53",
+   "to": "c73",
+   "why": "몫의 소수점 위치를 맞춰요",
+   "by": "AI"
+  },
+  {
+   "from": "c73",
+   "to": "c76",
+   "why": "나누는 수를 자연수로 바꾸어 계산해요",
+   "by": "AI"
+  },
+  {
+   "from": "c71",
+   "to": "c76",
+   "why": "소수점을 옮기는 방법을 알아야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c76",
+   "to": "c77",
+   "why": "나누어떨어지지 않으면 몫을 어림해요",
+   "by": "AI"
+  },
+  {
+   "from": "c67",
+   "to": "c77",
+   "why": "반올림 방법을 써요",
+   "by": "AI"
+  },
+  {
+   "from": "c78",
+   "to": "c79",
+   "why": "입체 모양에서 평면 모양을 찾아요",
+   "by": "AI"
+  },
+  {
+   "from": "c79",
+   "to": "c80",
+   "why": "□·△·○ 모양을 도형으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c80",
+   "to": "c81",
+   "why": "사각형의 꼭짓점에 생기는 각을 살펴요",
+   "by": "AI"
+  },
+  {
+   "from": "c81",
+   "to": "c82",
+   "why": "네 각이 직각인 사각형을 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "c80",
+   "to": "c83",
+   "why": "원을 자세히 살펴요",
+   "by": "AI"
+  },
+  {
+   "from": "c81",
+   "to": "c84",
+   "why": "직각을 90°로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c84",
+   "to": "c85",
+   "why": "직각보다 작은지 큰지 비교해요",
+   "by": "AI"
+  },
+  {
+   "from": "c84",
+   "to": "c86",
+   "why": "각도기로 세 각을 재어 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c85",
+   "to": "c88",
+   "why": "가장 큰 각의 종류로 삼각형을 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "c86",
+   "to": "c88",
+   "why": "세 각을 함께 생각해요",
+   "by": "AI"
+  },
+  {
+   "from": "c80",
+   "to": "c87",
+   "why": "변의 길이로 삼각형을 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "c81",
+   "to": "c89",
+   "why": "직각으로 만나면 수직이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c89",
+   "to": "c90",
+   "why": "평행한 변의 수로 사각형을 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "c82",
+   "to": "c90",
+   "why": "직사각형·정사각형도 이 사각형에 들어가요",
+   "by": "AI"
+  },
+  {
+   "from": "c90",
+   "to": "c91",
+   "why": "변의 수로 도형 이름을 붙여요",
+   "by": "AI"
+  },
+  {
+   "from": "c82",
+   "to": "c92",
+   "why": "직사각형은 마주 보는 변의 길이가 같아요",
+   "by": "AI"
+  },
+  {
+   "from": "c103",
+   "to": "c92",
+   "why": "길이를 재는 단위가 바탕이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c92",
+   "to": "c93",
+   "why": "둘레와 넓이를 구별해요",
+   "by": "AI"
+  },
+  {
+   "from": "c29",
+   "to": "c93",
+   "why": "넓이는 가로 × 세로로 구해요",
+   "by": "AI"
+  },
+  {
+   "from": "c93",
+   "to": "c94",
+   "why": "직사각형의 반이 삼각형이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c82",
+   "to": "c95",
+   "why": "직사각형 6개로 둘러싸인 입체예요",
+   "by": "AI"
+  },
+  {
+   "from": "c95",
+   "to": "c96",
+   "why": "가로·세로·높이를 알아야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c93",
+   "to": "c96",
+   "why": "밑면의 넓이 × 높이예요",
+   "by": "AI"
+  },
+  {
+   "from": "c93",
+   "to": "c97",
+   "why": "여섯 면의 넓이를 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c95",
+   "to": "c97",
+   "why": "면이 6개임을 알아야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c95",
+   "to": "c98",
+   "why": "기둥 모양 입체로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c98",
+   "to": "c99",
+   "why": "밑면이 1개인 뿔 모양과 비교해요",
+   "by": "AI"
+  },
+  {
+   "from": "c83",
+   "to": "c100",
+   "why": "지름을 알아야 둘레를 구해요",
+   "by": "AI"
+  },
+  {
+   "from": "c70",
+   "to": "c100",
+   "why": "지름 × 3.14를 계산해요",
+   "by": "AI"
+  },
+  {
+   "from": "c100",
+   "to": "c101",
+   "why": "원주율을 써서 넓이를 구해요",
+   "by": "AI"
+  },
+  {
+   "from": "c93",
+   "to": "c101",
+   "why": "넓이의 뜻(1cm²가 몇 개)이 바탕이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c102",
+   "to": "c103",
+   "why": "같은 단위로 재면 정확해요",
+   "by": "AI"
+  },
+  {
+   "from": "c103",
+   "to": "c104",
+   "why": "100cm를 1m로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c104",
+   "to": "c105",
+   "why": "m와 cm를 함께 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c09",
+   "to": "c105",
+   "why": "자릿값으로 바꾸어요",
+   "by": "AI"
+  },
+  {
+   "from": "c01",
+   "to": "c106",
+   "why": "시계의 숫자를 읽어요",
+   "by": "AI"
+  },
+  {
+   "from": "c106",
+   "to": "c107",
+   "why": "긴바늘로 분을 읽어요",
+   "by": "AI"
+  },
+  {
+   "from": "c10",
+   "to": "c107",
+   "why": "5씩 뛰어 세어 분을 구해요",
+   "by": "AI"
+  },
+  {
+   "from": "c107",
+   "to": "c108",
+   "why": "긴바늘이 한 바퀴 돌면 1시간이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c108",
+   "to": "c109",
+   "why": "60분을 1시간으로 바꾸어요",
+   "by": "AI"
+  },
+  {
+   "from": "c20",
+   "to": "c109",
+   "why": "받아올림처럼 계산해요",
+   "by": "AI"
+  },
+  {
+   "from": "c108",
+   "to": "c110",
+   "why": "분보다 작은 단위를 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "c25",
+   "to": "c111",
+   "why": "1000이 같은 크기 단위를 바꿀 때 쓰여요",
+   "by": "AI"
+  },
+  {
+   "from": "c111",
+   "to": "c112",
+   "why": "같은 방법으로 무게 단위를 바꿔요",
+   "by": "AI"
+  },
+  {
+   "from": "c105",
+   "to": "c112",
+   "why": "큰 단위와 작은 단위를 함께 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c05",
+   "to": "c113",
+   "why": "나눈 것을 세어 더해요",
+   "by": "AI"
+  },
+  {
+   "from": "c113",
+   "to": "c114",
+   "why": "분류한 수를 표에 적어요",
+   "by": "AI"
+  },
+  {
+   "from": "c114",
+   "to": "c115",
+   "why": "표를 그래프로 바꿔요",
+   "by": "AI"
+  },
+  {
+   "from": "c115",
+   "to": "c116",
+   "why": "그림 하나가 나타내는 수를 정해요",
+   "by": "AI"
+  },
+  {
+   "from": "c09",
+   "to": "c116",
+   "why": "10과 1로 수를 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c116",
+   "to": "c117",
+   "why": "눈금 한 칸의 크기를 읽어요",
+   "by": "AI"
+  },
+  {
+   "from": "c115",
+   "to": "c117",
+   "why": "막대의 높이로 비교해요",
+   "by": "AI"
+  },
+  {
+   "from": "c117",
+   "to": "c118",
+   "why": "시간에 따른 변화를 선으로 이어요",
+   "by": "AI"
+  },
+  {
+   "from": "c33",
+   "to": "c119",
+   "why": "나누어 고르게 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c17",
+   "to": "c119",
+   "why": "모두 더한 뒤 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "c113",
+   "to": "c120",
+   "why": "경우를 나누어 생각해요",
+   "by": "AI"
+  },
+  {
+   "from": "c128",
+   "to": "c121",
+   "why": "전체를 100%로 보고 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "c121",
+   "to": "c122",
+   "why": "%를 분수로 바꾸어요",
+   "by": "AI"
+  },
+  {
+   "from": "c62",
+   "to": "c122",
+   "why": "분수를 약분해 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c03",
+   "to": "c123",
+   "why": "순서를 따라 다음을 찾아요",
+   "by": "AI"
+  },
+  {
+   "from": "c123",
+   "to": "c124",
+   "why": "모양 규칙을 수 규칙으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c10",
+   "to": "c124",
+   "why": "뛰어 세기가 수 배열이에요",
+   "by": "AI"
+  },
+  {
+   "from": "c124",
+   "to": "c125",
+   "why": "더하는 규칙을 곱하는 규칙으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "c125",
+   "to": "c126",
+   "why": "두 양이 함께 변하는 규칙을 찾아요",
+   "by": "AI"
+  },
+  {
+   "from": "c29",
+   "to": "c126",
+   "why": "곱셈으로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c126",
+   "to": "c127",
+   "why": "두 양을 비로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c36",
+   "to": "c127",
+   "why": "비율을 분수로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c127",
+   "to": "c128",
+   "why": "비율에 100을 곱해요",
+   "by": "AI"
+  },
+  {
+   "from": "c53",
+   "to": "c128",
+   "why": "소수 두 자리를 알아야 해요",
+   "by": "AI"
+  },
+  {
+   "from": "c127",
+   "to": "c129",
+   "why": "비율이 같은 두 비를 식으로 나타내요",
+   "by": "AI"
+  },
+  {
+   "from": "c129",
+   "to": "c130",
+   "why": "전체를 비의 합으로 나누어요",
+   "by": "AI"
+  },
+  {
+   "from": "c45",
+   "to": "c130",
+   "why": "전체의 분수만큼을 구해요",
+   "by": "AI"
+  }
+ ]
+}

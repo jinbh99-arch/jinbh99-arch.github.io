@@ -1,0 +1,933 @@
+{
+ "version": "0.1",
+ "built": "2026-11-06",
+ "subject": "science",
+ "scope": "3~6학년 과학",
+ "note": "개념 이름·연결·이유·질문은 AI가 만든 것으로 교사 검토 전입니다. 단원은 점검 항목·연결 자료의 단원 이름을 따릅니다.",
+ "concepts": [
+  {
+   "id": "cs01",
+   "unit_key": "3-1 힘과 우리 생활",
+   "grade": 3,
+   "semester": 1,
+   "name": "무게 비교하기",
+   "ask": "양손에 공책과 두꺼운 사전을 들면 어느 쪽이 더 무거울까요?",
+   "answer": "사전",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cs02",
+   "unit_key": "3-1 힘과 우리 생활",
+   "grade": 3,
+   "semester": 1,
+   "name": "수평잡기(받침점과 거리)",
+   "ask": "시소에서 무거운 사람이 받침점 가까이 앉으면 어떻게 될까요?",
+   "answer": "수평을 잡을 수 있다",
+   "calc_checked": false,
+   "checks": [
+    "s3-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs03",
+   "unit_key": "3-1 동물의 생활",
+   "grade": 3,
+   "semester": 1,
+   "name": "동물의 생김새 살피기",
+   "ask": "참새와 붕어 중 날개가 있는 동물은 무엇일까요?",
+   "answer": "참새",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cs04",
+   "unit_key": "3-1 동물의 생활",
+   "grade": 3,
+   "semester": 1,
+   "name": "기준을 정해 나누기(분류)",
+   "ask": "동물을 ‘다리가 있다/없다’로 나누면 뱀은 어느 쪽일까요?",
+   "answer": "다리가 없다",
+   "calc_checked": false,
+   "checks": [
+    "s3-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs05",
+   "unit_key": "3-1 식물의 생활",
+   "grade": 3,
+   "semester": 1,
+   "name": "식물의 부분(뿌리·줄기·잎)",
+   "ask": "식물에서 땅속에 있는 부분은 무엇일까요?",
+   "answer": "뿌리",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cs06",
+   "unit_key": "3-1 식물의 생활",
+   "grade": 3,
+   "semester": 1,
+   "name": "사는 곳에 맞는 생김새",
+   "ask": "선인장의 잎이 가시처럼 생긴 까닭은 무엇일까요?",
+   "answer": "몸속 물이 덜 빠져나가게",
+   "calc_checked": false,
+   "checks": [
+    "s3-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs07",
+   "unit_key": "3-1 생물의 한살이",
+   "grade": 3,
+   "semester": 1,
+   "name": "동물의 한살이",
+   "ask": "배추흰나비 애벌레 다음 단계는 무엇일까요?",
+   "answer": "번데기",
+   "calc_checked": false,
+   "checks": [
+    "s3-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs08",
+   "unit_key": "3-2 물체와 물질",
+   "grade": 3,
+   "semester": 2,
+   "name": "물체와 물질 구별",
+   "ask": "유리컵을 만든 재료(유리)를 무엇이라고 할까요?",
+   "answer": "물질",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cs09",
+   "unit_key": "3-2 물체와 물질",
+   "grade": 3,
+   "semester": 2,
+   "name": "고체·액체·기체",
+   "ask": "주스는 고체, 액체, 기체 중 무엇일까요?",
+   "answer": "액체",
+   "calc_checked": false,
+   "checks": [
+    "s3-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs10",
+   "unit_key": "3-2 소리의 성질",
+   "grade": 3,
+   "semester": 2,
+   "name": "소리는 떨림으로 생겨요",
+   "ask": "소리 나는 스피커에 손을 대면 어떤 느낌이 들까요?",
+   "answer": "떨림이 느껴진다",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cs11",
+   "unit_key": "3-2 소리의 성질",
+   "grade": 3,
+   "semester": 2,
+   "name": "소리의 크기와 높낮이",
+   "ask": "북을 세게 치면 소리는 어떻게 될까요?",
+   "answer": "커진다",
+   "calc_checked": false,
+   "checks": [
+    "s3-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs12",
+   "unit_key": "3-2 지구와 바다",
+   "grade": 3,
+   "semester": 2,
+   "name": "바닷물과 육지의 물",
+   "ask": "바닷물을 맛보면 어떤 맛일까요?",
+   "answer": "짜다",
+   "calc_checked": false,
+   "checks": [
+    "s3-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs13",
+   "unit_key": "3-2 감염병과 건강한 생활",
+   "grade": 3,
+   "semester": 2,
+   "name": "감염병이 옮는 길",
+   "ask": "감기 같은 감염병은 어떻게 다른 사람에게 옮을까요?",
+   "answer": "기침·침·손을 통해",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cs14",
+   "unit_key": "3-2 감염병과 건강한 생활",
+   "grade": 3,
+   "semester": 2,
+   "name": "손 씻기와 기침 예절",
+   "ask": "기침할 때 무엇으로 입을 가릴까요?",
+   "answer": "옷소매",
+   "calc_checked": false,
+   "checks": [
+    "s3-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs15",
+   "unit_key": "4-1 자석의 이용",
+   "grade": 4,
+   "semester": 1,
+   "name": "자석에 붙는 물체",
+   "ask": "클립과 지우개 중 자석에 붙는 것은 무엇일까요?",
+   "answer": "클립",
+   "calc_checked": false,
+   "checks": [
+    "s4-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs16",
+   "unit_key": "4-1 자석의 이용",
+   "grade": 4,
+   "semester": 1,
+   "name": "자석의 극(밀고 당기기)",
+   "ask": "자석의 N극과 N극을 가까이하면 어떻게 될까요?",
+   "answer": "밀어낸다",
+   "calc_checked": false,
+   "checks": [
+    "s4-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs17",
+   "unit_key": "4-1 물의 상태 변화",
+   "grade": 4,
+   "semester": 1,
+   "name": "물의 세 가지 상태",
+   "ask": "얼음, 물, 수증기 중 기체는 무엇일까요?",
+   "answer": "수증기",
+   "calc_checked": false,
+   "checks": [
+    "s4-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs18",
+   "unit_key": "4-1 물의 상태 변화",
+   "grade": 4,
+   "semester": 1,
+   "name": "증발과 끓음",
+   "ask": "젖은 빨래가 마르는 까닭은 무엇일까요?",
+   "answer": "물이 증발해서",
+   "calc_checked": false,
+   "checks": [
+    "s4-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs19",
+   "unit_key": "4-1 물의 상태 변화",
+   "grade": 4,
+   "semester": 1,
+   "name": "응결",
+   "ask": "차가운 컵 바깥에 물방울이 맺히는 현상은 무엇일까요?",
+   "answer": "응결",
+   "calc_checked": false,
+   "checks": [
+    "s4-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs20",
+   "unit_key": "4-1 땅의 변화",
+   "grade": 4,
+   "semester": 1,
+   "name": "흐르는 물의 침식·운반·퇴적",
+   "ask": "흐르는 물이 땅을 깎는 것을 무엇이라고 할까요?",
+   "answer": "침식",
+   "calc_checked": false,
+   "checks": [
+    "s4-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs21",
+   "unit_key": "4-1 다양한 생물과 우리 생활",
+   "grade": 4,
+   "semester": 1,
+   "name": "곰팡이·세균 같은 작은 생물",
+   "ask": "곰팡이가 잘 자라는 곳은 어떤 곳일까요?",
+   "answer": "따뜻하고 축축한 곳",
+   "calc_checked": false,
+   "checks": [
+    "s4-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs22",
+   "unit_key": "4-2 밤하늘 관찰",
+   "grade": 4,
+   "semester": 2,
+   "name": "달의 모양 변화",
+   "ask": "초승달 다음에 보이는 달은 무엇일까요?",
+   "answer": "상현달",
+   "calc_checked": false,
+   "checks": [
+    "s4-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs23",
+   "unit_key": "4-2 생물과 환경",
+   "grade": 4,
+   "semester": 2,
+   "name": "생산자와 소비자",
+   "ask": "햇빛으로 스스로 양분을 만드는 생물은 무엇일까요?",
+   "answer": "식물",
+   "calc_checked": false,
+   "checks": [
+    "s4-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs24",
+   "unit_key": "4-2 생물과 환경",
+   "grade": 4,
+   "semester": 2,
+   "name": "먹이 사슬과 먹이 그물",
+   "ask": "풀 → 메뚜기 → 개구리에서 메뚜기를 먹는 것은 무엇일까요?",
+   "answer": "개구리",
+   "calc_checked": false,
+   "checks": [
+    "s4-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs25",
+   "unit_key": "4-2 여러 가지 기체",
+   "grade": 4,
+   "semester": 2,
+   "name": "온도·압력에 따른 기체 부피",
+   "ask": "풍선을 따뜻한 곳에 두면 부피는 어떻게 될까요?",
+   "answer": "커진다",
+   "calc_checked": false,
+   "checks": [
+    "s4-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs26",
+   "unit_key": "4-2 기후 변화와 우리생활",
+   "grade": 4,
+   "semester": 2,
+   "name": "온실가스와 기후 변화",
+   "ask": "지구가 점점 더워지는 주된 까닭은 무엇일까요?",
+   "answer": "온실가스가 늘어서",
+   "calc_checked": false,
+   "checks": [
+    "s4-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs27",
+   "unit_key": "5-1 지층과 화석",
+   "grade": 5,
+   "semester": 1,
+   "name": "지층이 쌓이는 순서",
+   "ask": "뒤집히지 않은 지층에서 먼저 쌓인 층은 어디일까요?",
+   "answer": "아래층",
+   "calc_checked": false,
+   "checks": [
+    "s5-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs28",
+   "unit_key": "5-1 빛의 성질",
+   "grade": 5,
+   "semester": 1,
+   "name": "빛의 굴절",
+   "ask": "물속 젓가락이 꺾여 보이는 까닭은 무엇일까요?",
+   "answer": "빛이 굴절해서",
+   "calc_checked": false,
+   "checks": [
+    "s5-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs29",
+   "unit_key": "5-1 용해와 용액",
+   "grade": 5,
+   "semester": 1,
+   "name": "용해와 용액",
+   "ask": "설탕이 물에 녹는 현상을 무엇이라고 할까요?",
+   "answer": "용해",
+   "calc_checked": false,
+   "checks": [
+    "s5-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs30",
+   "unit_key": "5-1 용해와 용액",
+   "grade": 5,
+   "semester": 1,
+   "name": "물질마다 녹는 양이 달라요",
+   "ask": "같은 양의 물에 소금과 설탕이 녹는 양은 같을까요?",
+   "answer": "다르다",
+   "calc_checked": false,
+   "checks": [
+    "s5-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs31",
+   "unit_key": "5-1 우리 몸의 구조와 기능",
+   "grade": 5,
+   "semester": 1,
+   "name": "소화 기관의 순서",
+   "ask": "입 → 식도 → 위 다음에 음식물이 가는 곳은 어디일까요?",
+   "answer": "작은창자",
+   "calc_checked": false,
+   "checks": [
+    "s5-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs32",
+   "unit_key": "5-2 혼합물의 분리",
+   "grade": 5,
+   "semester": 2,
+   "name": "성질을 이용해 나누기",
+   "ask": "철 가루와 모래를 나누려면 무엇을 쓰면 될까요?",
+   "answer": "자석",
+   "calc_checked": false,
+   "checks": [
+    "s5-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs33",
+   "unit_key": "5-2 날씨와 우리 생활",
+   "grade": 5,
+   "semester": 2,
+   "name": "이슬·안개·구름",
+   "ask": "이슬은 공기 속 수증기가 어떻게 되어 생길까요?",
+   "answer": "응결해서",
+   "calc_checked": false,
+   "checks": [
+    "s5-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs34",
+   "unit_key": "5-2 열과 우리 생활",
+   "grade": 5,
+   "semester": 2,
+   "name": "온도와 열의 이동 방향",
+   "ask": "뜨거운 물체와 차가운 물체가 닿으면 열은 어느 쪽으로 갈까요?",
+   "answer": "뜨거운 쪽에서 차가운 쪽으로",
+   "calc_checked": false,
+   "checks": [
+    "s5-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs35",
+   "unit_key": "5-2 열과 우리 생활",
+   "grade": 5,
+   "semester": 2,
+   "name": "전도·대류·복사",
+   "ask": "국에 담긴 숟가락 손잡이까지 뜨거워지는 열의 이동은 무엇일까요?",
+   "answer": "전도",
+   "calc_checked": false,
+   "checks": [
+    "s5-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs36",
+   "unit_key": "5-2 자원과 에너지",
+   "grade": 5,
+   "semester": 2,
+   "name": "에너지 자원과 재생에너지",
+   "ask": "햇빛·바람처럼 다시 쓸 수 있는 에너지를 무엇이라고 할까요?",
+   "answer": "재생에너지",
+   "calc_checked": false,
+   "checks": [
+    "s5-8"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs37",
+   "unit_key": "6-1 산과 염기",
+   "grade": 6,
+   "semester": 1,
+   "name": "지시약으로 산·염기 구별",
+   "ask": "푸른색 리트머스 종이를 붉게 만드는 용액은 무엇일까요?",
+   "answer": "산성 용액",
+   "calc_checked": false,
+   "checks": [
+    "s6-1"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs38",
+   "unit_key": "6-1 물체의 운동",
+   "grade": 6,
+   "semester": 1,
+   "name": "속력 = 이동 거리 ÷ 걸린 시간",
+   "ask": "60km를 3시간 동안 가면 속력은 얼마일까요?",
+   "answer": "시속 20km",
+   "calc_checked": true,
+   "checks": [
+    "s6-2"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs39",
+   "unit_key": "6-1 식물의 구조와 기능",
+   "grade": 6,
+   "semester": 1,
+   "name": "뿌리·줄기·잎이 하는 일",
+   "ask": "식물에서 햇빛을 받아 양분을 만드는 부분은 어디일까요?",
+   "answer": "잎",
+   "calc_checked": false,
+   "checks": [
+    "s6-3"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs40",
+   "unit_key": "6-1 지구의 운동",
+   "grade": 6,
+   "semester": 1,
+   "name": "자전과 공전",
+   "ask": "지구가 스스로 한 바퀴 도는 것을 무엇이라고 할까요?",
+   "answer": "자전",
+   "calc_checked": false,
+   "checks": [
+    "s6-4"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs41",
+   "unit_key": "6-2 계절의 변화",
+   "grade": 6,
+   "semester": 2,
+   "name": "태양 높이와 계절",
+   "ask": "여름에 태양은 높이 뜰까요, 낮게 뜰까요?",
+   "answer": "높이 뜬다",
+   "calc_checked": false,
+   "checks": [
+    "s6-5"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs42",
+   "unit_key": "6-2 물질의 연소",
+   "grade": 6,
+   "semester": 2,
+   "name": "타는 데 필요한 세 가지",
+   "ask": "물질이 타려면 탈 물질, 산소 말고 무엇이 필요할까요?",
+   "answer": "발화점 이상의 온도",
+   "calc_checked": false,
+   "checks": [
+    "s6-6"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs43",
+   "unit_key": "6-2 전기의 이용",
+   "grade": 6,
+   "semester": 2,
+   "name": "전기 회로",
+   "ask": "전구에 불이 켜지려면 전지·전선·전구를 어떻게 이어야 할까요?",
+   "answer": "끊어진 곳 없이 이어야 한다",
+   "calc_checked": false,
+   "checks": [
+    "s6-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs44",
+   "unit_key": "6-2 전기의 이용",
+   "grade": 6,
+   "semester": 2,
+   "name": "전자석",
+   "ask": "전류가 흐를 때만 자석이 되는 것은 무엇일까요?",
+   "answer": "전자석",
+   "calc_checked": false,
+   "checks": [
+    "s6-7"
+   ],
+   "by": "AI"
+  },
+  {
+   "id": "cs45",
+   "unit_key": "4-2 밤하늘 관찰",
+   "grade": 4,
+   "semester": 2,
+   "name": "달은 햇빛을 반사해 빛나요",
+   "ask": "달은 스스로 빛을 낼까요?",
+   "answer": "아니요, 햇빛을 반사해 밝게 보여요",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cs46",
+   "unit_key": "5-1 빛의 성질",
+   "grade": 5,
+   "semester": 1,
+   "name": "빛의 직진과 그림자",
+   "ask": "빛이 곧게 나아가다 물체에 막혀 생기는 것은 무엇일까요?",
+   "answer": "그림자",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cs47",
+   "unit_key": "5-1 우리 몸의 구조와 기능",
+   "grade": 5,
+   "semester": 1,
+   "name": "우리 몸의 여러 기관",
+   "ask": "음식물을 잘게 부수고 영양소를 흡수하는 기관들을 무엇이라고 할까요?",
+   "answer": "소화 기관",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  },
+  {
+   "id": "cs48",
+   "unit_key": "6-1 물체의 운동",
+   "grade": 6,
+   "semester": 1,
+   "name": "물체의 운동 나타내기",
+   "ask": "물체의 운동은 무엇과 무엇으로 나타낼까요?",
+   "answer": "걸린 시간과 이동 거리",
+   "calc_checked": false,
+   "checks": [],
+   "by": "AI"
+  }
+ ],
+ "edges": [
+  {
+   "from": "cs01",
+   "to": "cs02",
+   "why": "무게를 비교할 수 있어야 수평잡기를 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs03",
+   "to": "cs04",
+   "why": "생김새를 살펴야 기준을 정해 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "cs05",
+   "to": "cs06",
+   "why": "식물의 부분을 알아야 생김새의 쓸모를 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "cs03",
+   "to": "cs07",
+   "why": "자라며 생김새가 바뀌는 것을 봐요",
+   "by": "AI"
+  },
+  {
+   "from": "cs08",
+   "to": "cs09",
+   "why": "물체를 이루는 물질을 상태로 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "cs10",
+   "to": "cs11",
+   "why": "떨림을 알아야 크기·높낮이를 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs09",
+   "to": "cs12",
+   "why": "물(액체)에 녹아 있는 것을 살펴요",
+   "by": "AI"
+  },
+  {
+   "from": "cs13",
+   "to": "cs14",
+   "why": "옮는 길을 알아야 막는 방법을 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "cs08",
+   "to": "cs15",
+   "why": "무엇으로 만든 물체인지 알아야 자석에 붙는지 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "cs15",
+   "to": "cs16",
+   "why": "자석의 성질을 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cs09",
+   "to": "cs17",
+   "why": "고체·액체·기체를 알아야 물의 세 상태를 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "cs17",
+   "to": "cs18",
+   "why": "물이 수증기로 바뀌는 것을 봐요",
+   "by": "AI"
+  },
+  {
+   "from": "cs17",
+   "to": "cs19",
+   "why": "수증기가 물로 바뀌는 것을 봐요",
+   "by": "AI"
+  },
+  {
+   "from": "cs12",
+   "to": "cs20",
+   "why": "육지의 물이 흐르며 땅을 바꿔요",
+   "by": "AI"
+  },
+  {
+   "from": "cs13",
+   "to": "cs21",
+   "why": "세균 같은 작은 생물이 병을 옮기기도 해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs04",
+   "to": "cs21",
+   "why": "생물을 나누는 눈으로 작은 생물을 봐요",
+   "by": "AI"
+  },
+  {
+   "from": "cs04",
+   "to": "cs23",
+   "why": "생물을 하는 일로 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "cs06",
+   "to": "cs23",
+   "why": "식물이 사는 방식을 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs23",
+   "to": "cs24",
+   "why": "생산자와 소비자가 먹이로 이어져요",
+   "by": "AI"
+  },
+  {
+   "from": "cs09",
+   "to": "cs25",
+   "why": "기체의 성질을 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cs25",
+   "to": "cs26",
+   "why": "공기 속 기체를 알아야 온실가스를 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs20",
+   "to": "cs27",
+   "why": "퇴적을 알아야 지층이 쌓이는 것을 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs09",
+   "to": "cs29",
+   "why": "고체가 액체에 녹는 것을 봐요",
+   "by": "AI"
+  },
+  {
+   "from": "cs29",
+   "to": "cs30",
+   "why": "녹는 양을 비교해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs15",
+   "to": "cs32",
+   "why": "자석에 붙는 성질로 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "cs18",
+   "to": "cs32",
+   "why": "증발로 녹은 물질을 얻어요",
+   "by": "AI"
+  },
+  {
+   "from": "cs29",
+   "to": "cs32",
+   "why": "녹는 성질로 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "cs19",
+   "to": "cs33",
+   "why": "응결을 알아야 이슬·구름을 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs17",
+   "to": "cs34",
+   "why": "온도에 따라 상태가 바뀌는 것을 알면 열을 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs34",
+   "to": "cs35",
+   "why": "열이 이동하는 방법을 나눠요",
+   "by": "AI"
+  },
+  {
+   "from": "cs26",
+   "to": "cs36",
+   "why": "기후 변화를 줄이는 에너지를 생각해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs29",
+   "to": "cs37",
+   "why": "용액을 알아야 산성·염기성 용액을 구별해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs05",
+   "to": "cs39",
+   "why": "식물의 부분이 하는 일을 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cs18",
+   "to": "cs39",
+   "why": "증산은 잎에서 물이 증발하는 거예요",
+   "by": "AI"
+  },
+  {
+   "from": "cs22",
+   "to": "cs40",
+   "why": "달의 움직임에서 지구의 움직임으로 넓혀요",
+   "by": "AI"
+  },
+  {
+   "from": "cs40",
+   "to": "cs41",
+   "why": "공전과 기울어진 자전축으로 계절이 생겨요",
+   "by": "AI"
+  },
+  {
+   "from": "cs34",
+   "to": "cs41",
+   "why": "햇빛을 많이 받으면 기온이 올라요",
+   "by": "AI"
+  },
+  {
+   "from": "cs25",
+   "to": "cs42",
+   "why": "산소 같은 기체를 알아야 연소를 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs34",
+   "to": "cs42",
+   "why": "발화점(온도)을 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs43",
+   "to": "cs44",
+   "why": "전류가 흘러야 전자석이 돼요",
+   "by": "AI"
+  },
+  {
+   "from": "cs16",
+   "to": "cs44",
+   "why": "자석의 극을 알아야 전자석을 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs45",
+   "to": "cs22",
+   "why": "달이 햇빛을 받아 빛나는 것을 알아야 모양 변화를 이해해요",
+   "by": "AI"
+  },
+  {
+   "from": "cs46",
+   "to": "cs28",
+   "why": "빛이 곧게 나아가는 것을 알아야 꺾이는 것을 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "cs47",
+   "to": "cs31",
+   "why": "소화 기관이 무엇인지 알아야 순서를 알아요",
+   "by": "AI"
+  },
+  {
+   "from": "cs48",
+   "to": "cs38",
+   "why": "이동 거리와 걸린 시간을 알아야 속력을 구해요",
+   "by": "AI"
+  }
+ ]
+}
