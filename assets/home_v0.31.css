@@ -420,8 +420,10 @@ footer{background:#F2F4F6;color:#5F6B7A}
 .cmap-cardwrap{display:flex;flex-direction:column;height:100%}
 .cmap-card{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:center;width:100%;min-height:58px;background:#F6F8FC;border-radius:14px;padding:10px 12px;box-shadow:0 1px 2px #0000000a,0 4px 14px #191f280d;border:1.5px solid #E3E8F2;border-left:6px solid var(--navy)}
 .cmap-card.b12{border-left-color:#20A464;background:#EFFAF4}.cmap-card.b34{border-left-color:#3B5BDB;background:#EEF3FF}.cmap-card.b56{border-left-color:#F76707;background:#FFF4EB}
+.cmap-card .cmap-vis{display:block;font-size:22px;font-weight:800;letter-spacing:.3px;margin-bottom:4px;line-height:1.25;overflow-wrap:anywhere}
 .cmap-card .cg-g{display:block;font-size:12px;color:var(--muted);font-weight:700}
 .cmap-card b{display:block;font-size:15px;margin-top:1px;font-weight:800;color:var(--ink)}
+@media(max-width:360px){.cmap-card .cmap-vis{font-size:19px}}
 .cmap-card.cmap-root{background:#EAF0FF;box-shadow:0 0 0 2px var(--navy);max-width:320px;margin:0 auto;width:100%;border-left-width:6px}
 .cmap-card[aria-expanded="true"]{box-shadow:0 0 0 2px var(--navy)}
 .cmap-why{background:#FBFCFE;border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-top:4px;font-size:13px;color:#333D4B;flex:1;position:relative;z-index:1}

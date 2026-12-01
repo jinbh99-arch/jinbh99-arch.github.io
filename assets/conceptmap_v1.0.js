@@ -18,6 +18,7 @@ function unitLine(n){return n.domains&&n.domains[0]&&!n.band?n.domains[0]+' · '
 function card(n,kind,why,noPrereq){
  var b=el('button','cmap-card '+band(n.grade)+' cmap-'+kind);b.type='button';b.dataset.id=n.id;
  b.setAttribute('aria-expanded','false');
+ if(n.vis)b.append(el('span','cmap-vis',n.vis));
  b.append(el('span','cg-g',glabel(n)),el('b','',unitLine(n)));
  var detail=el('div','cmap-why');detail.hidden=true;
  if(kind==='center'){
