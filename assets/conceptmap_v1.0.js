@@ -6,9 +6,11 @@
 (function(){'use strict';
 var pick=document.getElementById('cg-pick'),tree=document.getElementById('cg-tree'),nx=document.getElementById('cg-next');
 if(!tree)return;
-var SRC=tree.dataset.src,ROOT_FB=tree.dataset.rootFallback||'',LEAF_FB=tree.dataset.leafFallback||'';
+var ASSET_V='20261201f';
+var SRC=tree.dataset.src+'?v='+ASSET_V,ROOT_FB=tree.dataset.rootFallback||'',LEAF_FB=tree.dataset.leafFallback||'';
 var N={},PRE={},NEXT={},TH={},THB={};
 var SVGNS='http://www.w3.org/2000/svg';
+var openCard=null;
 function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!==undefined)n.textContent=String(x);return n}
 function svgEl(t,attrs){var n=document.createElementNS(SVGNS,t);for(var k in attrs)n.setAttribute(k,attrs[k]);return n}
 function band(g){return g<=2?'b12':g<=4?'b34':'b56'}
@@ -31,7 +33,10 @@ function card(n,kind,why,noPrereq){
   var go=el('button','linkbtn cmap-go','➜ 이 단원 중심으로 보기');go.type='button';
   go.addEventListener('click',function(ev){ev.stopPropagation();pick.value=n.id;show(n.id);window.scrollTo(0,0)});detail.append(go)
  }
- b.addEventListener('click',function(){var open=!detail.hidden;detail.hidden=open;b.setAttribute('aria-expanded',String(!open));requestAnimationFrame(drawLines)});
+ b.addEventListener('click',function(){var wasOpen=!detail.hidden;
+  if(openCard&&openCard!==b){var od=openCard.nextSibling;if(od){od.hidden=true;openCard.setAttribute('aria-expanded','false')}}
+  detail.hidden=wasOpen;b.setAttribute('aria-expanded',String(!wasOpen));openCard=wasOpen?null:b;
+  requestAnimationFrame(drawLines)});
  var wrap=el('div','cmap-cardwrap');wrap.append(b,detail);return wrap}
 
 function row(list,kind,getNode,getWhy){
@@ -66,6 +71,7 @@ window.addEventListener('resize',onResize);
 
 function show(id){
  var n=N[id];if(!n)return;
+ openCard=null;
  var map=el('div','cmap');
  stage=el('div','cmap-stage');
  svg=svgEl('svg',{'class':'cmap-svg'});
