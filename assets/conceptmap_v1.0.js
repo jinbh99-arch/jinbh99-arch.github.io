@@ -13,7 +13,9 @@ function band(g){return g<=2?'b12':g<=4?'b34':'b56'}
 function glabel(n){return n.band?n.band:(n.grade+'학년 '+n.semester+'학기')}
 function unitLine(n){return n.domains&&n.domains[0]&&!n.band?n.domains[0]+' · '+n.unit:n.unit}
 
-function card(n,kind,why,noPrereq){
+function fullLabel(n){return glabel(n)+' '+unitLine(n)}
+
+function card(n,kind,why,noPrereq,centerNode){
  var b=el('button','cmap-card '+band(n.grade)+' cmap-'+kind);b.type='button';b.dataset.id=n.id;
  b.setAttribute('aria-expanded','false');
  b.append(el('span','cg-g',glabel(n)),el('b','',unitLine(n)));
@@ -23,16 +25,18 @@ function card(n,kind,why,noPrereq){
   if(n.ai_what)detail.append(el('p','',n.ai_what));
   else if(!noPrereq)detail.append(el('p','',ROOT_FB||'이 단원 자체를 설명해 주세요.'));
  }else{
-  detail.append(el('p','','왜 이어지나요? '+why));
+  var flow=kind==='pre'?(fullLabel(n)+' → '+fullLabel(centerNode)):(fullLabel(centerNode)+' → '+fullLabel(n));
+  detail.append(el('p','cmap-flow',flow));
+  detail.append(el('p','cmap-reason','왜 이어지나요? '+why));
   var go=el('button','linkbtn cmap-go','➜ 이 단원 중심으로 보기');go.type='button';
   go.addEventListener('click',function(ev){ev.stopPropagation();pick.value=n.id;show(n.id);window.scrollTo(0,0)});detail.append(go)
  }
  b.addEventListener('click',function(){var open=!detail.hidden;detail.hidden=open;b.setAttribute('aria-expanded',String(!open))});
  var wrap=el('div','cmap-cardwrap');wrap.append(b,detail);return wrap}
 
-function row(list,kind,getNode,getWhy){
+function row(list,kind,getNode,getWhy,centerNode){
  var r=el('div','cmap-row cmap-row-'+kind);
- list.forEach(function(e){r.append(card(getNode(e),kind,getWhy(e)))});
+ list.forEach(function(e){r.append(card(getNode(e),kind,getWhy(e),false,centerNode))});
  return r}
 
 function chips(h,L,f){if(!L.length)return;var h2=el('h2','',h);nx.append(h2);var c=el('div','cg-chips');
@@ -43,12 +47,12 @@ function show(id){
  var n=N[id];if(!n)return;
  var map=el('div','cmap');
  var pres=PRE[id]||[],nexts=NEXT[id]||[];
- if(pres.length){map.append(row(pres,'pre',function(e){return N[e.from]},function(e){return e.why}));
+ if(pres.length){map.append(row(pres,'pre',function(e){return N[e.from]},function(e){return e.why},n));
   map.append(el('div','cmap-arrow','↓'))}
  var centerWrap=card(n,'center',null,!pres.length);centerWrap.querySelector('.cmap-card').classList.add('cmap-root');
  map.append(centerWrap);
  if(nexts.length){map.append(el('div','cmap-arrow','↓'));
-  map.append(row(nexts,'next',function(e){return N[e.to]},function(e){return e.why}))}
+  map.append(row(nexts,'next',function(e){return N[e.to]},function(e){return e.why},n))}
  tree.replaceChildren(map);
  nx.replaceChildren();chips('같은 주제의 앞 단원',THB[id]||[],function(e){return e.from});chips('같은 주제로 이어지는 다음 단원',TH[id]||[],function(e){return e.to});
  try{history.replaceState(null,'','?u='+id)}catch(e){}}
