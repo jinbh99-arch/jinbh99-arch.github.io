@@ -353,9 +353,10 @@ footer{background:#F2F4F6;color:#5F6B7A}
 
 .top .nav{gap:4px 14px}.top .nav a{font-size:15px}
 .foot-links{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 8px}.foot-links a{color:#4E5968;font-weight:600}
-.hero4{padding:22px 0 6px;display:flex;flex-direction:column;gap:10px}.hero4 h1{font-size:clamp(26px,7vw,36px);font-weight:800;line-height:1.3;margin:0 0 6px}.hero4 p{margin:0;color:var(--muted);font-size:15px}
-.hero4-pic{width:100%;max-width:220px;margin:0 auto}.hero4-pic svg{display:block;width:100%;height:auto}
-@media(min-width:620px){.hero4{flex-direction:row;align-items:center;gap:24px}.hero4-pic{max-width:200px;flex:0 0 200px;margin:0}.hero4-txt{flex:1;min-width:0}}
+.hero4{padding:10px 0 2px;display:flex;flex-direction:column;gap:6px}.hero4 h1{font-size:clamp(20px,5.6vw,30px);font-weight:800;line-height:1.26;margin:0 0 2px}.hero4 p{margin:0;color:var(--muted);font-size:14px}
+.hero4-pic{width:100%;border-radius:16px;overflow:hidden}.hero4-pic img{display:block;width:100%;height:100px;object-fit:cover;object-position:50% 30%}
+@media(min-width:460px){.hero4-pic img{height:130px}}
+@media(min-width:620px){.hero4-pic img{height:190px;border-radius:20px}}
 .spick{margin-top:10px}.spick button{min-height:46px;font-size:15px;border-radius:12px}.spick .si{width:24px;height:24px;font-size:13px}
 .ck-hint{background:#fff;border-radius:16px;padding:16px;margin:14px 0;color:var(--muted);text-align:center;box-shadow:0 1px 2px #0000000a}
 .ck-more{margin-top:6px}
@@ -374,10 +375,9 @@ footer{background:#F2F4F6;color:#5F6B7A}
 .static-all{margin:8px 0}.static-all>summary{cursor:pointer;color:var(--muted);font-size:14px;min-height:40px;display:flex;align-items:center}
 .ck-end>a,.ck-end>button{display:flex;align-items:center;justify-content:flex-start;margin:0;padding:6px 0;min-height:44px;font-size:15px;font-weight:700;background:none;border:0;color:var(--navy);text-align:left;font-family:inherit}
 /* ===== v0.15: 첫 화면 목적 질문·설명·단계 안내 ===== */
-.hero4 h1{font-size:clamp(25px,6.6vw,34px);line-height:1.32}
-.hero4 .why{color:#333D4B;font-size:16px;line-height:1.6;margin:8px 0 6px}
-.hero4 .meta{display:inline-block;background:#EDF2FF;color:var(--navy);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;margin-top:4px}
-.pick-label{font-size:15px;font-weight:700;color:#333D4B;margin:18px 0 8px}
+.hero4 .why{color:#333D4B;font-size:14px;line-height:1.5;margin:4px 0 4px}
+.hero4 .meta{display:inline-block;background:#EDF2FF;color:var(--navy);border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700;margin-top:2px}
+.pick-label{font-size:15px;font-weight:700;color:#333D4B;margin:12px 0 8px}
 .pick-label b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:7px;background:#EDF2FF;color:var(--navy);font-size:13px;margin-right:6px}
 .cklist>.ck-hint,.cklist>.static-all,.cklist>.ck-end{grid-column:1/-1}
 /* ===== v0.16: 연결 완성 ===== */
