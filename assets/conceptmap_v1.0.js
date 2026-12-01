@@ -25,6 +25,7 @@ function card(n,kind,why,noPrereq){
   if(n.ai_what)detail.append(el('p','',n.ai_what));
   else if(!noPrereq)detail.append(el('p','',ROOT_FB||'이 단원 자체를 설명해 주세요.'));
  }else{
+  if(n.ai_what)detail.append(el('p','cmap-what',n.ai_what));
   detail.append(el('p','cmap-reason','왜 이어지나요? '+why));
   var go=el('button','linkbtn cmap-go','➜ 이 단원 중심으로 보기');go.type='button';
   go.addEventListener('click',function(ev){ev.stopPropagation();pick.value=n.id;show(n.id);window.scrollTo(0,0)});detail.append(go)
@@ -54,7 +55,7 @@ function drawLines(){
  function anchor(elm,side){var r=elm.getBoundingClientRect();var x=r.left+r.width/2-sr.left;var y=(side==='top'?r.top:r.bottom)-sr.top;return{x:x,y:y}}
  function connect(fromEl,toEl,colorClass){
   var a=anchor(fromEl,'bottom'),b=anchor(toEl,'top');var midY=(a.y+b.y)/2;
-  var d='M'+a.x+','+a.y+' V'+midY+' H'+b.x+' V'+(b.y-6);
+  var d='M'+a.x+','+a.y+' C'+a.x+','+midY+' '+b.x+','+midY+' '+b.x+','+(b.y-6);
   svg.append(svgEl('path',{d:d,class:'cmap-link '+(colorClass||''),'marker-end':'url(#cmap-arrow-head)'}))}
  if(preRow){preRow.querySelectorAll('.cmap-card').forEach(function(c){connect(c,centerBtn,c.classList.contains('b12')?'cmap-link-b12':c.classList.contains('b34')?'cmap-link-b34':'cmap-link-b56')})}
  if(nextRow){nextRow.querySelectorAll('.cmap-card').forEach(function(c){connect(centerBtn,c)})}
