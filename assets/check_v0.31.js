@@ -31,15 +31,20 @@
   if(t==='basic'&&REP()&&n>0&&hasRep(id)){if(subj==='math')return MG.gen(id,n);var P=[td.basic].concat(URIAI_EV[id]);return P[n%P.length]}
   return td[t]}
  function preLv(x){var p=x.prereq||{};if(!p.grade||p.grade>=cur||p.same_unit)return cur*10;var P=items(p.grade),m=lvOf(p.grade,P),hit=P.filter(function(y){return y.unit===p.unit&&(!p.semester||y.semester===p.semester)})[0];return hit?m[hit.id]:p.grade*10+(p.semester===2?5:1)}
+ function priorFull(){ /* 설계안 2026-12-03: 이전 학년을 이 시스템에서 확인해 완전히 통과한 적이 없으면, 현재 학년 기본 레벨(cur*10)을 그냥 보장해 주지 않는다 */
+  if(cur<=1)return true;var P=items(cur-1);if(!P.length)return true;
+  var sState=state,sCur=cur;state=load(cur-1);cur=cur-1;var M=REP();
+  var ok=M?P.every(function(x){return state[x.id]==='good'&&cnt(x.id)>=9}):P.every(function(x){return state[x.id]==='good'&&state['q:'+x.id]==='ok'});
+  state=sState;cur=sCur;return ok}
  function level(){var L=items(cur).slice().sort(function(a,b){return(subj==='english'?0:a.semester)-(subj==='english'?0:b.semester)});if(!L.length)return null;if(!L.some(function(x){return state[x.id]}))return null;var M=REP(),m=lvOf(cur,L),lo=null,brk=null;
   for(var i=0;i<L.length;i++){var x=L[i],g=state[x.id]==='good',ok=M?(g&&cnt(x.id)>=m[x.id]%10):g;if(ok)lo=m[x.id];else{brk=x;break}}
-  var weak=!!(brk&&(state[brk.id]==='no'||state[brk.id]==='unsure'));
-  if(lo===null)lo=weak?preLv(brk):cur*10;
+  var weak=!!(brk&&(state[brk.id]==='no'||state[brk.id]==='unsure')),priorUnconfirmed=false;
+  if(lo===null){if(weak)lo=preLv(brk);else if(!priorFull()){lo=Math.max(10,(cur-1)*10);priorUnconfirmed=true}else lo=cur*10}
   var G=L.filter(function(x){return state[x.id]==='good'}),hi=G.length?Math.max.apply(null,G.map(function(x){return m[x.id]})):cur*10;
   var full=M?L.every(function(x){return state[x.id]==='good'&&cnt(x.id)>=9}):L.every(function(x){return state[x.id]==='good'&&state['q:'+x.id]==='ok'});
   if(full){lo=hi=cur*10+9}if(hi<lo)hi=lo;
   var st=[0,0,0,0];if(M)L.forEach(function(x){if(state[x.id]!=='good')return;var s=stage(cnt(x.id));if(s)st[Number(s[2].slice(2))-1]++});
-  return {lo:lo,hi:hi,brk:brk,weak:weak,need:(M&&brk&&state[brk.id]==='good')?(m[brk.id]%10)-cnt(brk.id):0,brkLv:brk?m[brk.id]:0,M:M,st:st,
+  return {lo:lo,hi:hi,brk:brk,weak:weak,priorUnconfirmed:priorUnconfirmed,need:(M&&brk&&state[brk.id]==='good')?(m[brk.id]%10)-cnt(brk.id):0,brkLv:brk?m[brk.id]:0,M:M,st:st,
    maybe:M?G.filter(function(x){return cnt(x.id)===0}).length:G.filter(function(x){return state['q:'+x.id]!=='ok'}).length,todo:L.filter(function(x){return!state[x.id]}).length,n:L.length}}
  function lvText(r){return r.lo===r.hi?('레벨 '+r.lo):('레벨 '+r.lo+'~'+r.hi)}
  function lvCard(r){var cv=document.createElement('canvas');cv.width=1080;cv.height=720;var x=cv.getContext('2d'),F='Pretendard Variable, Pretendard, sans-serif';
@@ -58,11 +63,12 @@
   else if(!(window.matchMedia&&matchMedia('(pointer: coarse)').matches)){try{var a=document.createElement('a');a.href=u;a.download=nm;document.body.append(a);a.click();setTimeout(function(){a.remove()},1500)}catch(e){}}},'image/png')}
  function updLevel(){var bx=document.getElementById('level-box');if(!bx)return;var r=level();bx.replaceChildren();
   bx.append(el('h3','','우리 아이 '+SN[subj]+' 레벨'));
-  if(!r){bx.append(el('p','lv-empty','아래 항목에 답하면 레벨이 나와요. 3학년은 30, 4학년은 40에서 시작해요.'));return}
+  if(!r){bx.append(el('p','lv-empty','아래 항목에 답하면 레벨이 나와요. '+cur+'학년은 보통 '+cur*10+'부터 시작하지만, 이전 학년을 확인한 적이 없으면 더 낮게 나올 수 있어요.'));return}
   bx.append(el('p','lv-num',lvText(r)));
   var why=el('ul','lv-why');
   if(r.lo===cur*10+9)why.append(el('li','',cur+'학년 '+SN[subj]+((subj==='math'||subj==='science')?'을':'를')+(r.M?' 모든 항목에서 학습 점수를 가득 쌓았어요!':' 확인 문제까지 모두 통과했어요!')));
   else if(r.weak)why.append(el('li','','「'+r.brk.can_do+'」부터 다시 보면 레벨이 올라가요.'+(r.lo<cur*10?' 먼저 알아야 할 앞 학년 내용까지 내려가서 계산했어요.':'')));
+  else if(r.priorUnconfirmed)why.append(el('li','',(cur-1)+'학년 내용을 아직 확인하지 않아서 레벨을 보수적으로 계산했어요. '+(cur-1)+'학년도 확인해 보면 더 정확해져요.'));
   else if(r.need>0)why.append(el('li','lv-need','「'+r.brk.can_do+'」 확인 문제에서 학습 점수를 '+r.need+'점 더 쌓으면 레벨 '+r.brkLv+'까지 올라가요.'));
   if(r.todo&&r.lo!==cur*10+9)why.append(el('li','','아직 안 한 항목이 '+r.todo+'개 있어요. 더 확인할수록 범위가 좁아져요.'));
   if(r.maybe)why.append(el('li','',r.M?('‘알아요’만 누른 '+r.maybe+'개는 확인 문제를 맞혀야 레벨에 들어가요.'):('‘알아요’ '+r.maybe+'개는 확인 문제로 확실히 하면 더 정확해져요.')));
