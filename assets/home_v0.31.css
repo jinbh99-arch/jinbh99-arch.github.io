@@ -268,6 +268,19 @@ footer{padding:26px 0 40px;font-size:13px;color:var(--muted)}
 .gcards-sm .gcard{padding:12px 14px}.gcards-sm .gcard b{font-size:15px;margin-bottom:3px}.gcards-sm .gcard span{font-size:13px}
 .concept-fig{margin:16px 0;text-align:center}.concept-fig svg{width:150px;height:150px}.concept-fig figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .gcard{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink)}
+.hubgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 24px}
+.hubcard{display:block;background:#fff;border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);box-shadow:0 1px 2px #0000000a,0 4px 14px #191f280d}
+.hubcard-wide{grid-column:1/-1;background:#fff;border-radius:16px;padding:16px;box-shadow:0 1px 2px #0000000a,0 4px 14px #191f280d}
+.hubcard-wide>a{display:block;text-decoration:none;color:var(--ink)}
+.hubicon{width:48px;height:48px;margin-bottom:8px}
+.hubicon svg,.hubicon img{width:100%;height:100%;display:block}
+.hubicon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;width:64px;height:48px;margin-bottom:8px}
+.hubicon-grid img{width:18px;height:18px}
+.hubcard b,.hubcard-wide b{display:block;font-size:16px;margin:0 0 4px}
+.hubcard span,.hubcard-wide span{font-size:13px;color:var(--muted);display:block}
+.hubchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.hubchips a{background:#F5F7FF;color:var(--navy);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.hubchips a:active{background:#E3E9FF}
 .gcard b{display:block;font-size:17px;margin-bottom:6px;color:var(--navy)}.gcard span{font-size:14px;color:var(--muted)}
 .guide-link{display:inline-block;margin:4px 0 0;font-weight:700}
 /* ===== v0.13: 정돈된 디자인(사람 그림 없음) ===== */
