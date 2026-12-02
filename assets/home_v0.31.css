@@ -269,13 +269,17 @@ footer{padding:26px 0 40px;font-size:13px;color:var(--muted)}
 .concept-fig{margin:16px 0;text-align:center}.concept-fig svg{width:150px;height:150px}.concept-fig figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .gcard{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink)}
 .hubgrid{display:grid;gap:14px;margin:16px 0 24px}
-.hubcard-wide{background:#fff;border-radius:16px;padding:14px;box-shadow:0 1px 2px #0000000a,0 4px 14px #191f280d}
+.hubcard-wide{background:#fff;border-radius:16px;padding:14px;box-shadow:0 1px 2px #0000000a,0 4px 14px #191f280d;transition:transform .12s,box-shadow .12s}
 .hubcard-wide>a{display:block;text-decoration:none;color:var(--ink)}
-.hubpic{width:100%;border-radius:12px;overflow:hidden;margin-bottom:10px;background:#F2F4F6}
+.hubcard-wide>a:active{transform:scale(.98)}
+.hubcard-wide:has(>a:active){box-shadow:0 1px 2px #0000000a,0 2px 6px #191f280d}
+.hubpic{width:100%;border-radius:12px;overflow:hidden;margin-bottom:10px;background:#F2F4F6;position:relative}
 .hubpic img{display:block;width:100%;height:130px;object-fit:cover}
 @media(min-width:460px){.hubpic img{height:160px}}
+.hubpic::after{content:"";position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/18px no-repeat;box-shadow:0 2px 6px #0003}
 .hubcard-wide b{display:block;font-size:17px;margin:0 0 4px}
 .hubcard-wide span{font-size:13px;color:var(--muted);display:block}
+.hubcard-wide>a::after{content:"자세히 보기 →";display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:var(--navy)}
 .hubchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .hubchips a{background:#F5F7FF;color:var(--navy);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
 .hubchips a:active{background:#E3E9FF}
