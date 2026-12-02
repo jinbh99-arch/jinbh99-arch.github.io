@@ -261,6 +261,8 @@ footer{padding:26px 0 40px;font-size:13px;color:var(--muted)}
 .art details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin:8px 0}
 .art details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
 .gcards{display:grid;gap:12px;margin:16px 0}@media(min-width:700px){.gcards{grid-template-columns:1fr 1fr}}
+.gcards-sm .gcard{padding:12px 14px}.gcards-sm .gcard b{font-size:15px;margin-bottom:3px}.gcards-sm .gcard span{font-size:13px}
+.concept-fig{margin:16px 0;text-align:center}.concept-fig svg{width:150px;height:150px}.concept-fig figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .gcard{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink)}
 .gcard b{display:block;font-size:17px;margin-bottom:6px;color:var(--navy)}.gcard span{font-size:14px;color:var(--muted)}
 .guide-link{display:inline-block;margin:4px 0 0;font-weight:700}
