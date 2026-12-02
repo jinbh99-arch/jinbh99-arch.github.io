@@ -195,6 +195,9 @@ footer{padding:26px 0 40px;font-size:13px;color:var(--muted)}
 .sbar{height:8px;background:#e4ebf4;border-radius:5px;overflow:hidden}.sbar i{display:block;height:100%;background:#2f9e6b}
 .csum .need{margin:4px 0;padding-left:18px;font-size:13px;max-height:120px;overflow:auto}
 .csum .ok{color:#0f6b4f;font-weight:700}
+.csum-cheer{display:flex;align-items:center;gap:10px;margin:8px 0}
+.csum-cheer .csum-mascot{width:56px;height:56px;flex:0 0 auto}
+.csum-cheer .ok{margin:0}
 .linkbtn{background:none;border:0;color:#174c9d;text-decoration:underline;font-size:13px;min-height:36px;padding:0}
 .cklist{display:grid;gap:12px}
 @media(min-width:820px){.cklist{grid-template-columns:1fr 1fr}}
