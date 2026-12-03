@@ -1,27 +1,28 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>초등 국어 학습 지도 v0.9.11</title>
+<title>초등 국어 학습지도</title>
+<link rel="stylesheet" href="../assets/fonts/pretendard/pretendard_v1.3.9.css">
 <style>
-:root{color-scheme:light;--ink:#183039;--muted:#465c65;--line:#ccd9dc;--teal:#065e58}
-*{box-sizing:border-box}body{margin:0;background:#f3f7f7;color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
-header,main{max-width:74rem;margin:auto;padding:1.25rem}header{padding-top:2.5rem}h1,h2,h3,h4{line-height:1.35}h1{font-size:clamp(1.8rem,5vw,3rem);margin:.25em 0}
+:root{color-scheme:light;--ink:#17263b;--muted:#516178;--line:#dfe6ef;--teal:#1c3f7a}
+*{box-sizing:border-box}body{margin:0;background:#f3f7f7;color:var(--ink);font:1rem/1.65 'Pretendard',system-ui,sans-serif}
+header,main,.pagehead{max-width:74rem;margin:auto;padding:1.25rem}.pagehead{padding-bottom:0}header{padding-top:.5rem}.crumb{font-size:13px;color:var(--muted);margin:0 0 4px}.pagehero-pic{width:100%;border-radius:16px;overflow:hidden;margin-bottom:4px}.pagehero-pic img{display:block;width:100%;height:200px;object-fit:cover}h1,h2,h3,h4{line-height:1.35}h1{font-size:clamp(1.8rem,5vw,3rem);margin:.25em 0}
 a{color:var(--teal)}nav{display:flex;flex-wrap:wrap;gap:.7rem 1.2rem}section{margin:1rem 0 2rem;padding:clamp(.85rem,3vw,2rem);background:white;border:1px solid var(--line);border-radius:1rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem}
 .card{padding:1rem;border:1px solid var(--line);border-radius:.65rem;background:#f8fbfb;overflow-wrap:anywhere}
 .card h3,.card h4{margin:0}summary{cursor:pointer;font-weight:700;padding:.25rem 0}dt{font-weight:700}dd{margin:0 0 .6rem}
-.badge{display:inline-block;background:#e1f0eb;color:#174a41;padding:.15rem .55rem;border-radius:.4rem}
+.badge{display:inline-block;background:#EDF2FF;color:#1c3f7a;padding:.15rem .55rem;border-radius:.4rem}
 #official{border-top:5px solid #344777}#official .card{background:#f5f6fc}blockquote{margin:.55rem 0}
-:target{outline:3px solid #4a6598;scroll-margin-top:1rem}small,.muted{color:var(--muted)}
+:target{outline:3px solid #1c3f7a;scroll-margin-top:1rem}small,.muted{color:var(--muted)}
 .filters{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center;margin:1rem 0}
 input[type=search],select{font:inherit;max-width:100%;padding:.4rem;border:1px solid #627b84;border-radius:.35rem}
 [hidden]{display:none!important}
 
 .grade-buttons{display:flex;flex-wrap:wrap;gap:.6rem}
-.grade,.evidence{font:inherit;font-weight:700;color:#065e58;background:white;border:1px solid #065e58;border-radius:.5rem;padding:.5rem .85rem;min-height:44px;cursor:pointer}
-.grade[aria-pressed=true]{background:#065e58;color:white}
+.grade,.evidence{font:inherit;font-weight:700;color:#1c3f7a;background:white;border:1px solid #1c3f7a;border-radius:.5rem;padding:.5rem .85rem;min-height:44px;cursor:pointer}
+.grade[aria-pressed=true]{background:#1c3f7a;color:white}
 .grade-panel .card h3{margin-bottom:.75rem}.grade-panel .badge{margin:0 0 .45rem}
-</style><style data-adeul-adapter="v0.1">body{word-break:keep-all;overflow-wrap:anywhere}.adeul-bar{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #d9e1ec;font:14px/1.5 system-ui,-apple-system,'Malgun Gothic',sans-serif;color:#18273e}.adeul-bar-in{max-width:1120px;margin:auto;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:space-between}.adeul-bar a{color:#174c9d;font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.adeul-bar a:focus-visible{outline:3px solid #1769dd;outline-offset:2px}.adeul-bar small{color:#4a5b72}.adeul-note{max-width:1120px;margin:0 auto;padding:0 14px 8px;font-size:13px;color:#4a5b72}</style></head><body><!-- 우리아이레벨테스트 v0.43 연결 막대: 원본 본문은 수정하지 않음 --><nav class="adeul-bar" aria-label="우리아이레벨테스트 사이트 이동" data-adeul-adapter="v0.1"><div class="adeul-bar-in"><a id="adeul-home-link" href="../index.html">← 우리아이레벨테스트 처음으로</a><span class="adeul-links"><a href="../index.html">점검</a> · <a href="../guide.html">학년 안내</a> · <a href="../curriculum.html">교육과정</a></span><small>국어 학습지도 v0.9.11 · 우리아이레벨테스트 v0.43</small></div></nav>
-<header><p class="badge">2022 개정 교육과정 · v0.9.11</p><h1>우리 아이, 국어 시간에 뭘 배우나요?</h1><p>아이의 학년과 학기를 고르면, 이번 학기에 배우는 국어 단원과 집에서 나눌 이야기를 볼 수 있어요.</p>
+</style><style data-adeul-adapter="v0.1">body{word-break:keep-all;overflow-wrap:anywhere}.adeul-bar{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #dfe6ef;font:14px/1.5 'Pretendard',system-ui,sans-serif;color:#17263b}.adeul-bar-in{max-width:1120px;margin:auto;padding:8px 14px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:space-between}.adeul-bar a{color:#1c3f7a;font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.adeul-bar a:focus-visible{outline:3px solid #1c3f7a;outline-offset:2px}.adeul-bar small{color:#516178}.adeul-note{max-width:1120px;margin:0 auto;padding:0 14px 8px;font-size:13px;color:#516178}</style></head><body><!-- 우리아이레벨테스트 v0.43 연결 막대: 원본 본문은 수정하지 않음 --><nav class="adeul-bar" aria-label="우리아이레벨테스트 사이트 이동" data-adeul-adapter="v0.1"><div class="adeul-bar-in"><a id="adeul-home-link" href="../index.html">← 우리아이레벨테스트 처음으로</a><span class="adeul-links"><a href="../index.html">점검</a> · <a href="../guide.html">학년 안내</a> · <a href="../curriculum.html">교육과정</a></span><small>국어 학습지도 v0.9.11 · 우리아이레벨테스트 v0.43</small></div></nav>
+<div class="pagehead"><p class="crumb"><a href="../index.html">처음</a> › <a href="../curriculum.html">교육과정</a> › 학습지도</p><div class="pagehero-pic"><img src="../assets/img/banners/banner-topic-korean_v1.webp" width="1200" height="675" alt="국어 교과서를 펼쳐 놓고 글자를 익히는 아이" loading="eager"></div></div><header><p class="badge">2022 개정 교육과정 · v0.9.11</p><h1>우리 아이, 국어 시간에 뭘 배우나요?</h1><p>아이의 학년과 학기를 고르면, 이번 학기에 배우는 국어 단원과 집에서 나눌 이야기를 볼 수 있어요.</p>
 <nav aria-label="페이지 목차"><a href="#by-grade">학년별 안내</a><a href="#concepts">AI 학습 개념</a><a href="#progression">학년군 비교</a><a href="#official">성취기준 원문 자료</a><a href="#reviews">연결 검토</a></nav></header>
 <main><section id="by-grade"><h2>아이의 학년을 골라 주세요</h2>
 <p>학년 버튼을 누른 뒤 1학기 또는 2학기를 골라 주세요.</p>
