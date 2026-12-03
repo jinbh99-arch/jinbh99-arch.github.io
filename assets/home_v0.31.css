@@ -244,6 +244,15 @@ footer{padding:26px 0 40px;font-size:13px;color:var(--muted)}
 .spick button{min-height:52px;border-radius:14px;border:2px solid #c9d5e5;background:#fff;font-size:18px;font-weight:800;color:var(--ink)}
 .spick button[aria-pressed="true"]{background:#fff8e6;border-color:#d9822b;color:#8a4b0f}
 .sg-h{font-size:15px;margin:12px 0 4px;scroll-margin-top:12px}
+details.topic-group{scroll-margin-top:12px;margin-bottom:2px}
+details.topic-group>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;padding:10px 2px;border-bottom:1px solid var(--line)}
+details.topic-group>summary::-webkit-details-marker{display:none}
+details.topic-group>summary::before{content:'';flex:0 0 auto;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s}
+details.topic-group[open]>summary::before{transform:rotate(45deg);margin-top:-3px}
+summary.sg-h{font-size:15px;font-weight:700;color:var(--ink);margin:0}
+summary.sg-h2{font-size:13px;color:var(--muted);font-weight:700;margin:0}
+details.topic-group .count{font-weight:400;color:var(--muted);font-size:12.5px}
+details.topic-group>summary:focus-visible{outline:3px solid var(--navy);outline-offset:2px;border-radius:6px}
 .topic-jump{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
 .topic-jump a{display:flex;flex-direction:column;align-items:center;gap:5px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 6px;width:64px;text-decoration:none;color:#333D4B;font-size:12px;font-weight:700;min-height:44px}
 .topic-jump a img,.topic-jump a svg{width:28px;height:28px}
