@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>3학년 수학 자동 진단 (미리보기) · 우리아이레벨테스트</title>
+<link rel="stylesheet" href="./assets/fonts/pretendard/pretendard_v1.3.9.css">
+<link rel="stylesheet" href="./assets/home_v0.31.css?v=20261203c">
+<style>
+.dg{max-width:760px;margin:0 auto;padding:16px 16px 48px}
+.dg h1{font-size:1.5rem;margin:.4em 0}
+.dg .card{background:#fff;border:1px solid #e3e7ef;border-radius:16px;padding:20px;margin:14px 0;box-shadow:0 1px 3px rgba(20,30,60,.05)}
+.dg .muted{color:#667;font-size:.92rem}
+.dg .btn{display:inline-block;border:0;border-radius:14px;padding:14px 22px;font:inherit;font-weight:700;font-size:1.1rem;cursor:pointer;background:#1d6fd8;color:#fff}
+.dg .btn.ghost{background:#eef3fb;color:#1d4f9c}
+.dg .btn.sm{font-size:.95rem;padding:10px 16px}
+.dg .pre-badge{display:inline-block;background:#fff4d6;color:#7a5a00;border-radius:8px;padding:3px 8px;font-size:.8rem;font-weight:700}
+/* 아이 화면 */
+.qz{min-height:70vh;display:flex;flex-direction:column}
+.qz .top{display:flex;justify-content:space-between;align-items:center;color:#556;font-weight:700}
+.qz .bar-wrap{height:10px;background:#eef1f6;border-radius:6px;margin:10px 0 18px;overflow:hidden}
+.qz .bar-in{height:100%;background:linear-gradient(90deg,#4aa3ff,#1d6fd8);width:0;transition:width .4s}
+.qz .q{font-size:1.55rem;line-height:1.55;font-weight:700;text-align:center;padding:18px 6px;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.qz .q svg{margin:6px auto}
+.qz .choices{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.qz .choices button{font:inherit;font-size:1.35rem;font-weight:700;padding:22px 10px;border-radius:18px;border:2px solid #d7deea;background:#fff;color:#1b2540;cursor:pointer;min-height:84px;touch-action:manipulation}
+.qz .choices button:active{transform:scale(.98)}
+.qz .choices button.picked{border-color:#1d6fd8;background:#eaf3ff}
+.qz .idk{margin:18px auto 0;background:none;border:0;color:#667;font:inherit;font-size:1.05rem;text-decoration:underline;cursor:pointer;padding:10px}
+.qz .cheer{text-align:center;color:#1d6fd8;font-weight:700;height:1.6em;margin-top:10px}
+.dots{letter-spacing:.15em;font-size:1.8rem;color:#e0552b}
+.digital{font-family:ui-monospace,Menlo,monospace;background:#1b2540;color:#7cf29c;padding:6px 16px;border-radius:10px;font-size:2rem}
+.bar{height:22px;border-radius:6px;margin:8px 0;align-self:flex-start}
+.q .bar{align-self:stretch;max-width:100%}
+.tb{border-collapse:collapse;margin:8px auto;font-size:1.15rem}
+.tb th,.tb td{border:1px solid #cdd5e3;padding:6px 12px}
+.tb td.g{text-align:left;letter-spacing:.1em;color:#1d6fd8}
+.pg .big{font-size:2rem;color:#e0552b;margin:0 2px}
+.pg .sm{font-size:1rem;color:#e0552b;margin:0 1px}
+/* 결과 */
+.area{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid #eef1f6}
+.area:first-child{border-top:0}
+.tag{flex:none;border-radius:999px;padding:3px 10px;font-size:.85rem;font-weight:700;white-space:nowrap}
+.tag.good{background:#e3f6ea;color:#16753a}.tag.shaky{background:#fff1d9;color:#9a5b00}.tag.review{background:#ffe5e3;color:#b42318}.tag.none{background:#eef1f6;color:#667}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font-size:.82rem;border-radius:8px;padding:3px 8px;background:#f3f5f9;color:#334}
+.chip.known{background:#e3f6ea;color:#16753a}.chip.unknown{background:#ffe5e3;color:#b42318}.chip.shaky{background:#fff1d9;color:#9a5b00}
+.start{background:#fff8f0;border:1px solid #ffd9b0;border-radius:12px;padding:12px 14px;margin:10px 0}
+.start b{font-size:1.1rem}
+.dg ul.plain{padding-left:1.1em;margin:.4em 0}
+.dg details summary{cursor:pointer;font-weight:700;color:#1d4f9c}
+.wr{font-size:.92rem;border-top:1px dashed #e3e7ef;padding:8px 0}
+.wr .x{color:#b42318}.wr .o{color:#16753a}
+.hist li{margin:4px 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="topbar"><a class="brandwrap" href="./index.html" style="text-decoration:none"><span class="brand">우리아이레벨테스트</span><span class="tagline">학교에서 무엇을 배우는지 한눈에</span></a><a class="menu-btn" href="./sitemap.html" aria-label="전체 메뉴(사이트맵)"><span aria-hidden="true">☰</span></a></div></div></header>
+<main class="dg" id="app">
+  <noscript>이 진단은 자바스크립트가 켜져 있어야 해요.</noscript>
+</main>
+<script src="./assets/concepts_math_v0.9.js"></script>
+<script src="./assets/diag_math3_gen_v0.1.js?v=20261209"></script>
+<script src="./assets/diag_engine_v0.1.js?v=20261209"></script>
+<script>
+(function () {
+  'use strict';
+  var KEY = 'uriai-diag-math3-v1';
+  var ENTRIES = [
+    { key: 'm3-1', label: '세 자리 수의 덧셈과 뺄셈', concepts: ['c30', 'c31'] },
+    { key: 'm3-2', label: '나눗셈의 뜻(곱셈구구로 몫 구하기)', concepts: ['c33'] },
+    { key: 'm3-3', label: '(두 자리 수) × (한 자리 수)', concepts: ['c35'] },
+    { key: 'm3-6', label: '분수로 전체의 일부 나타내기', concepts: ['c36'] },
+    { key: 'm3-7', label: '0.1과 소수 한 자리 수', concepts: ['c38'] },
+    { key: 'm3-8', label: '직각, 직사각형과 정사각형', concepts: ['c176'] },
+    { key: 'm3-10', label: '시간의 덧셈과 뺄셈', concepts: ['c166'] },
+    { key: 'm3-4', label: '(두 자리 수) × (두 자리 수)', concepts: ['c40'] },
+    { key: 'm3-5', label: '나머지가 있는 나눗셈', concepts: ['c42'] },
+    { key: 'm3-9', label: '원의 반지름과 지름', concepts: ['c202'] },
+    { key: 'm3-11', label: '들이와 무게의 단위', concepts: ['c112'] }
+  ];
+  var TOPICS = [
+    [/덧셈과 뺄셈|덧셈|뺄셈/, 'topic-carry.html', '받아올림·받아내림 안내'],
+    [/곱셈 구구|곱셈구구/, 'topic-gugudan.html', '구구단 안내'],
+    [/나눗셈/, 'topic-division.html', '나눗셈 안내'],
+    [/분수와 소수|소수/, 'topic-decimal.html', '소수 안내'],
+    [/분수/, 'topic-fraction.html', '분수 안내'],
+    [/시각|시간|시계/, 'topic-clock.html', '시계·시간 안내'],
+    [/도형|모양|원/, 'topic-shapes.html', '도형 안내'],
+    [/그래프|표|분류/, 'topic-graph.html', '표·그래프 안내']
+  ];
+  var D = window.URIAI_CONCEPTS, GEN = window.URIAI_DIAG_GEN;
+  var by = {}; D.concepts.forEach(function (c) { by[c.id] = c; });
+  var app = document.getElementById('app');
+  var eng = null, startedAt = 0;
+
+  function h(tag, attrs, html) { var e = document.createElement(tag); if (attrs) for (var k in attrs) { if (k === 'class') e.className = attrs[k]; else if (k.indexOf('on') === 0) e.addEventListener(k.slice(2), attrs[k]); else e.setAttribute(k, attrs[k]); } if (html != null) e.innerHTML = html; return e; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function cname(id) { var c = by[id]; return c ? c.name : id; }
+  function cwhen(id) { var c = by[id]; return c ? c.grade + '학년 ' + c.semester + '학기' : ''; }
+  function links(id) {
+    var c = by[id]; if (!c) return '';
+    var unit = c.unit_key.replace(/^\d-\d\s*/, '');
+    var out = ['<a href="./concept-math.html?k=' + encodeURIComponent(c.unit_key) + '">개념 트리에서 「' + esc(c.unit_key) + '」 보기</a>'];
+    for (var i = 0; i < TOPICS.length; i++) if (TOPICS[i][0].test(unit) || TOPICS[i][0].test(c.name)) { out.push('<a href="./' + TOPICS[i][1] + '">' + TOPICS[i][2] + '</a>'); break; }
+    return out.join(' · ');
+  }
+  function loadHist() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
+  function saveHist(rec) { try { var a = loadHist(); a.unshift(rec); localStorage.setItem(KEY, JSON.stringify(a.slice(0, 20))); } catch (e) {} }
+
+  // ───── 1. 부모 안내 화면
+  function intro() {
+    app.innerHTML = '';
+    var c = h('div', { class: 'card' });
+    c.innerHTML = '<span class="pre-badge">미리보기 · 시험판</span><h1>3학년 수학 자동 진단</h1>' +
+      '<p>아이가 혼자 문제를 풀면, <b>틀린 문제는 앞에서 배운 개념으로 내려가며</b> 어디서부터 막혔는지 찾고, <b>맞힌 문제는 다음 개념</b>까지 확인해요.</p>' +
+      '<ul class="plain"><li>15~20분, 아이마다 문제 수가 달라요(보통 20~40문제).</li><li>문제를 풀 때는 맞았는지 알려 주지 않아요. 끝난 뒤 부모님 화면에서 함께 보세요.</li><li>결과는 이 기기 브라우저에만 저장돼요. 이름이나 개인정보는 받지 않아요.</li></ul>' +
+      '<p class="muted">문제와 개념 연결은 AI가 만든 예시이고 선생님 검토 전이에요. 학교 성적이 아닌 참고용 결과예요. 계산 정답은 코드로 확인했어요.</p>';
+    var go = h('button', { class: 'btn', onclick: kidReady }, '아이에게 건네주기 →');
+    c.appendChild(go);
+    app.appendChild(c);
+    var hist = loadHist();
+    if (hist.length) {
+      var hc = h('div', { class: 'card' }, '<b>이 기기에서 한 진단</b>');
+      var ul = h('ul', { class: 'plain hist' });
+      hist.forEach(function (r, i) {
+        var li = h('li', null, esc(new Date(r.at).toLocaleDateString('ko-KR')) + ' · 문제 ' + r.report.qCount + '개 · 잘함 ' + r.report.known.length + ' / 흔들림 ' + r.report.shaky.length + ' / 다시 보기 ' + r.report.unknown.length + ' ');
+        li.appendChild(h('button', { class: 'btn ghost sm', onclick: function () { showReport(r.report, r.st, r.at); } }, '결과 보기'));
+        ul.appendChild(li);
+      });
+      hc.appendChild(ul); app.appendChild(hc);
+    }
+  }
+  // ───── 2. 아이 시작 화면
+  function kidReady() {
+    app.innerHTML = '';
+    var c = h('div', { class: 'card', style: 'text-align:center' });
+    c.innerHTML = '<div style="font-size:3rem">✏️</div><h1>수학 탐험을 시작해 볼까?</h1><p style="font-size:1.15rem">문제를 읽고 답을 눌러 줘.<br>모르면 <b>「잘 모르겠어요」</b>를 눌러도 괜찮아!<br>틀려도 괜찮아. 아는 만큼만 하면 돼.</p>';
+    c.appendChild(h('button', { class: 'btn', onclick: start }, '시작!'));
+    app.appendChild(c);
+  }
+  function start() {
+    eng = new window.URIAI_DiagEngine({ concepts: D.concepts, edges: D.edges, gen: GEN, grade: 3, entries: ENTRIES, maxQ: 45, maxForward: 6 });
+    startedAt = Date.now();
+    ask();
+  }
+  var CHEERS = ['좋아요!', '잘하고 있어요!', '다음 문제!', '멋져요!', '계속 가 볼까요?'];
+  function ask() {
+    var q = eng.next();
+    if (!q) return finish();
+    app.innerHTML = '';
+    var n = eng.qCount() + 1;
+    var wrap = h('div', { class: 'qz' });
+    wrap.appendChild(h('div', { class: 'top' }, '<span>' + n + '번째 문제</span><span class="muted">' + Math.round((Date.now() - startedAt) / 60000) + '분</span>'));
+    var bw = h('div', { class: 'bar-wrap' }); var bi = h('div', { class: 'bar-in' }); bw.appendChild(bi); wrap.appendChild(bw);
+    setTimeout(function () { bi.style.width = Math.min(100, Math.round(n / 36 * 100)) + '%'; }, 30);
+    wrap.appendChild(h('div', { class: 'q' }, q.q));
+    var ch = h('div', { class: 'choices' });
+    var locked = false;
+    function pick(val, btn) {
+      if (locked) return; locked = true;
+      if (btn) btn.classList.add('picked');
+      eng.answer(val);
+      cheer.textContent = CHEERS[Math.floor(Math.random() * CHEERS.length)];
+      setTimeout(ask, 450);
+    }
+    q.choices.forEach(function (c) { var b = h('button', { type: 'button' }, esc(c)); b.addEventListener('click', function () { pick(c, b); }); ch.appendChild(b); });
+    wrap.appendChild(ch);
+    wrap.appendChild(h('button', { class: 'idk', type: 'button', onclick: function () { pick('__idk__'); } }, '잘 모르겠어요'));
+    var cheer = h('div', { class: 'cheer' }); wrap.appendChild(cheer);
+    app.appendChild(wrap);
+  }
+  // ───── 3. 끝
+  function finish() {
+    var rep = eng.report();
+    var stLite = {}; Object.keys(eng.st).forEach(function (id) { var s = eng.st[id]; stLite[id] = { res: s.res, via: s.via, shaky: !!s.shaky }; });
+    var at = Date.now();
+    saveHist({ at: at, report: rep, st: stLite });
+    app.innerHTML = '';
+    var c = h('div', { class: 'card', style: 'text-align:center' });
+    c.innerHTML = '<div style="font-size:3rem">🎉</div><h1>끝! 정말 잘했어요</h1><p style="font-size:1.15rem">' + rep.qCount + '문제를 풀었어요.<br>이제 부모님께 화면을 보여 드려요.</p>';
+    c.appendChild(h('button', { class: 'btn', onclick: function () { showReport(rep, stLite, at); } }, '부모님 결과 보기'));
+    app.appendChild(c);
+  }
+  // ───── 4. 부모 결과 화면
+  var STATUS = { good: ['잘해요', 'good'], shaky: ['흔들려요', 'shaky'], review: ['다시 보기', 'review'], none: ['확인 못 함', 'none'] };
+  function showReport(rep, st, at) {
+    app.innerHTML = '';
+    window.scrollTo(0, 0);
+    var head = h('div', { class: 'card' });
+    head.innerHTML = '<span class="pre-badge">참고용 결과</span><h1>3학년 수학 진단 결과</h1><p class="muted">' + new Date(at).toLocaleString('ko-KR') + ' · 문제 ' + rep.qCount + '개 · 확인한 개념 ' + rep.tested + '개' + (rep.hitLimit ? ' · 문제 수 한도(45개)에 닿아 일부는 확인하지 못했어요' : '') + '</p>';
+    app.appendChild(head);
+
+    // 여기서부터
+    var sc = h('div', { class: 'card' });
+    if (rep.starts.length) {
+      sc.innerHTML = '<h2 style="margin-top:0">🧭 여기서부터 다시 보세요</h2><p class="muted">틀린 개념에서 앞 개념으로 내려가며 확인했을 때, 처음으로 막힌 곳이에요. 이 개념부터 익히면 위의 개념도 함께 풀려요.</p>';
+      rep.starts.forEach(function (s) {
+        sc.appendChild(h('div', { class: 'start' }, '<b>' + esc(cname(s.id)) + '</b> <span class="muted">(' + cwhen(s.id) + ')</span>' + (s.partial ? '<br><span class="muted">더 앞 개념은 시간 관계로 다 확인하지 못했어요.</span>' : '') + '<br>' + links(s.id)));
+      });
+    } else {
+      sc.innerHTML = '<h2 style="margin-top:0">🧭 막힌 곳이 없어요</h2><p>확인한 3학년 개념을 모두 알고 있어요. 아래 「다음에 배울 것」으로 넘어가 보세요.</p>';
+    }
+    app.appendChild(sc);
+
+    // 영역별
+    var ac = h('div', { class: 'card' }, '<h2 style="margin-top:0">📋 영역별 결과</h2>');
+    rep.areas.forEach(function (a) {
+      var s = STATUS[a.status] || STATUS.none;
+      var row = h('div', { class: 'area' });
+      row.appendChild(h('span', { class: 'tag ' + s[1] }, s[0]));
+      var body = h('div', null, '<b>' + esc(a.label) + '</b>');
+      if (a.chain.length) {
+        var chips = h('div', { class: 'chips' });
+        a.chain.forEach(function (id) { var x = st[id] || {}; var cls = x.res === 'unknown' ? 'unknown' : (x.shaky ? 'shaky' : 'known'); chips.appendChild(h('span', { class: 'chip ' + cls, title: cwhen(id) }, (x.res === 'unknown' ? '✗ ' : '✓ ') + esc(cname(id)) + ' <small>' + by[id].grade + '-' + by[id].semester + '</small>')); });
+        body.appendChild(chips);
+      } else if (a.status === 'review') {
+        var via = null; ENTRIES.forEach(function (en) { if (en.key === a.key) en.concepts.forEach(function (id) { if (st[id] && st[id].via) via = st[id].via; }); });
+        body.appendChild(h('div', { class: 'muted' }, via ? '앞에서 막힌 「' + esc(cname(via)) + '」부터 익힌 뒤 확인해요.' : '먼저 앞 개념부터 익힌 뒤 확인해요.'));
+      }
+      row.appendChild(body); ac.appendChild(row);
+    });
+    ac.appendChild(h('p', { class: 'muted' }, '✓ 2문제 모두 맞힘 · <span style="color:#9a5b00">흔들려요</span> = 3문제 중 2문제 맞힘 · ✗ 2문제 이상 틀림. 작은 숫자는 배우는 학년-학기예요.'));
+    app.appendChild(ac);
+
+    // 다음에 배울 것
+    if (rep.nextLearn.length) {
+      var nc = h('div', { class: 'card' }, '<h2 style="margin-top:0">🚀 다음에 배울 것</h2><p class="muted">알고 있는 개념 바로 다음에 오는 개념이에요.</p>');
+      var ul = h('ul', { class: 'plain' });
+      rep.nextLearn.forEach(function (id) { ul.appendChild(h('li', null, '<b>' + esc(cname(id)) + '</b> <span class="muted">(' + cwhen(id) + ')</span><br><small>' + links(id) + '</small>')); });
+      nc.appendChild(ul); app.appendChild(nc);
+    }
+
+    // 틀린 문제
+    if (rep.wrongs.length) {
+      var wc = h('div', { class: 'card' });
+      var det = h('details', null, '<summary>틀린 문제 ' + rep.wrongs.length + '개 보기</summary>');
+      rep.wrongs.forEach(function (w) {
+        det.appendChild(h('div', { class: 'wr' }, '<div>' + w.q + '</div><div><span class="x">아이 답: ' + (w.picked === '__idk__' ? '잘 모르겠어요' : esc(w.picked)) + '</span> · <span class="o">정답: ' + esc(w.a) + '</span> <span class="muted">(' + esc(cname(w.cid)) + ')</span></div>'));
+      });
+      wc.appendChild(det); app.appendChild(wc);
+    }
+
+    var fc = h('div', { class: 'card' });
+    fc.innerHTML = '<p class="muted">이 결과는 AI가 만든 문제와 개념 연결(선생님 검토 전)로 계산한 참고용이에요. 아이가 피곤하거나 실수했을 수 있으니, 며칠 뒤 한 번 더 해 보면 더 정확해져요. 결과는 이 기기에만 저장돼요.</p>';
+    fc.appendChild(h('button', { class: 'btn', onclick: intro }, '처음으로'));
+    fc.appendChild(document.createTextNode(' '));
+    fc.appendChild(h('button', { class: 'btn ghost', onclick: function () { window.print(); } }, '인쇄·PDF로 저장'));
+    app.appendChild(fc);
+  }
+  intro();
+})();
+</script>
+</body>
+</html>
