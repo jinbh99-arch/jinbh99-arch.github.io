@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>수학 개념 테크트리 · 우리아이레벨테스트</title>
+<meta name="description" content="초등 1~6학년 수학 개념 300개가 어떻게 이어지는지 게임 테크트리처럼 한눈에 보여 줍니다. 개념을 누르면 먼저 배워야 할 개념과 다음에 열리는 개념이 빛나요.">
+<link rel="canonical" href="https://jinbh99-arch.github.io/techtree-math.html">
+<script src="./assets/stats_v0.44.js" defer></script>
+<link rel="stylesheet" href="./assets/fonts/pretendard/pretendard_v1.3.9.css">
+<link rel="stylesheet" href="./assets/home_v0.31.css?v=20261203c">
+<style>
+/* VOICE: 게임 연구 화면처럼 진지하고 반짝이는 지도 · IDEA: 문명 게임 테크트리 · PICTURE: 시대(학년·학기) 가로, 영역 세로 레인의 노드 지도
+   COLOUR: 밤하늘 남색 보드, 영역별 4색, 선택 경로는 금색 · TYPE: Pretendard · LAYOUT: 위 도구줄, 가운데 보드, 오른쪽(휴대폰은 아래) 정보 패널 */
+body{background:#0b1426}
+.tt-top{background:#0f1c35;color:#e7eefc;border-bottom:1px solid #22335a;padding:12px max(3vw,12px)}
+.tt-top h1{margin:0;font-size:clamp(19px,2.6vw,26px);font-weight:800;color:#fff}
+.tt-top p{margin:4px 0 10px;color:#a9b8d6;font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools input{flex:1 1 220px;min-width:0;font:inherit;font-size:16px;padding:9px 12px;border-radius:10px;border:1px solid #2c4170;background:#0b1426;color:#fff}
+.tools button,.tools a.tb{font:inherit;font-size:14px;font-weight:700;padding:9px 12px;border-radius:10px;border:1px solid #2c4170;background:#16284b;color:#dfe8fb;cursor:pointer;min-height:40px;text-decoration:none}
+.tools button[aria-pressed=true]{background:#e9b949;color:#1b1400;border-color:#e9b949}
+.eras{display:flex;gap:6px;overflow-x:auto;margin-top:8px;padding-bottom:2px}
+.eras button{flex:none;font:inherit;font-size:13px;padding:6px 10px;border-radius:999px;border:1px solid #2c4170;background:transparent;color:#c6d3ee;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px;font-size:12.5px;color:#a9b8d6}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.wrapx{position:relative;display:flex;height:calc(100vh - 210px);min-height:460px}
+#board{position:relative;flex:1;overflow:auto;cursor:grab;background:
+  radial-gradient(circle at 20% 10%,rgba(70,110,200,.18),transparent 40%),
+  radial-gradient(circle at 80% 70%,rgba(233,185,73,.08),transparent 45%),#0b1426;touch-action:pan-x pan-y}
+#board.drag{cursor:grabbing}
+#stage{position:relative;transform-origin:0 0}
+#edges{position:absolute;left:0;top:0;pointer-events:none}
+#edges path{fill:none;stroke:#3a5185;stroke-width:1.4;opacity:.55}
+#edges path.pre{stroke:#f1c453;stroke-width:2.6;opacity:1}
+#edges path.post{stroke:#7fd3ff;stroke-width:2.2;opacity:.95}
+#edges path.dim{opacity:.08}
+.colhead{position:absolute;top:0;height:40px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#cfdaf3;border-left:1px dashed #22335a}
+.colhead b{color:#e9b949;margin-right:4px}
+.lane{position:absolute;left:0;border-top:1px solid #1d2d50}
+.lane span{position:sticky;left:8px;display:inline-block;margin-top:6px;font-size:12.5px;font-weight:800;padding:3px 9px;border-radius:999px;background:#0f1c35;border:1px solid currentColor}
+.nd{position:absolute;width:176px;height:54px;border-radius:12px;background:linear-gradient(180deg,#1b2d52,#14223f);border:1.5px solid #2c4170;color:#eaf1ff;display:flex;align-items:center;gap:8px;padding:6px 8px 6px 6px;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.35);transition:opacity .2s,transform .15s,border-color .2s;font:inherit;text-align:left}
+.nd:hover,.nd:focus-visible{transform:translateY(-1px);border-color:#7fa0e6;outline:none}
+.nd .ic{flex:none;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-weight:900;font-size:14px;color:#0b1426}
+.nd .tx{min-width:0;font-size:12.5px;line-height:1.25;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nd.dim{opacity:.18}
+.nd.sel{border-color:#fff;box-shadow:0 0 0 3px #e9b949,0 0 24px rgba(233,185,73,.55);opacity:1}
+.nd.pre{border-color:#f1c453;box-shadow:0 0 12px rgba(241,196,83,.35);opacity:1}
+.nd.post{border-color:#7fd3ff;opacity:1}
+.nd .bd{position:absolute;right:-6px;top:-7px;width:20px;height:20px;border-radius:50%;display:none;place-items:center;font-size:12px;font-weight:900}
+.nd.k .bd{display:grid;background:#3ccf7a;color:#06240f}
+.nd.u .bd{display:grid;background:#ff6b5e;color:#2b0300}
+.nd.k{background:linear-gradient(180deg,#1d4a3a,#143326)}
+.nd.u{background:linear-gradient(180deg,#5a2430,#3a1720)}
+.nd.hit{animation:pulse 1.2s 2}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(127,211,255,.55)}}
+@media(prefers-reduced-motion:reduce){.nd{transition:none}.nd.hit{animation:none}}
+#panel{width:340px;flex:none;background:#0f1c35;border-left:1px solid #22335a;color:#e7eefc;overflow:auto;padding:16px}
+#panel h2{margin:4px 0 2px;font-size:20px;line-height:1.3;color:#fff}
+#panel .meta{color:#a9b8d6;font-size:13px}
+#panel h3{font-size:14px;margin:16px 0 6px;color:#e9b949}
+#panel h3.nx{color:#7fd3ff}
+#panel ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+#panel li button{width:100%;text-align:left;font:inherit;font-size:14px;padding:8px 10px;border-radius:9px;border:1px solid #2c4170;background:#16284b;color:#e7eefc;cursor:pointer}
+#panel li small{color:#93a5c9}
+.qbox{background:#0b1426;border:1px solid #2c4170;border-radius:12px;padding:12px;margin-top:12px;font-size:15px}
+.qbox button{margin-top:8px;font:inherit;font-size:13px;padding:6px 10px;border-radius:8px;border:1px solid #2c4170;background:#16284b;color:#dfe8fb;cursor:pointer}
+#panel a{color:#9cc4ff}
+#panel .close{float:right;display:none;background:none;border:0;color:#c6d3ee;font-size:22px;cursor:pointer}
+.empty{color:#a9b8d6;font-size:14px;line-height:1.6}
+.note{color:#7f90b3;font-size:12px;margin-top:18px}
+@media(max-width:820px){
+  .wrapx{display:block;height:calc(100vh - 230px)}
+  #board{height:100%}
+  #panel{position:fixed;left:0;right:0;bottom:0;width:auto;max-height:55vh;border-left:0;border-top:1px solid #2c4170;border-radius:16px 16px 0 0;transform:translateY(105%);transition:transform .25s;z-index:20;box-shadow:0 -10px 30px rgba(0,0,0,.4)}
+  #panel.open{transform:none}
+  #panel .close{display:block}
+}
+@media(max-width:600px){
+  .tt-top{padding:10px 12px}.tt-top p,.legend{display:none}.tools input{flex-basis:140px}.tools a.tb{display:none}
+  .wrapx{height:74vh}
+  #panel{max-height:46vh}
+}
+.cl{position:absolute;font-size:11px;font-weight:800;color:#3b5285;letter-spacing:.02em;pointer-events:none}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="topbar"><a class="brandwrap" href="./index.html" style="text-decoration:none"><span class="brand">우리아이레벨테스트</span><span class="tagline">학교에서 무엇을 배우는지 한눈에</span></a><a class="menu-btn" href="./sitemap.html" aria-label="전체 메뉴(사이트맵)"><span aria-hidden="true">☰</span></a></div><nav class="nav" aria-label="사이트 메뉴"><a href="./index.html">점검</a><a href="./find.html">학년 찾기</a><a href="./guide.html">학년별 안내</a><a href="./guide.html#topics">주제별 안내</a><a href="./concept.html" aria-current="page">개념 트리</a><a href="./curriculum.html">교육과정</a></nav></div></header>
+<section class="tt-top">
+  <h1>수학 개념 테크트리</h1>
+  <p>초등 수학 개념 300개가 어떻게 이어지는지 보여 줘요. 개념을 누르면 <b style="color:#f1c453">먼저 배워야 할 길</b>과 <b style="color:#7fd3ff">다음에 열리는 개념</b>이 빛나요.</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="개념 찾기 (예: 나눗셈, 분수, 직각)" aria-label="개념 찾기" list="names">
+    <datalist id="names"></datalist>
+    <button id="zout" type="button" aria-label="축소">－</button>
+    <button id="zin" type="button" aria-label="확대">＋</button>
+    <button id="mine" type="button" aria-pressed="false" hidden>우리 아이 진단 결과</button>
+    <a class="tb" href="./concept-math.html">단원별 트리</a>
+  </div>
+  <div class="eras" id="eras" aria-label="학년·학기로 이동"></div>
+  <div class="legend"><span><i style="background:#f1c453"></i>먼저 배울 개념</span><span><i style="background:#7fd3ff"></i>다음에 열리는 개념</span><span id="lg-mine" hidden><i style="background:#3ccf7a"></i>익힌 개념 <i style="background:#ff6b5e;margin-left:8px"></i>막힌 개념</span></div>
+</section>
+<div class="wrapx">
+  <div id="board" tabindex="0" aria-label="개념 테크트리 지도"><div id="stage"><svg id="edges"></svg></div></div>
+  <aside id="panel" aria-live="polite"><button class="close" type="button" aria-label="닫기">×</button><div id="pbody"><p class="empty">개념 하나를 눌러 보세요.<br>그 개념을 배우려면 무엇을 먼저 알아야 하는지(금색), 배우고 나면 무엇이 열리는지(하늘색) 보여 드려요.<br><br>지도는 끌어서 움직이고, ＋/－로 크기를 바꿀 수 있어요.</p><p class="note">개념 나누기와 연결은 AI가 만든 예시이고 선생님 검토 전이에요. 단원·학기는 2022 개정 교육과정 기준이에요.</p></div></aside>
+</div>
+<script src="./assets/concepts_math_v0.9.js"></script>
+<script>
+{
+  const D = window.URIAI_CONCEPTS;
+  const LANES = [
+    { key: '수와 연산', color: '#6aa8ff', ic: '123' },
+    { key: '변화와 관계', color: '#c49bff', ic: '⇄' },
+    { key: '도형과 측정', color: '#5fd6a0', ic: '△' },
+    { key: '자료와 가능성', color: '#ffb86b', ic: '▥' }
+  ];
+  const COLS = []; for (let g = 1; g <= 6; g++) for (let s = 1; s <= 2; s++) COLS.push(g + '-' + s);
+  const CW = 236, NW = 176, NH = 54, RH = 64, TOP = 52, LPAD = 24, LANE_GAP = 34;
+  const board = document.getElementById('board'), stage = document.getElementById('stage'), svg = document.getElementById('edges');
+  const panel = document.getElementById('panel'), pbody = document.getElementById('pbody');
+  const TOPICS = [[/덧셈과 뺄셈|덧셈|뺄셈/, 'topic-carry.html', '받아올림·받아내림 안내'], [/곱셈 구구|곱셈구구/, 'topic-gugudan.html', '구구단 안내'], [/나눗셈/, 'topic-division.html', '나눗셈 안내'], [/소수/, 'topic-decimal.html', '소수 안내'], [/분수/, 'topic-fraction.html', '분수 안내'], [/약수|배수/, 'topic-divisor.html', '약수·배수 안내'], [/통분|약분/, 'topic-tongbun.html', '약분·통분 안내'], [/비율|비례|비/, 'topic-ratio.html', '비와 비율 안내'], [/넓이|둘레/, 'topic-area.html', '넓이 안내'], [/시각|시간|시계/, 'topic-clock.html', '시계·시간 안내'], [/도형|모양|원|각/, 'topic-shapes.html', '도형 안내'], [/그래프|표|분류/, 'topic-graph.html', '표·그래프 안내']];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  let by = {}, pre = {}, post = {}, pos = {}, nodes = {}, paths = [], zoom = 1, sel = null, mine = null, mineOn = false;
+
+  function build(domainOf) {
+    D.concepts.forEach(c => { by[c.id] = c; c.lane = Math.max(0, LANES.findIndex(l => l.key === (domainOf[c.unit_key] || ['수와 연산'])[0])); c.col = COLS.indexOf(c.grade + '-' + c.semester); });
+    D.edges.forEach(e => { if (!by[e.from] || !by[e.to]) return; (pre[e.to] = pre[e.to] || []).push(e.from); (post[e.from] = post[e.from] || []).push(e.to); });
+    // 칸 안 순서: 앞 개념들의 높이 평균(바리센터)으로 정렬해 선이 덜 엉키게
+    const cell = {}; D.concepts.forEach((c, i) => { c.ord = i; (cell[c.col + ':' + c.lane] = cell[c.col + ':' + c.lane] || []).push(c); });
+    const rows = LANES.map((_, l) => Math.max(1, ...COLS.map((_, k) => (cell[k + ':' + l] || []).length)));
+    const laneY = []; let y = TOP; LANES.forEach((_, l) => { laneY[l] = y; y += rows[l] * RH + LANE_GAP; });
+    const H = y + 20, W = LPAD + COLS.length * CW + 40;
+    const rank = {};
+    const place = (dir) => {
+      const order = dir > 0 ? COLS.map((_, k) => k) : COLS.map((_, k) => COLS.length - 1 - k);
+      order.forEach(k => LANES.forEach((_, l) => {
+        const list = cell[k + ':' + l] || [];
+        list.forEach(c => { const nb = (dir > 0 ? pre[c.id] : post[c.id]) || []; const ys = nb.filter(n => rank[n] != null).map(n => rank[n]); c.bc = ys.length ? ys.reduce((a, b) => a + b, 0) / ys.length : (rank[c.id] != null ? rank[c.id] : c.ord); });
+        list.sort((a, b) => a.bc - b.bc || a.ord - b.ord);
+        const off = 0;
+        list.forEach((c, i) => { rank[c.id] = laneY[l] + (off + i) * RH; });
+      }));
+    };
+    place(1); place(-1); place(1);
+    D.concepts.forEach(c => { pos[c.id] = { x: LPAD + c.col * CW + (CW - NW) / 2, y: rank[c.id] }; });
+    stage.style.width = W + 'px'; stage.style.height = H + 'px'; svg.setAttribute('width', W); svg.setAttribute('height', H);
+    stage.dataset.w = W; stage.dataset.h = H;
+    // 머리글·레인
+    let html = '';
+    COLS.forEach((k, i) => { const [g, s] = k.split('-'); html += `<div class="colhead" style="left:${LPAD + i * CW}px;width:${CW}px"><b>${g}학년</b>${s}학기</div>`; });
+    LANES.forEach((L, l) => { html += `<div class="lane" style="top:${laneY[l] - 14}px;width:${W}px;height:${rows[l] * RH + LANE_GAP}px"><span style="color:${L.color}">${L.key}</span></div>`;
+      if (l) COLS.forEach((k, i) => { html += `<div class="cl" style="left:${LPAD + i * CW + CW - 52}px;top:${laneY[l] - 10}px">${k.replace('-', '학년 ')}학기</div>`; }); });
+    stage.insertAdjacentHTML('beforeend', html);
+    // 선
+    let ps = '';
+    D.edges.forEach((e, i) => {
+      const a = pos[e.from], b = pos[e.to]; if (!a || !b) return;
+      let d;
+      if (b.x > a.x) { const x1 = a.x + NW, y1 = a.y + NH / 2, x2 = b.x, y2 = b.y + NH / 2, mx = (x1 + x2) / 2; d = `M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`; }
+      else { const x1 = a.x + NW, y1 = a.y + NH / 2, x2 = b.x + NW, y2 = b.y + NH / 2, bx = Math.max(x1, x2) + 26 + Math.min(60, Math.abs(y2 - y1) / 6); d = `M${x1},${y1} C${bx},${y1} ${bx},${y2} ${x2},${y2}`; }
+      ps += `<path data-f="${e.from}" data-t="${e.to}" d="${d}"/>`;
+    });
+    svg.innerHTML = ps; paths = [...svg.querySelectorAll('path')];
+    // 노드
+    const frag = document.createDocumentFragment();
+    D.concepts.forEach(c => {
+      const L = LANES[c.lane], b = document.createElement('button');
+      b.type = 'button'; b.className = 'nd'; b.dataset.id = c.id;
+      b.style.left = pos[c.id].x + 'px'; b.style.top = pos[c.id].y + 'px';
+      b.innerHTML = `<span class="ic" style="background:${L.color}">${iconOf(c, L)}</span><span class="tx"></span><span class="bd"></span>`;
+      b.querySelector('.tx').textContent = c.name;
+      b.title = c.grade + '학년 ' + c.semester + '학기 · ' + c.unit_key.replace(/^\d-\d\s*/, '');
+      b.addEventListener('click', () => { if (!moved) select(c.id, false); });
+      nodes[c.id] = b; frag.appendChild(b);
+    });
+    stage.appendChild(frag);
+    document.getElementById('names').innerHTML = D.concepts.map(c => `<option value="${esc(c.name)}">`).join('');
+    document.getElementById('eras').innerHTML = COLS.map((k, i) => { const [g, s] = k.split('-'); return `<button type="button" data-col="${i}">${g}-${s}</button>`; }).join('');
+  }
+  const ICONS = [[/나눗셈|몫|나누|÷/, '÷'], [/곱셈|곱|구구|[0-9]단|×/, '×'], [/뺄셈|빼기/, '−'], [/덧셈|더하기|모으기/, '+'], [/어림|반올림|버림/, '≈'], [/분수|분모|분자|통분|약분/, '½'], [/소수/, '.1'], [/약수|배수/, '÷?'], [/비율|백분율|비례|비와|비를|비의/, '%'], [/규칙|대응/, '⇄'], [/시각|시간|초|시계/, '◷'], [/cm|mm|km|길이|m와/, 'cm'], [/들이|mL|L/, 'L'], [/무게|kg|g|t/, 'kg'], [/넓이|둘레/, '▦'], [/부피|직육면체|정육면체|입체|기둥|뿔|쌓기|전개도/, '⬚'], [/각/, '∠'], [/원|반지름|지름/, '○'], [/삼각형/, '△'], [/사각형|마름모|사다리꼴|평행/, '▱'], [/그래프|표|자료|평균|가능성/, '▥'], [/대칭|합동|이동|뒤집|돌리/, '⟲']];
+  function iconOf(c, L) { for (const [re, ic] of ICONS) if (re.test(c.name)) return ic; return L.ic; }
+  function closure(id, map) { const out = new Set(), st = [id]; while (st.length) { const x = st.pop(); (map[x] || []).forEach(p => { if (!out.has(p)) { out.add(p); st.push(p); } }); } return out; }
+  function select(id, center, quiet) {
+    sel = id;
+    const A = closure(id, pre), Bset = closure(id, post);
+    Object.entries(nodes).forEach(([k, el]) => { el.classList.toggle('sel', k === id); el.classList.toggle('pre', A.has(k)); el.classList.toggle('post', Bset.has(k)); el.classList.toggle('dim', k !== id && !A.has(k) && !Bset.has(k)); });
+    paths.forEach(p => { const f = p.dataset.f, t = p.dataset.t; const isPre = (t === id || A.has(t)) && (A.has(f)); const isPost = (f === id || Bset.has(f)) && Bset.has(t); p.setAttribute('class', isPre ? 'pre' : isPost ? 'post' : 'dim'); });
+    // 금색 선을 위로
+    paths.filter(p => p.classList.contains('pre') || p.classList.contains('post')).forEach(p => svg.appendChild(p));
+    showPanel(id, A, Bset, quiet);
+    if (center) centerOn(id);
+    try { history.replaceState(null, '', '?c=' + id); } catch (e) {}
+  }
+  function clearSel() { sel = null; Object.values(nodes).forEach(el => el.classList.remove('sel', 'pre', 'post', 'dim')); paths.forEach(p => p.removeAttribute('class')); }
+  function centerOn(id) { const p = pos[id]; board.scrollTo({ left: Math.max(0, (p.x + NW / 2) * zoom - board.clientWidth / 2), top: Math.max(0, (p.y + NH / 2) * zoom - board.clientHeight / 2), behavior: 'smooth' }); nodes[id].classList.remove('hit'); void nodes[id].offsetWidth; nodes[id].classList.add('hit'); }
+  function li(id) { const c = by[id]; return `<li><button type="button" data-go="${id}">${esc(c.name)} <small>${c.grade}-${c.semester}</small>${mineOn && mine && mine[id] ? (mine[id] === 'k' ? ' ✅' : ' ❗') : ''}</button></li>`; }
+  function showPanel(id, A, Bset, quiet) {
+    const c = by[id], unit = c.unit_key.replace(/^\d-\d\s*/, '');
+    const direct = (pre[id] || []).slice().sort((a, b) => by[b].col - by[a].col), next = (post[id] || []).slice().sort((a, b) => by[a].col - by[b].col);
+    let topic = ''; for (const [re, href, t] of TOPICS) if (re.test(unit) || re.test(c.name)) { topic = ` · <a href="./${href}">${t}</a>`; break; }
+    const st = mineOn && mine && mine[id] ? (mine[id] === 'k' ? '<p style="color:#3ccf7a;font-weight:700">✅ 진단에서 익힌 개념이에요</p>' : '<p style="color:#ff8a7e;font-weight:700">❗ 진단에서 막힌 개념이에요. 금색 길을 따라 앞 개념부터 확인해 보세요.</p>') : '';
+    pbody.innerHTML = `<div class="meta">${c.grade}학년 ${c.semester}학기 · ${esc(LANES[c.lane].key)} · ${esc(unit)}</div><h2>${esc(c.name)}</h2>${st}
+      ${c.ask ? `<div class="qbox"><b>아이에게 물어보기</b><br>${esc(c.ask)}${c.answer && c.answer !== '관찰형' ? `<br><button type="button" class="ans">정답 보기</button><span class="av" hidden> → <b>${esc(c.answer)}</b></span>` : ''}</div>` : ''}
+      <h3>🔑 먼저 알아야 할 개념 ${direct.length ? '(' + direct.length + ')' : ''}</h3>${direct.length ? '<ul>' + direct.map(li).join('') + '</ul>' : '<p class="empty">가장 처음 배우는 개념이에요.</p>'}
+      ${A.size > direct.length ? `<p class="meta" style="margin-top:6px">거슬러 올라가면 모두 ${A.size}개 개념이 이어져 있어요(금색).</p>` : ''}
+      <h3 class="nx">🔓 배우고 나면 열리는 개념 ${next.length ? '(' + next.length + ')' : ''}</h3>${next.length ? '<ul>' + next.map(li).join('') + '</ul>' : '<p class="empty">초등 과정의 끝이에요. 중학교로 이어져요.</p>'}
+      <p style="margin-top:16px;font-size:14px"><a href="./concept-math.html?k=${encodeURIComponent(c.unit_key)}">단원 「${esc(c.unit_key)}」 트리</a>${topic}</p>
+      <p class="note">개념 나누기와 연결은 AI가 만든 예시이고 선생님 검토 전이에요.</p>`;
+    if (!quiet) panel.classList.add('open');
+  }
+  pbody.addEventListener('click', e => { const g = e.target.closest('[data-go]'); if (g) select(g.dataset.go, true); const a = e.target.closest('.ans'); if (a) { a.hidden = true; a.nextElementSibling.hidden = false; } });
+  panel.querySelector('.close').addEventListener('click', () => panel.classList.remove('open'));
+  // 확대·축소
+  function setZoom(z, keepCenter = true) {
+    const cx = (board.scrollLeft + board.clientWidth / 2) / zoom, cy = (board.scrollTop + board.clientHeight / 2) / zoom;
+    zoom = Math.max(0.35, Math.min(1.4, z));
+    stage.style.transform = `scale(${zoom})`;
+    stage.parentElement; board.style.setProperty('--z', zoom);
+    sizer.style.width = (stage.dataset.w * zoom) + 'px'; sizer.style.height = (stage.dataset.h * zoom) + 'px';
+    if (keepCenter) { board.scrollLeft = cx * zoom - board.clientWidth / 2; board.scrollTop = cy * zoom - board.clientHeight / 2; }
+  }
+  const sizer = document.createElement('div'); sizer.style.cssText = 'position:absolute;left:0;top:0;pointer-events:none';
+  document.getElementById('zin').onclick = () => setZoom(zoom * 1.2);
+  document.getElementById('zout').onclick = () => setZoom(zoom / 1.2);
+  // 끌어서 움직이기(마우스). 손가락은 기본 스크롤.
+  let down = null, moved = false;
+  board.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button !== 0) return; down = { x: e.clientX, y: e.clientY, l: board.scrollLeft, t: board.scrollTop }; moved = false; });
+  window.addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - down.x, dy = e.clientY - down.y; if (Math.abs(dx) + Math.abs(dy) > 4) { moved = true; board.classList.add('drag'); } board.scrollLeft = down.l - dx; board.scrollTop = down.t - dy; });
+  window.addEventListener('pointerup', () => { down = null; board.classList.remove('drag'); setTimeout(() => { moved = false; }, 0); });
+  board.addEventListener('click', e => { if (!e.target.closest('.nd') && !moved && sel) { clearSel(); } });
+  // 찾기·학기 이동
+  document.getElementById('q').addEventListener('change', e => { const v = e.target.value.trim(); if (!v) return; const c = D.concepts.find(x => x.name === v) || D.concepts.find(x => x.name.includes(v)) || D.concepts.find(x => x.unit_key.includes(v)); if (c) select(c.id, true); });
+  document.getElementById('q').addEventListener('keydown', e => { if (e.key === 'Enter') e.target.dispatchEvent(new Event('change')); });
+  document.getElementById('eras').addEventListener('click', e => { const b = e.target.closest('[data-col]'); if (!b) return; board.scrollTo({ left: (LPAD + b.dataset.col * CW) * zoom - 10, behavior: 'smooth' }); });
+  // 진단 결과(이 기기에 저장된 것)
+  function loadMine() {
+    try {
+      const recs = JSON.parse(localStorage.getItem('uriai-diag-math3-v1') || '[]'); if (!Array.isArray(recs) || !recs.length) return null;
+      const m = {}; recs.slice().reverse().forEach(r => Object.entries(r.st || {}).forEach(([id, s]) => { if (s.res === 'known') m[id] = 'k'; else if (s.res === 'unknown') m[id] = 'u'; }));
+      return Object.keys(m).length ? m : null;
+    } catch (e) { return null; }
+  }
+  function paintMine() { Object.entries(nodes).forEach(([id, el]) => { const s = mineOn && mine ? mine[id] : null; el.classList.toggle('k', s === 'k'); el.classList.toggle('u', s === 'u'); el.querySelector('.bd').textContent = s === 'k' ? '✓' : s === 'u' ? '!' : ''; }); }
+  fetch('./data/math_graph_v1.0.json').then(r => r.json()).then(g => { const m = {}; g.nodes.forEach(n => m[n.key] = n.domains); return m; }).catch(() => ({})).then(dm => {
+    build(dm);
+    board.insertBefore(sizer, stage); stage.style.position = 'absolute'; stage.style.left = '0'; stage.style.top = '0';
+    setZoom(window.innerWidth < 700 ? 0.6 : 0.8, false);
+    mine = loadMine();
+    const mb = document.getElementById('mine');
+    if (mine) { mb.hidden = false; document.getElementById('lg-mine').hidden = false; mineOn = true; mb.setAttribute('aria-pressed', 'true'); paintMine(); mb.onclick = () => { mineOn = !mineOn; mb.setAttribute('aria-pressed', String(mineOn)); paintMine(); if (sel) select(sel, false); }; }
+    const qs = new URLSearchParams(location.search), cid = qs.get('c'), k = qs.get('k');
+    let start = cid && by[cid] ? cid : null;
+    if (!start && k) { const c = D.concepts.find(x => x.unit_key === k); if (c) start = c.id; }
+    if (start) select(start, true, window.innerWidth <= 820); else board.scrollTo({ left: 0, top: 0 });
+  });
+}
+</script>
+</body>
+</html>
