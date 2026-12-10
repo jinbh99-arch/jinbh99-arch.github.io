@@ -41,7 +41,7 @@ const prev = prevAll.items || {};
 const items = {};
 for (const k of Object.keys(out)) items[k] = { auto: out[k].auto, ai: (prev[k] && prev[k].ai) || [] };
 fs.writeFileSync(file, JSON.stringify({ version: '0.1', built: new Date().toISOString().slice(0, 10),
-  note: 'auto: tools/quiz_precheck.js 기계 점검. ai: AI가 문제를 읽고 남긴 의견(사람 검토 전). 둘 다 비어 있어도 사람이 확인해야 함.', ai_read: prevAll.ai_read || '', items }, null, 1));
+  decision: prevAll.decision || '', note: 'auto: tools/quiz_precheck.js 기계 점검. ai: AI가 문제를 읽고 남긴 의견(사람 검토 전). 둘 다 비어 있어도 사람이 확인해야 함.', ai_read: prevAll.ai_read || '', items }, null, 1));
 console.log('문제', total, '· 자동 점검에 걸린 문제', flagged);
 const cnt = {}; Object.values(out).forEach(o => o.auto.forEach(m => cnt[m] = (cnt[m] || 0) + 1)); console.log(cnt);
 Object.keys(out).filter(k => out[k].auto.length).forEach(k => console.log(k, out[k].auto.join(' / ')));
