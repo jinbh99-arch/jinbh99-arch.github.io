@@ -1,4 +1,4 @@
-/* 우리아이레벨테스트 개념 연결 지도 v1.1 (2026-12-01) — 5과목 공용.
+/* 우리아이레벨테스트 개념 연결 지도 v1.2 (2026-12-10: 카드 제목을 단원 이름으로, 예시는 작게. 단원을 그리면 cmap:show 이벤트) · v1.1 (2026-12-01) — 5과목 공용.
    중심 단원을 가운데 두고, 먼저 알아야 할 단원은 위에, 다음에 배우는 단원은 아래에
    실제 선(SVG)으로 이어 보여준다(게임 테크트리처럼 박스를 선이 연결). 카드를 누르면
    "왜 이어지는지" 설명이 그 자리에서 펼쳐지고, "이 단원 보기"를 누르면 그 단원을
@@ -20,8 +20,8 @@ function unitLine(n){return n.domains&&n.domains[0]&&!n.band?n.domains[0]+' · '
 function card(n,kind,why,noPrereq){
  var b=el('button','cmap-card '+band(n.grade)+' cmap-'+kind);b.type='button';b.dataset.id=n.id;
  b.setAttribute('aria-expanded','false');
- if(n.vis)b.append(el('span','cmap-vis',n.vis));
- b.append(el('span','cg-g',glabel(n)),el('b','',unitLine(n)));
+ b.append(el('span','cg-g',glabel(n)+(n.domains&&n.domains[0]&&!n.band?' · '+n.domains[0]:'')),el('b','',n.unit));
+ if(n.vis)b.append(el('span','cmap-vis','예: '+n.vis));
  var detail=el('div','cmap-why');detail.hidden=true;
  if(kind==='center'){
   if(noPrereq&&LEAF_FB)detail.append(el('p','',LEAF_FB));
@@ -86,6 +86,7 @@ function show(id){
  tree.replaceChildren(map);
  nx.replaceChildren();chips('같은 주제의 앞 단원',THB[id]||[],function(e){return e.from});chips('같은 주제로 이어지는 다음 단원',TH[id]||[],function(e){return e.to});
  try{history.replaceState(null,'','?u='+id)}catch(e){}
+ window.__cmapLast=n;try{document.dispatchEvent(new CustomEvent('cmap:show',{detail:n}))}catch(e){}
  requestAnimationFrame(drawLines)}
 window.__cmapShow=show;
 
