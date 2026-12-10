@@ -1,14 +1,14 @@
 /* 우리아이레벨테스트 · 아이별 기록 v0.1 (2026-12-10)
    로그인 없이 한 기기 안에서 아이를 나눈다(연동 규칙 v0.1 '아이별 구분').
    - 아이 목록: localStorage 'uriai-children-v1' = {list:[{id,name,grade}], active:id}
-   - 지금 아이의 기록은 원래 저장 이름(uriai-check-*, uriai-diag-math*, uriai-practice-v1)에 그대로 둔다.
+   - 지금 아이의 기록은 원래 저장 이름(uriai-check-*, uriai-diag-*, uriai-practice-v1)에 그대로 둔다.
      다른 아이로 바꾸면 지금 아이 기록을 'uriai-child:<id>:<원래이름>'으로 옮기고, 고른 아이 기록을 원래 자리로 꺼낸다.
      그래서 점검·진단·단원 카드 코드는 고치지 않아도 아이별로 기록된다.
    - 이름은 이 기기 밖으로 보내지 않는다. */
 (function (root) {
   'use strict';
   var LS = 'uriai-children-v1', PFX = 'uriai-child:';
-  var OWN = [/^uriai-check-/, /^uriai-diag-math\d-v1$/, /^uriai-practice-v1$/];
+  var OWN = [/^uriai-check-/, /^uriai-diag-[a-z]+\d-v1$/, /^uriai-practice-v1$/];
   function own(k) { return OWN.some(function (r) { return r.test(k); }); }
   function keys() { var a = []; try { for (var i = 0; i < localStorage.length; i++) a.push(localStorage.key(i)); } catch (e) {} return a; }
   function load() { try { var d = JSON.parse(localStorage.getItem(LS) || 'null'); if (d && Array.isArray(d.list)) return d; } catch (e) {} return { list: [], active: null }; }
