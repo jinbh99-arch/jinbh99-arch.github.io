@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="진단 결과에 맞춰 매일 20분 수학 문제를 내 주고, 달력에 공부한 날을 표시해요. 푼 결과는 개념 지도와 부모 보고서에 반영돼요.">
+<link rel="canonical" href="https://jinbh99-arch.github.io/daily.html">
+<script src="./assets/stats_v0.44.js" defer></script>
+<title>오늘의 공부 · 매일 20분 수학 · 우리아이레벨테스트</title>
+<link rel="stylesheet" href="./assets/fonts/pretendard/pretendard_v1.3.9.css">
+<link rel="stylesheet" href="./assets/home_v0.31.css?v=20261210z">
+<style>
+.dl{padding-top:14px;padding-bottom:40px}
+.dl h1{font-size:clamp(22px,5.6vw,30px);font-weight:800;margin:6px 0 4px}
+.dl .lead{color:var(--muted);margin:0 0 12px;font-size:14.5px;line-height:1.55}
+.dl .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.dl .card h2{font-size:17px;margin:0 0 8px}
+.dl .muted{color:var(--muted)}.dl .small{font-size:13px}
+.dl .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;border:0;background:var(--navy);color:#fff;font:inherit;font-weight:800;font-size:16px;cursor:pointer;text-decoration:none}
+.dl .btn.sub{background:#fff;color:var(--ink);border:1px solid var(--line);font-weight:700}
+.dl .btn.wide{width:100%}
+.dl .gp{display:flex;gap:6px;flex-wrap:wrap}.dl .gp button{min-width:56px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;font:inherit;font-weight:700;cursor:pointer}
+.dl .gp button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.dl .plan{list-style:none;padding:0;margin:8px 0 12px;display:grid;gap:8px}
+.dl .plan li{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14.5px}
+.dl .tag{flex:none;font-size:12px;font-weight:800;border-radius:999px;padding:3px 9px}
+.dl .tag.r{background:#fff0e3;color:#a14a00}.dl .tag.n{background:#e7f1fb;color:#1d4f9c}.dl .tag.k{background:#e8f6ef;color:#1f7a4d}
+.dl .top2{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--muted)}
+.dl .bar{height:8px;border-radius:99px;background:#EEF1F4;overflow:hidden;margin:8px 0 14px}.dl .bar i{display:block;height:100%;background:var(--navy);border-radius:99px;transition:width .2s}
+.dl .cname{display:inline-block;background:#EDF2FF;color:var(--navy);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:800;margin-bottom:10px}
+.dl .q{font-size:clamp(18px,4.6vw,22px);font-weight:700;line-height:1.5;margin:4px 0 14px}
+.dl .ch{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dl .ch button{min-height:58px;border-radius:14px;border:1.5px solid var(--line);background:#fff;font:inherit;font-size:18px;font-weight:700;cursor:pointer;padding:6px}
+.dl .ch button.ok{border-color:#20A464;background:#e8f6ef;color:#14663e}.dl .ch button.no{border-color:#F03E3E;background:#ffecec;color:#a61b1b}
+.dl .fb{min-height:26px;font-weight:700;margin:12px 0 8px}
+.dl .cal{width:100%;border-collapse:separate;border-spacing:4px;table-layout:fixed}
+.dl .cal th{font-size:12px;color:var(--muted);font-weight:700}
+.dl .cal td{height:54px;vertical-align:top;border-radius:10px;background:#F7F8FA;font-size:12px;padding:4px;text-align:center}
+.dl .cal td.x{background:transparent}
+.dl .cal td.today{outline:2px solid var(--navy)}
+.dl .cal td.done{background:#FFF4D6}
+.dl .cal td .st{display:block;font-size:20px;line-height:1.2}
+.dl .cal td .sc{display:block;font-size:11px;color:#7a5a00;font-weight:700}
+.dl .calh{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.dl .calh button{min-width:44px;min-height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;font:inherit;cursor:pointer}
+.dl .streak{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 2px}
+.dl .streak span{background:#F7F8FA;border-radius:12px;padding:8px 12px;font-size:13.5px}.dl .streak b{font-size:18px;color:var(--navy)}
+.dl .res{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}.dl .res li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding:6px 0;font-size:14.5px}
+.dl .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+@media(max-width:420px){.dl .ch button{font-size:16px;min-height:54px}.dl .cal td{height:46px}.dl .cal td .st{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="topbar"><div class="brands" style="display:flex;align-items:center;gap:16px;flex-wrap:wrap"><a class="brandwrap" href="./index.html" style="text-decoration:none"><span class="brand">우리아이레벨테스트</span><span class="tagline">학교에서 무엇을 배우는지 한눈에</span></a><a class="brand2" href="/uri-wrong-answer-qa/" style="display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#8B95A1;text-decoration:none;white-space:nowrap"><span aria-hidden="true" style="width:9px;height:9px;border-radius:3px;background:#C5CDD8;display:inline-block"></span>우리아이 오답노트</a></div><a class="menu-btn" href="./sitemap.html" aria-label="전체 메뉴(사이트맵)"><span aria-hidden="true">☰</span></a></div><nav class="nav" aria-label="사이트 메뉴"><a href="./index.html"><span class="ni" aria-hidden="true">📝</span>우리 아이 진단</a><a href="./guide.html"><span class="ni" aria-hidden="true">📖</span>학년·과목 안내</a><a href="./concept.html"><span class="ni" aria-hidden="true">🧭</span>개념 지도</a><a href="./life.html"><span class="ni" aria-hidden="true">🏫</span>학교생활 안내</a></nav></div></header>
+<main class="dl wrap" id="app">
+  <noscript>이 화면은 자바스크립트가 켜져 있어야 해요.</noscript>
+</main>
+<script src="./assets/concepts_math_v0.9.js"></script>
+<script src="./assets/diag_math3_gen_v0.1.js?v=20261210g"></script>
+<script src="./assets/diag_math456_gen_v0.1.js?v=20261210g"></script>
+<script src="./assets/children_v0.1.js?v=20261210c"></script>
+<script src="./assets/records_v0.1.js?v=20261210a"></script>
+<script src="./assets/daily_math_v0.1.js?v=20261210a"></script>
+</body>
+</html>

@@ -8,7 +8,7 @@
 (function (root) {
   'use strict';
   var LS = 'uriai-children-v1', PFX = 'uriai-child:';
-  var OWN = [/^uriai-check-/, /^uriai-diag-[a-z]+\d-v1$/, /^uriai-practice-v1$/];
+  var OWN = [/^uriai-check-/, /^uriai-diag-[a-z]+\d-v1$/, /^uriai-practice-v1$/, /^uriai-daily-v1$/];
   function own(k) { return OWN.some(function (r) { return r.test(k); }); }
   function keys() { var a = []; try { for (var i = 0; i < localStorage.length; i++) a.push(localStorage.key(i)); } catch (e) {} return a; }
   function load() { try { var d = JSON.parse(localStorage.getItem(LS) || 'null'); if (d && Array.isArray(d.list)) return d; } catch (e) {} return { list: [], active: null }; }
