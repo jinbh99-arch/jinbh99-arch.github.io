@@ -95,7 +95,7 @@
       }
       box.append(card);
     });
-    if (!anyGen) box.append(el('p', 'muted uc-soon', '✏️ 문제 풀기는 지금 1~3학년 개념부터 준비돼 있어요. 4~6학년은 진단을 넓히면서 채울게요.'));
+    if (!anyGen) box.append(el('p', 'muted uc-soon', '✏️ 이 단원은 그리기·만들기 활동이라 화면 문제 대신 직접 해 보며 확인해 주세요.'));
   }
   document.addEventListener('cmap:show', function (ev) { if (ev.detail) render(ev.detail); });
   if (window.__cmapLast) render(window.__cmapLast);

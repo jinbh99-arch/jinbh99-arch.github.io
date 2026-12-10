@@ -234,7 +234,7 @@ body{background:#F7F8FA}
   // 진단 결과(이 기기에 저장된 것)
   function loadMine() {
     try {
-      const recs = JSON.parse(localStorage.getItem('uriai-diag-math3-v1') || '[]'); if (!Array.isArray(recs) || !recs.length) return null;
+      let recs = []; for (let g = 1; g <= 6; g++) { const r = JSON.parse(localStorage.getItem('uriai-diag-math' + g + '-v1') || '[]'); if (Array.isArray(r)) recs = recs.concat(r); } if (!recs.length) return null; recs.sort((a, b) => String(b.at).localeCompare(String(a.at)));
       const m = {}; recs.slice().reverse().forEach(r => Object.entries(r.st || {}).forEach(([id, s]) => { if (s.res === 'known') m[id] = 'k'; else if (s.res === 'unknown') m[id] = 'u'; }));
       return Object.keys(m).length ? m : null;
     } catch (e) { return null; }
