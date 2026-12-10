@@ -585,3 +585,23 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:790px){.kid-bar{margin:10px 16px 0}}
 .flow-more{margin:6px 0 0;text-align:right}.flow-more a{font-weight:700;text-decoration:none;color:#1d4f9c}
 @media print{.kid-bar{display:none!important}}
+
+/* 개인정보처리방침 v2.0 · 보호자 동의 화면 (2026-12-10) */
+.policy .pol-sum{background:#EDF2FF;border:1px solid #D0DBFF;border-radius:12px;padding:12px 14px;line-height:1.6}
+.policy .pol-table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+.policy .pol-table th,.policy .pol-table td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.policy .pol-table th{background:#F7F8FA}
+.policy .pol-table td:first-child,.policy .pol-table th:first-child{white-space:nowrap}
+@media(max-width:640px){.policy .pol-table{font-size:13px}.policy .pol-table th,.policy .pol-table td{padding:6px}}
+.gc-back{position:fixed;inset:0;z-index:50;background:rgba(25,31,40,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+.gc-box{background:#fff;border-radius:18px;max-width:460px;width:100%;max-height:calc(100vh - 32px);overflow:auto;padding:20px;box-shadow:0 12px 40px rgba(0,0,0,.2)}
+.gc-box h2{margin:0 0 8px;font-size:20px}
+.gc-box p{margin:6px 0;color:var(--muted);font-size:14.5px;line-height:1.55}
+.gc-box ul{margin:8px 0;padding-left:20px;font-size:14.5px;line-height:1.6}
+.gc-check{display:flex;gap:10px;align-items:flex-start;margin:10px 0;padding:12px;border:1.5px solid var(--line);border-radius:12px;font-size:15px;line-height:1.45;cursor:pointer}
+.gc-check input{width:22px;height:22px;flex:none;margin:0}
+.gc-check:has(input:checked){border-color:var(--navy);background:#F5F7FF}
+.gc-btns{display:flex;gap:8px;margin-top:14px}
+.gc-btns button{flex:1;min-height:48px;border-radius:12px;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.gc-ok{background:var(--navy);color:#fff;border:0}.gc-ok:disabled{background:#C5CDD8;cursor:not-allowed}
+.gc-no{background:#fff;color:var(--ink);border:1px solid var(--line)}
