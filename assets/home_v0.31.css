@@ -605,3 +605,6 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 .gc-btns button{flex:1;min-height:48px;border-radius:12px;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
 .gc-ok{background:var(--navy);color:#fff;border:0}.gc-ok:disabled{background:#C5CDD8;cursor:not-allowed}
 .gc-no{background:#fff;color:var(--ink);border:1px solid var(--line)}
+/* 이름 줄에 오답노트 나란히 (2026-12-10) */
+.brands .brand2{font-size:17px}.brands .brand2:hover{color:#3B5BDB}
+@media(max-width:640px){.brands{gap:10px!important}.brands .brand{font-size:17px}.brands .brand2{font-size:14px}}
