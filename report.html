@@ -56,7 +56,8 @@ a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
   <noscript>이 보고서는 자바스크립트가 켜져 있어야 해요.</noscript>
 </main>
 <script src="./assets/concepts_math_v0.9.js"></script>
-<script src="./assets/children_v0.1.js?v=20261210a"></script>
+<script src="./assets/children_v0.1.js?v=20261210b"></script>
+<script src="./assets/records_v0.1.js?v=20261210a"></script>
 <script>
 /* 부모 보고서 v0.1 (2026-12-10)
    점검(uriai-check-*), 수학 진단(uriai-diag-math{g}-v1), 단원 카드 문제(uriai-practice-v1)를
@@ -74,42 +75,6 @@ a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
   function day(t) { var d = new Date(t); return isNaN(d) ? '' : d.toISOString().slice(0, 10); }
   function jn(s) { return s.replace(/\s*\(.*?\)\s*/g, ' ').trim(); }
 
-  /* ---------- 공통 기록 모으기 ---------- */
-  function mathEvents(items) {
-    var ev = [];
-    function push(cid, at, r, src, est) { if (by[cid]) ev.push({ concept: cid, at: at || '', result: r, source: src, est: !!est }); }
-    for (var g = 1; g <= 6; g++) {
-      var st = J(ckey('math', g), {});
-      items.filter(function (x) { return x.grade === g; }).forEach(function (x) {
-        var v = st[x.id], cs = byCheck[x.id] || [];
-        if (v) cs.forEach(function (cid) { push(cid, '', v === 'good' ? 1 : v === 'unsure' ? 0.5 : 0, 'check', true); });
-        (Array.isArray(st['h:' + x.id]) ? st['h:' + x.id] : []).forEach(function (h) { cs.forEach(function (cid) { push(cid, h[0], h[1] ? 1 : 0, 'check', true); }); });
-      });
-      J('uriai-diag-math' + g + '-v1', []).forEach(function (rec) {
-        var at = day(rec.at), s = rec.st || {};
-        Object.keys(s).forEach(function (cid) {
-          var r = s[cid].res; if (s[cid].seed || !r) return;
-          if (r === 'known' || r === 'unknown') push(cid, at, r === 'known' ? (s[cid].shaky ? 0.5 : 1) : 0, 'diag', false);
-          else push(cid, at, r === 'aKnown' ? 1 : 0, 'diag', true);
-        });
-      });
-    }
-    var pr = J('uriai-practice-v1', {});
-    Object.keys(pr).forEach(function (cid) { (pr[cid] || []).forEach(function (h) { push(cid, h[0], h[1] ? 1 : 0, 'practice', false); }); });
-    return ev;
-  }
-  /* 판단: 직접 푼 기록이 있으면 그것만, 없으면 추정 기록으로. 최근 기록이 맞음이면 앎, 아니면 복습. */
-  function status(ev) {
-    var g = {}; ev.forEach(function (e) { (g[e.concept] = g[e.concept] || []).push(e); });
-    var out = {};
-    Object.keys(g).forEach(function (cid) {
-      var a = g[cid], d = a.filter(function (e) { return !e.est; }), use = d.length ? d : a;
-      use.sort(function (x, y) { return x.at < y.at ? -1 : x.at > y.at ? 1 : 0; });
-      var last = use[use.length - 1];
-      out[cid] = last.result === 1 ? (d.length ? 'known' : 'likely') : 'review';
-    });
-    return out;
-  }
   function isKnown(s) { return s === 'known' || s === 'likely'; }
 
   /* ---------- 화면 ---------- */
@@ -167,11 +132,12 @@ a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
     app.innerHTML = '';
     var act = K.active();
     app.append(kids());
-    Promise.all(SUBJ.map(function (s) { return fetch(s[2]).then(function (r) { return r.json(); }).then(function (d) { return d.items || []; }).catch(function () { return []; }); }))
-      .then(function (all) { report(act, all); });
+    Promise.all(SUBJ.map(function (s) { return fetch(s[2]).then(function (r) { return r.json(); }).then(function (d) { return d.items || []; }).catch(function () { return []; }); })
+      .concat([window.URIAI_Records.collect(act ? act.name : '')]))
+      .then(function (all) { report(act, all.slice(0, 5), all[5]); });
   }
 
-  function report(act, all) {
+  function report(act, all, REC) {
     var sheet = el('section', 'card sheet');
     var today = new Date(), ds = today.getFullYear() + '년 ' + (today.getMonth() + 1) + '월 ' + today.getDate() + '일';
     var hd = el('div', 'sh-hd');
@@ -188,6 +154,7 @@ a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
         var st = J(ckey(s[0], g), {}), its = all[i].filter(function (x) { return x.grade === g; });
         var cnt = { good: 0, unsure: 0, no: 0 }, done = 0;
         its.forEach(function (x) { var v = st[x.id]; if (cnt[v] != null) { cnt[v]++; done++; if (v !== 'good' && s[0] !== 'math') weakItems.push([s[1], g, x, v]); } });
+        if (s[0] !== 'math') { var dh = J('uriai-diag-' + s[0] + g + '-v1', []); if (Array.isArray(dh) && dh[0] && dh[0].report) dh[0].report.starts.forEach(function (x) { var it = all[i].filter(function (y) { return y.id === x.id; })[0]; if (it && !weakItems.some(function (w) { return w[2].id === it.id; })) weakItems.unshift([s[1], it.grade, it, 'diag']); }); }
         if (!done) continue; any = true;
         var tr = el('tr'); tr.append(el('td', '', s[1] + ' ' + g + '학년'), el('td', 'g', cnt.good), el('td', 'y', cnt.unsure), el('td', 'r', cnt.no), el('td', '', its.length - done));
         tb.append(tr);
@@ -198,7 +165,7 @@ a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
     sheet.append(s1);
 
     /* 2. 수학 개념 */
-    var ev = mathEvents(all[0]), ST = status(ev);
+    var ev = REC.events, ST = REC.status;
     var known = Object.keys(ST).filter(function (id) { return isKnown(ST[id]); });
     var review = Object.keys(ST).filter(function (id) { return ST[id] === 'review'; });
     var roots = review.filter(function (id) { return !(PRE[id] || []).some(function (p) { return ST[p] === 'review'; }); });
@@ -223,6 +190,12 @@ a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
           var c = by[id], li = el('li'), a = el('a', 'cn ' + cls, jn(c.name)); a.href = './concept-math.html?k=' + encodeURIComponent(c.unit_key);
           li.append(a, el('span', 'muted', ' ' + c.unit_key));
           if (c.ask) li.append(el('div', 'ask', '집에서 물어보기: ' + c.ask));
+          if (cls === 'r') {
+            var hw = el('button', 'linkish no-print', '📋 숙제 문구 복사'), txt = '[' + id + '] ' + jn(c.name) + ' 복습 (단원 카드 문제 10개)';
+            hw.type = 'button'; hw.title = txt;
+            hw.addEventListener('click', function () { var done = function () { hw.textContent = '✓ 복사했어요. 숙제관리 숙제 내용에 붙여 넣으세요'; }; if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () { window.prompt('복사해서 쓰세요', txt); }); else window.prompt('복사해서 쓰세요', txt); });
+            li.append(hw);
+          }
           ul.append(li);
         });
         w.append(ul); s2.append(w);
@@ -239,13 +212,36 @@ a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
     }
     sheet.append(s2);
 
+    /* 오답노트에서 온 기록 */
+    var W = (REC.wrong || []).filter(function (r) { return r && r.id; });
+    if (W.length) {
+      var sw = el('div', 'blk'); sw.append(el('h2', '', '📒 오답노트'));
+      var SN = { math: '수학', korean: '국어', english: '영어', science: '과학', social: '사회' }, cnt = {};
+      W.forEach(function (r) { var k = SN[r.subject] || '기타'; cnt[k] = (cnt[k] || 0) + 1; });
+      var linked = W.filter(function (r) { return r.subject === 'math' && window.URIAI_Records.WRONG_MAP[r.conceptId]; });
+      sw.append(el('p', 'small', '오답 ' + W.length + '개 (' + Object.keys(cnt).map(function (k) { return k + ' ' + cnt[k]; }).join(', ') + '). 그중 수학 개념이 정해진 ' + linked.length + '개는 위 수학 개념 판단에 함께 반영했어요.'));
+      var per = {}; linked.forEach(function (r) { var c = window.URIAI_Records.WRONG_MAP[r.conceptId]; per[c] = (per[c] || 0) + 1; });
+      var ids = Object.keys(per).sort(function (a, b) { return per[b] - per[a]; }).slice(0, 5);
+      if (ids.length) {
+        var ul2 = el('ul', 'plain');
+        ids.forEach(function (id) {
+          var c = by[id], li = el('li'), a = el('a', 'cn ' + (ST[id] === 'review' ? 'r' : 'b'), jn(c.name)); a.href = './concept-math.html?k=' + encodeURIComponent(c.unit_key);
+          li.append(a, el('span', 'muted', ' 오답 ' + per[id] + '개 · ' + (ST[id] === 'review' ? '아직 복습 필요' : '다시 풀어 맞혔어요')));
+          ul2.append(li);
+        });
+        sw.append(ul2);
+      }
+      var ow = el('p', 'small no-print'); ow.innerHTML = '<a href="./uri-wrong-answer-qa/">오답노트 열기 →</a>'; sw.append(ow);
+      sheet.append(sw);
+    }
+
     /* 3. 다른 과목에서 다시 볼 것 */
     if (weakItems.length) {
       var s3 = el('div', 'blk'); s3.append(el('h2', '', '📚 국어·영어·과학·사회 다시 볼 것'));
       var ul = el('ul', 'plain');
-      weakItems.slice(0, 8).forEach(function (w) { var li = el('li'); li.append(el('span', 'tg ' + (w[3] === 'no' ? 'r' : 'y'), w[3] === 'no' ? '아직' : '헷갈림'), document.createTextNode(' ' + w[0] + ' ' + w[1] + '학년 · ' + w[2].can_do)); ul.append(li); });
+      weakItems.slice(0, 8).forEach(function (w) { var li = el('li'); li.append(el('span', 'tg ' + (w[3] === 'unsure' ? 'y' : 'r'), w[3] === 'diag' ? '진단: 여기부터' : w[3] === 'no' ? '아직' : '헷갈림'), document.createTextNode(' ' + w[0] + ' ' + w[1] + '학년 · ' + w[2].can_do)); ul.append(li); });
       if (weakItems.length > 8) ul.append(el('li', 'muted', '외 ' + (weakItems.length - 8) + '개'));
-      s3.append(ul); sheet.append(s3);
+      s3.append(ul); var dl = el('p', 'small no-print'); dl.innerHTML = '<a href="./diag-subject.html">국어·영어·과학·사회 진단 하러 가기 →</a>'; s3.append(dl); sheet.append(s3);
     }
     sheet.append(el('p', 'muted small foot', '점검 항목과 문제는 AI가 만든 학부모용 예시이고, 공식 평가가 아니에요. 기록은 이 기기에만 저장돼요. · 우리아이레벨테스트'));
     app.append(sheet);

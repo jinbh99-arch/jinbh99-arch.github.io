@@ -93,7 +93,7 @@ body{background:#F7F8FA}
     <datalist id="names"></datalist>
     <button id="zout" type="button" aria-label="축소">－</button>
     <button id="zin" type="button" aria-label="확대">＋</button>
-    <button id="mine" type="button" aria-pressed="false" hidden>우리 아이 진단 결과</button>
+    <button id="mine" type="button" aria-pressed="false" hidden>우리 아이 기록</button>
     <a class="tb" href="./concept-math.html">단원별 트리</a>
   </div>
   <div class="eras" id="eras" aria-label="학년·학기로 이동"></div>
@@ -104,6 +104,8 @@ body{background:#F7F8FA}
   <aside id="panel" aria-live="polite"><button class="close" type="button" aria-label="닫기">×</button><div id="pbody"><p class="empty">개념 하나를 눌러 보세요.<br>그 개념을 배우려면 무엇을 먼저 알아야 하는지(주황색), 배우고 나면 무엇이 열리는지(파란색) 보여 드려요.<br><br>지도는 끌어서 움직이고, ＋/－로 크기를 바꿀 수 있어요.</p><p class="note">개념 나누기와 연결은 AI가 만든 예시이고 선생님 검토 전이에요. 단원·학기는 2022 개정 교육과정 기준이에요.</p></div></aside>
 </div>
 <script src="./assets/concepts_math_v0.9.js"></script>
+<script src="./assets/children_v0.1.js?v=20261210b"></script>
+<script src="./assets/records_v0.1.js?v=20261210a"></script>
 <script>
 {
   const D = window.URIAI_CONCEPTS;
@@ -197,7 +199,7 @@ body{background:#F7F8FA}
     const c = by[id], unit = c.unit_key.replace(/^\d-\d\s*/, '');
     const direct = (pre[id] || []).slice().sort((a, b) => by[b].col - by[a].col), next = (post[id] || []).slice().sort((a, b) => by[a].col - by[b].col);
     let topic = ''; for (const [re, href, t] of TOPICS) if (re.test(unit) || re.test(c.name)) { topic = ` · <a href="./${href}">${t}</a>`; break; }
-    const st = mineOn && mine && mine[id] ? (mine[id] === 'k' ? '<p style="color:#20A464;font-weight:700">✅ 진단에서 익힌 개념이에요</p>' : '<p style="color:#E03131;font-weight:700">❗ 진단에서 막힌 개념이에요. 주황색 길을 따라 앞 개념부터 확인해 보세요.</p>') : '';
+    const st = mineOn && mine && mine[id] ? (mine[id] === 'k' ? '<p style="color:#20A464;font-weight:700">✅ 기록으로 보면 익힌 개념이에요</p>' : '<p style="color:#E03131;font-weight:700">❗ 기록으로 보면 다시 볼 개념이에요. 주황색 길을 따라 앞 개념부터 확인해 보세요.</p>') : '';
     pbody.innerHTML = `<div class="meta">${c.grade}학년 ${c.semester}학기 · ${esc(LANES[c.lane].key)} · ${esc(unit)}</div><h2>${esc(c.name)}</h2>${st}
       ${c.ask ? `<div class="qbox"><b>아이에게 물어보기</b><br>${esc(c.ask)}${c.answer && c.answer !== '관찰형' ? `<br><button type="button" class="ans">정답 보기</button><span class="av" hidden> → <b>${esc(c.answer)}</b></span>` : ''}</div>` : ''}
       <h3>🔑 먼저 알아야 할 개념 ${direct.length ? '(' + direct.length + ')' : ''}</h3>${direct.length ? '<ul>' + direct.map(li).join('') + '</ul>' : '<p class="empty">가장 처음 배우는 개념이에요.</p>'}
@@ -232,21 +234,21 @@ body{background:#F7F8FA}
   document.getElementById('q').addEventListener('keydown', e => { if (e.key === 'Enter') e.target.dispatchEvent(new Event('change')); });
   document.getElementById('eras').addEventListener('click', e => { const b = e.target.closest('[data-col]'); if (!b) return; board.scrollTo({ left: (LPAD + b.dataset.col * CW) * zoom - 10, behavior: 'smooth' }); });
   // 진단 결과(이 기기에 저장된 것)
+  /* 점검·진단·단원 카드·오답노트 기록을 모아(assets/records_v0.1.js) 개념마다 앎(k)/복습(u) */
   function loadMine() {
-    try {
-      let recs = []; for (let g = 1; g <= 6; g++) { const r = JSON.parse(localStorage.getItem('uriai-diag-math' + g + '-v1') || '[]'); if (Array.isArray(r)) recs = recs.concat(r); } if (!recs.length) return null; recs.sort((a, b) => String(b.at).localeCompare(String(a.at)));
-      const m = {}; recs.slice().reverse().forEach(r => Object.entries(r.st || {}).forEach(([id, s]) => { if (s.res === 'known') m[id] = 'k'; else if (s.res === 'unknown') m[id] = 'u'; }));
-      return Object.keys(m).length ? m : null;
-    } catch (e) { return null; }
+    const R = window.URIAI_Records, K = window.URIAI_Children;
+    if (!R) return Promise.resolve(null);
+    const act = K && K.active();
+    return R.collect(act ? act.name : '').then(x => { const m = {}; Object.entries(x.status).forEach(([id, s]) => { m[id] = s === 'review' ? 'u' : 'k'; }); return Object.keys(m).length ? m : null; }).catch(() => null);
   }
   function paintMine() { Object.entries(nodes).forEach(([id, el]) => { const s = mineOn && mine ? mine[id] : null; el.classList.toggle('k', s === 'k'); el.classList.toggle('u', s === 'u'); el.querySelector('.bd').textContent = s === 'k' ? '✓' : s === 'u' ? '!' : ''; }); }
   fetch('./data/math_graph_v1.0.json').then(r => r.json()).then(g => { const m = {}; g.nodes.forEach(n => m[n.key] = n.domains); return m; }).catch(() => ({})).then(dm => {
     build(dm);
     board.insertBefore(sizer, stage); stage.style.position = 'absolute'; stage.style.left = '0'; stage.style.top = '0';
     setZoom(window.innerWidth < 700 ? 0.6 : 0.8, false);
-    mine = loadMine();
     const mb = document.getElementById('mine');
-    if (mine) { mb.hidden = false; document.getElementById('lg-mine').hidden = false; mineOn = true; mb.setAttribute('aria-pressed', 'true'); paintMine(); mb.onclick = () => { mineOn = !mineOn; mb.setAttribute('aria-pressed', String(mineOn)); paintMine(); if (sel) select(sel, false); }; }
+    loadMine().then(m => { mine = m;
+    if (mine) { mb.hidden = false; document.getElementById('lg-mine').hidden = false; mineOn = true; mb.setAttribute('aria-pressed', 'true'); paintMine(); mb.onclick = () => { mineOn = !mineOn; mb.setAttribute('aria-pressed', String(mineOn)); paintMine(); if (sel) select(sel, false); }; } });
     const qs = new URLSearchParams(location.search), cid = qs.get('c'), k = qs.get('k');
     let start = cid && by[cid] ? cid : null;
     if (!start && k) { const c = D.concepts.find(x => x.unit_key === k); if (c) start = c.id; }
