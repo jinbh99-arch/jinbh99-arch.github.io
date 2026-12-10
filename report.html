@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="점검·수학 진단·개념 문제 풀이 기록을 아이별로 모아 한 장으로 보는 부모 보고서. 복습할 개념과 다음에 배울 개념을 알려 줘요. 기록은 이 기기에만 저장돼요.">
+<link rel="canonical" href="https://jinbh99-arch.github.io/report.html">
+<script src="./assets/stats_v0.44.js" defer></script>
+<title>부모 보고서 · 우리아이레벨테스트</title>
+<link rel="stylesheet" href="./assets/fonts/pretendard/pretendard_v1.3.9.css">
+<link rel="stylesheet" href="./assets/home_v0.31.css?v=20261210k">
+<style>
+.rp{max-width:760px;margin:0 auto;padding:16px 16px 48px}
+.rp .card{background:#fff;border:1px solid #e3e7ef;border-radius:16px;padding:18px 20px;margin:14px 0;box-shadow:0 1px 3px rgba(20,30,60,.05)}
+.rp h1{font-size:1.45rem;margin:0}
+.rp h2{font-size:1.12rem;margin:0 0 8px}
+.rp h3{font-size:1rem;margin:12px 0 4px}
+.rp .muted{color:#667;font-size:.92rem}.rp .small{font-size:.86rem}
+.rp .btn{display:inline-block;border:0;border-radius:14px;padding:12px 20px;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;background:#1d6fd8;color:#fff}
+.rp .btn.sm{font-size:.95rem;padding:9px 14px;border-radius:12px}
+.rp .linkish{background:none;border:0;color:#1d4f9c;text-decoration:underline;font:inherit;font-size:.92rem;cursor:pointer;padding:6px 4px}
+.kid-row{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.kid{font:inherit;font-weight:700;border:2px solid #d7deea;background:#fff;color:#1b2540;border-radius:999px;padding:8px 16px;cursor:pointer}
+.kid.on{border-color:#1d6fd8;background:#eaf3ff;color:#1d4f9c}
+.kid-add{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kid-add input,.kid-add select,.kid-tools select{font:inherit;border:1px solid #cdd5e3;border-radius:10px;padding:8px 10px;background:#fff}
+.kid-add input{flex:1 1 140px;min-width:0}
+.kid-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
+.sh-hd{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;border-bottom:2px solid #1d6fd8;padding-bottom:8px;margin-bottom:10px}
+.blk{padding:8px 0;border-top:1px solid #eef1f6}.sh-hd+.blk{border-top:0}
+table.sum{border-collapse:collapse;width:100%;font-size:.92rem;text-align:center}
+table.sum th,table.sum td{border:1px solid #e3e7ef;padding:5px 6px}table.sum th{background:#f5f7fb;font-weight:700}
+table.sum td:first-child{text-align:left;font-weight:700}
+td.g{color:#16753a;font-weight:700}td.y{color:#9a5b00;font-weight:700}td.r{color:#b42318;font-weight:700}
+.stat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;margin:4px 0 6px}
+.stat3 div{background:#f5f7fb;border-radius:12px;padding:8px 4px}.stat3 b{display:block;font-size:1.5rem}.stat3 span{font-size:.82rem;color:#556}
+.stat3 .g b{color:#16753a}.stat3 .r b{color:#b42318}.stat3 .b b{color:#1d6fd8}
+.rp ul.plain{list-style:none;padding:0;margin:4px 0}.rp ul.plain li{margin:6px 0}
+a.cn{font-weight:700;text-decoration:none;border-radius:8px;padding:2px 8px}
+a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
+.ask{font-size:.86rem;color:#445;margin:2px 0 0 8px}
+.tg{display:inline-block;font-size:.78rem;font-weight:700;border-radius:999px;padding:1px 8px}.tg.r{background:#ffe5e3;color:#b42318}.tg.y{background:#fff1d9;color:#9a5b00}
+.foot{margin-top:10px}
+@media print{
+  header.top,.bottom-nav,.no-print,.kid-bar{display:none!important}
+  body{background:#fff}.rp{padding:0;max-width:none}.rp .card{border:0;box-shadow:none;padding:0;margin:0}
+  .rp{font-size:12px}.rp h1{font-size:18px}.rp h2{font-size:14px}.stat3 b{font-size:18px}
+  a{color:inherit;text-decoration:none}
+  @page{size:A4;margin:12mm}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="topbar"><a class="brandwrap" href="./index.html" style="text-decoration:none"><span class="brand">우리아이레벨테스트</span><span class="tagline">학교에서 무엇을 배우는지 한눈에</span></a><a class="menu-btn" href="./sitemap.html" aria-label="전체 메뉴(사이트맵)"><span aria-hidden="true">☰</span></a></div><nav class="nav" aria-label="사이트 메뉴"><a href="./index.html" aria-current="page"><span class="ni" aria-hidden="true">📝</span>우리 아이 진단</a><a href="./guide.html"><span class="ni" aria-hidden="true">📖</span>학년·과목 안내</a><a href="./concept.html"><span class="ni" aria-hidden="true">🧭</span>개념 지도</a><a href="./life.html"><span class="ni" aria-hidden="true">🏫</span>학교생활 안내</a></nav></div></header>
+<main class="rp" id="app">
+  <noscript>이 보고서는 자바스크립트가 켜져 있어야 해요.</noscript>
+</main>
+<script src="./assets/concepts_math_v0.9.js"></script>
+<script src="./assets/children_v0.1.js?v=20261210a"></script>
+<script>
+/* 부모 보고서 v0.1 (2026-12-10)
+   점검(uriai-check-*), 수학 진단(uriai-diag-math{g}-v1), 단원 카드 문제(uriai-practice-v1)를
+   연동 규칙 v0.1의 공통 기록 {concept, source, at, result}로 모아 한 장에 보여 준다. 읽기만 하고 원래 기록은 바꾸지 않는다. */
+(function () {
+  'use strict';
+  var app = document.getElementById('app'), K = window.URIAI_Children, C = window.URIAI_CONCEPTS;
+  var SUBJ = [['math', '수학', 'data/math_checks_v1.1.json'], ['korean', '국어', 'data/korean_checks_v1.0.json'], ['english', '영어', 'data/english_checks_v1.0.json'], ['science', '과학', 'data/science_checks_v1.1.json'], ['social', '사회', 'data/social_checks_v1.0.json']];
+  var by = {}, PRE = {}, byCheck = {};
+  C.concepts.forEach(function (c) { by[c.id] = c; (c.checks || []).forEach(function (x) { (byCheck[x] = byCheck[x] || []).push(c.id); }); });
+  C.edges.forEach(function (e) { (PRE[e.to] = PRE[e.to] || []).push(e.from); });
+  function J(k, d) { try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; } catch (e) { return d; } }
+  function el(t, c, x) { var n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = String(x); return n; }
+  function ckey(s, g) { return 'uriai-check-' + (s === 'math' ? '' : s + '-') + g; }
+  function day(t) { var d = new Date(t); return isNaN(d) ? '' : d.toISOString().slice(0, 10); }
+  function jn(s) { return s.replace(/\s*\(.*?\)\s*/g, ' ').trim(); }
+
+  /* ---------- 공통 기록 모으기 ---------- */
+  function mathEvents(items) {
+    var ev = [];
+    function push(cid, at, r, src, est) { if (by[cid]) ev.push({ concept: cid, at: at || '', result: r, source: src, est: !!est }); }
+    for (var g = 1; g <= 6; g++) {
+      var st = J(ckey('math', g), {});
+      items.filter(function (x) { return x.grade === g; }).forEach(function (x) {
+        var v = st[x.id], cs = byCheck[x.id] || [];
+        if (v) cs.forEach(function (cid) { push(cid, '', v === 'good' ? 1 : v === 'unsure' ? 0.5 : 0, 'check', true); });
+        (Array.isArray(st['h:' + x.id]) ? st['h:' + x.id] : []).forEach(function (h) { cs.forEach(function (cid) { push(cid, h[0], h[1] ? 1 : 0, 'check', true); }); });
+      });
+      J('uriai-diag-math' + g + '-v1', []).forEach(function (rec) {
+        var at = day(rec.at), s = rec.st || {};
+        Object.keys(s).forEach(function (cid) {
+          var r = s[cid].res; if (s[cid].seed || !r) return;
+          if (r === 'known' || r === 'unknown') push(cid, at, r === 'known' ? (s[cid].shaky ? 0.5 : 1) : 0, 'diag', false);
+          else push(cid, at, r === 'aKnown' ? 1 : 0, 'diag', true);
+        });
+      });
+    }
+    var pr = J('uriai-practice-v1', {});
+    Object.keys(pr).forEach(function (cid) { (pr[cid] || []).forEach(function (h) { push(cid, h[0], h[1] ? 1 : 0, 'practice', false); }); });
+    return ev;
+  }
+  /* 판단: 직접 푼 기록이 있으면 그것만, 없으면 추정 기록으로. 최근 기록이 맞음이면 앎, 아니면 복습. */
+  function status(ev) {
+    var g = {}; ev.forEach(function (e) { (g[e.concept] = g[e.concept] || []).push(e); });
+    var out = {};
+    Object.keys(g).forEach(function (cid) {
+      var a = g[cid], d = a.filter(function (e) { return !e.est; }), use = d.length ? d : a;
+      use.sort(function (x, y) { return x.at < y.at ? -1 : x.at > y.at ? 1 : 0; });
+      var last = use[use.length - 1];
+      out[cid] = last.result === 1 ? (d.length ? 'known' : 'likely') : 'review';
+    });
+    return out;
+  }
+  function isKnown(s) { return s === 'known' || s === 'likely'; }
+
+  /* ---------- 화면 ---------- */
+  function kids() {
+    var box = el('section', 'card kids no-print'); box.id = 'kids';
+    var list = K.list(), act = K.active();
+    box.append(el('h2', '', '👧 아이 고르기'));
+    if (!list.length) box.append(el('p', 'muted', '아이가 둘 이상이면 이름(별명도 돼요)을 등록해 기록을 나눠요. 처음 등록하는 아이가 지금까지의 기록을 가져가요. 이름은 이 기기에만 저장돼요.'));
+    var row = el('div', 'kid-row');
+    list.forEach(function (c) {
+      var b = el('button', 'kid' + (act && act.id === c.id ? ' on' : ''), c.name + (c.grade ? ' · ' + c.grade + '학년' : ''));
+      b.type = 'button'; b.setAttribute('aria-pressed', String(!!(act && act.id === c.id)));
+      b.addEventListener('click', function () { K.switchTo(c.id); render(); });
+      row.append(b);
+    });
+    if (list.length) box.append(row);
+    var f = el('form', 'kid-add'), nm = el('input'), gr = el('select'), add = el('button', 'btn sm', list.length ? '아이 추가' : '등록');
+    nm.placeholder = '이름이나 별명'; nm.maxLength = 20; nm.setAttribute('aria-label', '아이 이름');
+    gr.setAttribute('aria-label', '학년'); gr.append(new Option('학년', ''));
+    for (var n = 1; n <= 6; n++) gr.append(new Option(n + '학년', n));
+    f.append(nm, gr, add);
+    f.addEventListener('submit', function (e) { e.preventDefault(); if (!nm.value.trim()) { nm.focus(); return; } K.add(nm.value, gr.value); render(); });
+    box.append(f);
+    if (act) {
+      var tools = el('div', 'kid-tools'), del = el('button', 'linkish', act.name + ' 기록 지우기');
+      del.type = 'button';
+      del.addEventListener('click', function () {
+        if (del.dataset.sure) { K.remove(act.id); render(); return; }
+        del.dataset.sure = '1'; del.textContent = '정말 지울까요? ' + act.name + '의 기록이 모두 지워져요. 한 번 더 누르면 지워요';
+      });
+      var gsel = el('select'); gsel.setAttribute('aria-label', '학년 바꾸기'); gsel.append(new Option('학년 바꾸기', ''));
+      for (var m = 1; m <= 6; m++) gsel.append(new Option(m + '학년', m));
+      gsel.addEventListener('change', function () { if (gsel.value) { K.update(act.id, null, gsel.value); render(); } });
+      tools.append(gsel, del); box.append(tools);
+    }
+    var io = el('div', 'kid-tools'), ex = el('button', 'linkish', '기록 파일로 저장'), imL = el('label', 'linkish', '기록 파일 불러오기'), im = el('input');
+    ex.type = 'button';
+    ex.addEventListener('click', function () {
+      var o = K.exportActive(), a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(o)], { type: 'application/json' }));
+      a.download = 'uriai-records-' + o.at + '.json'; document.body.append(a); a.click(); a.remove();
+    });
+    im.type = 'file'; im.accept = '.json,application/json'; im.hidden = true; imL.append(im);
+    im.addEventListener('change', function () {
+      var file = im.files[0]; if (!file) return; var rd = new FileReader();
+      rd.onload = function () { try { var n = K.importActive(JSON.parse(rd.result)); msg.textContent = '기록 ' + n + '묶음을 불러왔어요.'; setTimeout(render, 900); } catch (e) { msg.textContent = e.message || '파일을 읽지 못했어요.'; } };
+      rd.readAsText(file);
+    });
+    var msg = el('span', 'muted'); io.append(ex, imL, msg); box.append(io);
+    box.append(el('p', 'muted small', '기록은 이 기기(브라우저)에만 있어요. 다른 기기로 옮길 때 파일로 저장해 불러오세요.'));
+    return box;
+  }
+
+  function render() {
+    app.innerHTML = '';
+    var act = K.active();
+    app.append(kids());
+    Promise.all(SUBJ.map(function (s) { return fetch(s[2]).then(function (r) { return r.json(); }).then(function (d) { return d.items || []; }).catch(function () { return []; }); }))
+      .then(function (all) { report(act, all); });
+  }
+
+  function report(act, all) {
+    var sheet = el('section', 'card sheet');
+    var today = new Date(), ds = today.getFullYear() + '년 ' + (today.getMonth() + 1) + '월 ' + today.getDate() + '일';
+    var hd = el('div', 'sh-hd');
+    hd.append(el('h1', '', (act ? act.name : '우리 아이') + ' 학습 보고서'), el('span', 'muted', ds + (act && act.grade ? ' · ' + act.grade + '학년' : '')));
+    sheet.append(hd);
+
+    /* 1. 과목별 점검 */
+    var any = false, tb = el('table', 'sum'), th = el('tr');
+    ['과목·학년', '잘해요', '헷갈려요', '아직이에요', '안 한 것'].forEach(function (t) { th.append(el('th', '', t)); });
+    tb.append(th);
+    var weakItems = [];
+    SUBJ.forEach(function (s, i) {
+      for (var g = 1; g <= 6; g++) {
+        var st = J(ckey(s[0], g), {}), its = all[i].filter(function (x) { return x.grade === g; });
+        var cnt = { good: 0, unsure: 0, no: 0 }, done = 0;
+        its.forEach(function (x) { var v = st[x.id]; if (cnt[v] != null) { cnt[v]++; done++; if (v !== 'good' && s[0] !== 'math') weakItems.push([s[1], g, x, v]); } });
+        if (!done) continue; any = true;
+        var tr = el('tr'); tr.append(el('td', '', s[1] + ' ' + g + '학년'), el('td', 'g', cnt.good), el('td', 'y', cnt.unsure), el('td', 'r', cnt.no), el('td', '', its.length - done));
+        tb.append(tr);
+      }
+    });
+    var s1 = el('div', 'blk'); s1.append(el('h2', '', '📝 과목별 점검'));
+    if (any) s1.append(tb); else { var p = el('p', 'muted'); p.innerHTML = '아직 점검 기록이 없어요. <a href="./index.html">우리 아이 진단</a>에서 학년과 과목을 골라 점검해 보세요.'; s1.append(p); }
+    sheet.append(s1);
+
+    /* 2. 수학 개념 */
+    var ev = mathEvents(all[0]), ST = status(ev);
+    var known = Object.keys(ST).filter(function (id) { return isKnown(ST[id]); });
+    var review = Object.keys(ST).filter(function (id) { return ST[id] === 'review'; });
+    var roots = review.filter(function (id) { return !(PRE[id] || []).some(function (p) { return ST[p] === 'review'; }); });
+    var order = function (a, b) { var x = by[a], y = by[b]; return (x.grade - y.grade) || (x.semester - y.semester) || (a < b ? -1 : 1); };
+    roots.sort(order);
+    var maxG = act && act.grade ? act.grade + 1 : 7;
+    var next = C.concepts.filter(function (c) {
+      if (ST[c.id] || c.grade > maxG) return false; var p = PRE[c.id] || [];
+      return p.length && p.every(function (x) { return isKnown(ST[x]); });
+    }).map(function (c) { return c.id; }).sort(order).slice(0, 5);
+    var s2 = el('div', 'blk'); s2.append(el('h2', '', '🧭 수학 개념'));
+    if (!ev.length) { var p2 = el('p', 'muted'); p2.innerHTML = '수학 기록이 없어요. 수학 점검이나 <a href="./diag-math.html">수학 진단</a>을 하면 여기에 개념별로 정리돼요.'; s2.append(p2); }
+    else {
+      var stat = el('div', 'stat3');
+      [['g', known.length, '아는 개념'], ['r', review.length, '복습할 개념'], ['b', next.length, '다음에 배울 개념']].forEach(function (x) { var d = el('div', x[0]); d.append(el('b', '', x[1]), el('span', '', x[2])); stat.append(d); });
+      s2.append(stat);
+      function clist(title, ids, cls, note) {
+        if (!ids.length) return;
+        var w = el('div', 'cl'); w.append(el('h3', '', title)); if (note) w.append(el('p', 'muted small', note));
+        var ul = el('ul', 'plain');
+        ids.forEach(function (id) {
+          var c = by[id], li = el('li'), a = el('a', 'cn ' + cls, jn(c.name)); a.href = './concept-math.html?k=' + encodeURIComponent(c.unit_key);
+          li.append(a, el('span', 'muted', ' ' + c.unit_key));
+          if (c.ask) li.append(el('div', 'ask', '집에서 물어보기: ' + c.ask));
+          ul.append(li);
+        });
+        w.append(ul); s2.append(w);
+      }
+      clist('🔁 먼저 복습할 곳', roots.slice(0, 5), 'r', roots.length < review.length ? '복습할 개념 ' + review.length + '개 중 가장 앞쪽 개념이에요. 여기를 먼저 다지면 뒤 개념이 쉬워져요.' : '');
+      clist('📘 다음에 배워 볼 것', next, 'b', '앞 개념을 알고 있어서 바로 배울 수 있는 개념이에요.');
+      if (known.length) {
+        var kn = known.slice().sort(order).reverse().slice(0, 8).map(function (id) { return jn(by[id].name); });
+        var pk = el('p', 'small'); pk.append(el('b', '', '✅ 잘 아는 개념: '), document.createTextNode(kn.join(', ') + (known.length > 8 ? ' 외 ' + (known.length - 8) + '개' : '')));
+        s2.append(pk);
+      }
+      var tt = el('p', 'small no-print'); tt.innerHTML = '<a href="./techtree-math.html">테크트리에서 전체 연결 보기 →</a>';
+      s2.append(tt);
+    }
+    sheet.append(s2);
+
+    /* 3. 다른 과목에서 다시 볼 것 */
+    if (weakItems.length) {
+      var s3 = el('div', 'blk'); s3.append(el('h2', '', '📚 국어·영어·과학·사회 다시 볼 것'));
+      var ul = el('ul', 'plain');
+      weakItems.slice(0, 8).forEach(function (w) { var li = el('li'); li.append(el('span', 'tg ' + (w[3] === 'no' ? 'r' : 'y'), w[3] === 'no' ? '아직' : '헷갈림'), document.createTextNode(' ' + w[0] + ' ' + w[1] + '학년 · ' + w[2].can_do)); ul.append(li); });
+      if (weakItems.length > 8) ul.append(el('li', 'muted', '외 ' + (weakItems.length - 8) + '개'));
+      s3.append(ul); sheet.append(s3);
+    }
+    sheet.append(el('p', 'muted small foot', '점검 항목과 문제는 AI가 만든 학부모용 예시이고, 공식 평가가 아니에요. 기록은 이 기기에만 저장돼요. · 우리아이레벨테스트'));
+    app.append(sheet);
+    var pb = el('div', 'no-print'), b = el('button', 'btn', '🖨️ 인쇄·PDF로 저장'); b.type = 'button'; b.addEventListener('click', function () { window.print(); }); pb.append(b); app.append(pb);
+  }
+  render();
+})();
+</script>
+</body>
+</html>
