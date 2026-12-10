@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://jinbh99-arch.github.io/techtree-math.html">
 <script src="./assets/stats_v0.44.js" defer></script>
 <link rel="stylesheet" href="./assets/fonts/pretendard/pretendard_v1.3.9.css">
-<link rel="stylesheet" href="./assets/home_v0.31.css?v=20261210m">
+<link rel="stylesheet" href="./assets/home_v0.31.css?v=20261210u">
 <style>
 /* VOICE: 게임 연구 화면처럼 진지하고 반짝이는 지도 · IDEA: 문명 게임 테크트리 · PICTURE: 시대(학년·학기) 가로, 영역 세로 레인의 노드 지도
    COLOUR: 사이트와 같은 밝은 바탕, 영역별 4색 연한 띠, 선택 경로는 주황 금색 · TYPE: Pretendard · LAYOUT: 위 도구줄, 가운데 보드, 오른쪽(휴대폰은 아래) 정보 패널 */
@@ -203,7 +203,7 @@ body{background:#F7F8FA}
       <h3>🔑 먼저 알아야 할 개념 ${direct.length ? '(' + direct.length + ')' : ''}</h3>${direct.length ? '<ul>' + direct.map(li).join('') + '</ul>' : '<p class="empty">가장 처음 배우는 개념이에요.</p>'}
       ${A.size > direct.length ? `<p class="meta" style="margin-top:6px">거슬러 올라가면 모두 ${A.size}개 개념이 이어져 있어요(주황색).</p>` : ''}
       <h3 class="nx">🔓 배우고 나면 열리는 개념 ${next.length ? '(' + next.length + ')' : ''}</h3>${next.length ? '<ul>' + next.map(li).join('') + '</ul>' : '<p class="empty">초등 과정의 끝이에요. 중학교로 이어져요.</p>'}
-      <p style="margin-top:16px;font-size:14px"><a href="./concept-math.html?k=${encodeURIComponent(c.unit_key)}">단원 「${esc(c.unit_key)}」 트리</a>${topic}</p>
+      <p style="margin-top:16px;font-size:14px"><a href="./concept-math.html?k=${encodeURIComponent(c.unit_key)}">📘 「${esc(c.unit_key)}」 단원 카드 · 앞뒤 단원, 설명, 문제 풀기 →</a>${topic}</p>
       <p class="note">개념 나누기와 연결은 AI가 만든 예시이고 선생님 검토 전이에요.</p>`;
     if (!quiet) panel.classList.add('open');
   }
