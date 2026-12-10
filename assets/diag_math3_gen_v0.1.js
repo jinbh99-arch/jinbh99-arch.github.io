@@ -218,5 +218,5 @@
     };
   });
   root.URIAI_DIAG_GEN = gen;
-  root.URIAI_DIAG_UTIL = { clockSVG: clockSVG };
+  root.URIAI_DIAG_UTIL = { clockSVG: clockSVG, R: R, pick: pick, shuffle: shuffle, fill: fill, numQ: numQ, textQ: textQ, eun: eun, gwa: gwa, fr: fr, hasB: hasB, josaFix: josaFix };
 })(typeof window !== 'undefined' ? window : globalThis);
