@@ -6132,7 +6132,7 @@
         "stem": "자기소개 글에 쓰기에 알맞은 문장 묶음은 무엇일까요?",
         "correct": "I’m Tom. I’m eleven. I like soccer.",
         "wrong": [
-          "Thank you very much. Good bye, my friend.",
+          "Thank you very much. Goodbye, my friend.",
           "What time is it now? It is late.",
           "Where is the big library? I am lost."
         ],
@@ -6759,7 +6759,7 @@
         "subject": "korean"
       },
       "advanced": {
-        "stem": "학교 소식지에 두 글을 싣려고 해요. 가: ‘학교 텃밭에서는 모둠별로 식물을 기른다.’ 나: ‘민지는 텃밭에 물을 주며 식물이 자라는 모습을 보고 기뻐했다.’ 텃밭의 활동을 안내하는 글과 학생의 경험을 소개하는 글을 각각 고르면 무엇인가요?",
+        "stem": "학교 소식지에 두 글을 실으려고 해요. 가: ‘학교 텃밭에서는 모둠별로 식물을 기른다.’ 나: ‘민지는 텃밭에 물을 주며 식물이 자라는 모습을 보고 기뻐했다.’ 텃밭의 활동을 안내하는 글과 학생의 경험을 소개하는 글을 각각 고르면 무엇인가요?",
         "correct": "가, 나",
         "wrong": [
           "나, 가",

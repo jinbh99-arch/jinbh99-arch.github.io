@@ -578,3 +578,10 @@ body{word-break:keep-all;overflow-wrap:anywhere}
 .map-find div{display:flex;gap:8px;margin-top:8px}
 .map-find input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #D5DAE1;border-radius:10px}
 .map-find button{font:inherit;font-weight:700;padding:0 18px;border-radius:10px;border:0;background:var(--navy);color:#fff;cursor:pointer}
+
+/* 아이별 기록 띠·부모 보고서 링크 (2026-12-10) */
+.kid-bar{display:block;max-width:760px;margin:10px auto 0;padding:8px 14px;border-radius:12px;background:#fff7e6;border:1px solid #ffd99a;color:#7a4b00;font-weight:700;text-decoration:none;font-size:.95rem}
+.kid-bar:hover{background:#ffefcc}
+@media(max-width:790px){.kid-bar{margin:10px 16px 0}}
+.flow-more{margin:6px 0 0;text-align:right}.flow-more a{font-weight:700;text-decoration:none;color:#1d4f9c}
+@media print{.kid-bar{display:none!important}}

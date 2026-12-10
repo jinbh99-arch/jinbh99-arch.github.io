@@ -1,0 +1,1609 @@
+{
+ "version": "0.1",
+ "built": "2026-12-10",
+ "note": "auto: tools/quiz_precheck.js 기계 점검. ai: AI가 문제를 읽고 남긴 의견(사람 검토 전). 둘 다 비어 있어도 사람이 확인해야 함.",
+ "ai_read": "2026-12-10 AI가 375문제를 모두 읽음. ai 칸이 빈 문제는 AI가 내용상 문제를 찾지 못한 것(사람 확인은 여전히 필요)",
+ "items": {
+  "k1-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-7:applied": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "k2-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-2:basic": {
+   "auto": [
+    "정답만 유난히 짧음",
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "k3-2:applied": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "k3-2:advanced": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "k3-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-4:applied": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "k4-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-7:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-1:applied": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "e3-1:advanced": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "e3-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-2:applied": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "e3-2:advanced": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "e3-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e3-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-4:basic": {
+   "auto": [
+    "힌트 안에 정답이 그대로 있음"
+   ],
+   "ai": []
+  },
+  "e4-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e4-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-1:applied": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "e5-1:advanced": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "e5-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e5-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-1:basic": {
+   "auto": [],
+   "ai": [
+    "오답 \"It's hot.\"도 여름을 좋아하는 까닭으로 읽힐 수 있음. 오답을 까닭이 아닌 말(예: \"It's Monday.\")로 바꾸기 권장"
+   ]
+  },
+  "e6-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-3:basic": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "e6-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-1:basic": {
+   "auto": [],
+   "ai": [
+    "시소는 받침점에서의 거리에 따라 달라짐. \"받침점에서 같은 거리에 놓았을 때\" 조건을 넣기 권장"
+   ]
+  },
+  "s3-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-1:advanced": {
+   "auto": [
+    "정답만 유난히 짧음"
+   ],
+   "ai": []
+  },
+  "s3-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-2:advanced": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "s3-4:basic": {
+   "auto": [
+    "힌트 안에 정답이 그대로 있음"
+   ],
+   "ai": []
+  },
+  "s3-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-7:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-8:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-8:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-8:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-7:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-4:basic": {
+   "auto": [
+    "힌트 안에 정답이 그대로 있음"
+   ],
+   "ai": []
+  },
+  "s5-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-7:applied": {
+   "auto": [
+    "정답만 유난히 짧음",
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "s5-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-8:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-8:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-8:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-6:advanced": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "s6-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-7:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s6-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s3-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-4:applied": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "s4-4:advanced": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "s4-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-8:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-8:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s4-8:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "s5-3:advanced": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "e6-6:basic": {
+   "auto": [],
+   "ai": [
+    "고침: 오답 보기 철자 \"Good bye\" → \"Goodbye\""
+   ]
+  },
+  "e6-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "e6-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-7:basic": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "k1-7:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k1-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k2-6:applied": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "k2-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-5:advanced": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "k3-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-7:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k3-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-5:advanced": {
+   "auto": [],
+   "ai": [
+    "고침: 문제 글 맞춤법 \"싣려고\" → \"실으려고\""
+   ]
+  },
+  "k4-6:basic": {
+   "auto": [
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "k4-6:applied": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)",
+    "정답이 \"모두/없음\" 꼴"
+   ],
+   "ai": []
+  },
+  "k4-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k4-7:basic": {
+   "auto": [
+    "정답이 \"모두/없음\" 꼴"
+   ],
+   "ai": []
+  },
+  "k4-7:applied": {
+   "auto": [
+    "정답이 \"모두/없음\" 꼴"
+   ],
+   "ai": []
+  },
+  "k4-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-1:basic": {
+   "auto": [],
+   "ai": [
+    "정답이 하나로 좁혀지지 않을 수 있음: 덥다는 말은 에어컨이나 선풍기를 켜 달라는 뜻도 됨. \"창문이 닫혀 있다\"는 상황을 문제에 넣으면 분명해짐"
+   ]
+  },
+  "k5-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-2:applied": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "k5-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-3:applied": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "k5-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-7:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-8:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-8:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k5-8:advanced": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "k6-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-2:applied": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "k6-2:advanced": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "k6-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-8:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-8:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "k6-8:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-1:applied": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "c3-1:advanced": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "c3-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c3-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-4:applied": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)",
+    "정답이 \"모두/없음\" 꼴"
+   ],
+   "ai": []
+  },
+  "c4-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c4-6:applied": {
+   "auto": [
+    "정답만 유난히 짧음",
+    "참고: 문제 글 안에 정답이 그대로 있음(읽기 문제면 괜찮음)"
+   ],
+   "ai": []
+  },
+  "c4-6:advanced": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "c5-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-2:basic": {
+   "auto": [],
+   "ai": [
+    "동해는 태평양에 딸린 바다라 오답 \"태평양\"도 틀렸다고 하기 애매함. 이 보기를 다른 바다(예: 지중해)로 바꾸기 권장"
+   ]
+  },
+  "c5-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-2:advanced": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "c5-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-5:applied": {
+   "auto": [
+    "정답만 유난히 김(보기 길이로 정답이 보임)"
+   ],
+   "ai": []
+  },
+  "c5-5:advanced": {
+   "auto": [
+    "정답이 \"모두/없음\" 꼴"
+   ],
+   "ai": []
+  },
+  "c5-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-7:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-8:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-8:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c5-8:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-1:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-1:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-1:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-2:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-2:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-2:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-3:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-3:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-3:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-4:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-4:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-4:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-5:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-5:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-5:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-6:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-6:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-6:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-7:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-7:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-7:advanced": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-8:basic": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-8:applied": {
+   "auto": [],
+   "ai": []
+  },
+  "c6-8:advanced": {
+   "auto": [],
+   "ai": []
+  }
+ }
+}

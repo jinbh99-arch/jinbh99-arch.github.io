@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>확인문제 사람 검토 · 우리아이레벨테스트</title>
+<link rel="stylesheet" href="./assets/fonts/pretendard/pretendard_v1.3.9.css">
+<link rel="stylesheet" href="./assets/home_v0.31.css?v=20261210k">
+<style>
+.rv{max-width:820px;margin:0 auto;padding:16px 16px 48px}
+.rv .card{background:#fff;border:1px solid #e3e7ef;border-radius:16px;padding:16px 18px;margin:12px 0}
+.rv h1{font-size:1.4rem;margin:0 0 6px}.rv .muted{color:#667;font-size:.9rem}.rv .small{font-size:.86rem}
+.prog{height:10px;background:#eef1f6;border-radius:6px;overflow:hidden;margin:8px 0 4px}.prog div{height:100%;background:#16a34a}
+.filt{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.filt button{font:inherit;font-size:.9rem;border:1px solid #cdd5e3;background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer}.filt button.on{background:#1d6fd8;border-color:#1d6fd8;color:#fff}
+.io{display:flex;gap:12px;align-items:center;margin-top:8px}
+.rv .btn{border:0;border-radius:12px;padding:9px 14px;font:inherit;font-weight:700;background:#1d6fd8;color:#fff;cursor:pointer}
+.rv .linkish{color:#1d4f9c;text-decoration:underline;cursor:pointer;font-size:.92rem}
+.qtop{display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+.stem{font-size:1.05rem;font-weight:600;white-space:pre-line;margin:8px 0}
+ul.ch{list-style:none;padding:0;margin:0 0 6px}ul.ch li{padding:4px 0}
+.mk{display:inline-block;font-size:.75rem;font-weight:700;border-radius:6px;padding:1px 6px;background:#e3f6ea;color:#16753a}.mk.x{background:#f3f5f9;color:#667}
+li.ok{font-weight:700}
+.flag{margin:4px 0;padding:6px 10px;border-radius:10px;font-size:.9rem}.flag.auto{background:#f5f7fb;color:#334}.flag.ai{background:#fff7e6;color:#7a4b00}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.act input{flex:1 1 180px;font:inherit;border:1px solid #cdd5e3;border-radius:10px;padding:8px 10px}
+.v{font:inherit;font-weight:700;border:2px solid #d7deea;background:#fff;border-radius:12px;padding:8px 14px;cursor:pointer}
+.v-ok[aria-pressed=true]{border-color:#16a34a;background:#e3f6ea;color:#16753a}.v-fix[aria-pressed=true]{border-color:#e0552b;background:#ffefe8;color:#a63b12}
+.card.done-ok{border-left:6px solid #16a34a}.card.done-fix{border-left:6px solid #e0552b}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="topbar"><a class="brandwrap" href="./index.html" style="text-decoration:none"><span class="brand">우리아이레벨테스트</span><span class="tagline">학교에서 무엇을 배우는지 한눈에</span></a><a class="menu-btn" href="./sitemap.html" aria-label="전체 메뉴(사이트맵)"><span aria-hidden="true">☰</span></a></div><nav class="nav" aria-label="사이트 메뉴"><a href="./index.html" aria-current="page"><span class="ni" aria-hidden="true">📝</span>우리 아이 진단</a><a href="./guide.html"><span class="ni" aria-hidden="true">📖</span>학년·과목 안내</a><a href="./concept.html"><span class="ni" aria-hidden="true">🧭</span>개념 지도</a><a href="./life.html"><span class="ni" aria-hidden="true">🏫</span>학교생활 안내</a></nav></div></header>
+<main class="rv" id="app"><noscript>자바스크립트가 켜져 있어야 해요.</noscript></main>
+<script>
+/* 확인문제 사람 검토 v0.1 (2026-12-10)
+   국어·영어·과학·사회 확인문제(data/quiz_v0.8.json)를 한 문제씩 보고 "맞아요 / 고쳐야 해요"를 남긴다.
+   기계 점검(auto)과 AI 의견(ai)은 data/quiz_review_v0.1.json. 검토 결과는 이 기기 localStorage 'uriai-quiz-review-v1'에만 저장, 파일로 내보내기. */
+(function () {
+  'use strict';
+  var app = document.getElementById('app'), LS = 'uriai-quiz-review-v1';
+  var SUBJ = { k: '국어', e: '영어', s: '과학', c: '사회' }, TIER = { basic: '기본', applied: '응용', advanced: '심화' };
+  var Q, RV, CK = {}, mine, filt = { s: 'all', only: 'flag' };
+  function J(k, d) { try { return JSON.parse(localStorage.getItem(k) || 'null') || d; } catch (e) { return d; } }
+  function save() { try { localStorage.setItem(LS, JSON.stringify(mine)); } catch (e) {} }
+  function el(t, c, x) { var n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = String(x); return n; }
+  mine = J(LS, {});
+  Promise.all(['data/quiz_v0.8.json', 'data/quiz_review_v0.1.json', 'data/korean_checks_v1.0.json', 'data/english_checks_v1.0.json', 'data/science_checks_v1.1.json', 'data/social_checks_v1.0.json']
+    .map(function (u) { return fetch(u).then(function (r) { return r.json(); }); }))
+    .then(function (a) { Q = a[0].items; RV = a[1]; a.slice(2).forEach(function (d) { d.items.forEach(function (x) { CK[x.id] = x; }); }); draw(); })
+    .catch(function () { app.textContent = '자료를 불러오지 못했어요.'; });
+
+  function keys() {
+    var out = [];
+    Object.keys(Q).forEach(function (id) {
+      if (!SUBJ[id[0]]) return;
+      ['basic', 'applied', 'advanced'].forEach(function (t) { if (Q[id][t]) out.push(id + ':' + t); });
+    });
+    out.sort(function (a, b) { var x = a.split(':')[0], y = b.split(':')[0]; return x[0] === y[0] ? (CK[x] && CK[y] ? (CK[x].grade - CK[y].grade) || (x < y ? -1 : x > y ? 1 : 0) : 0) : 'kesc'.indexOf(x[0]) - 'kesc'.indexOf(y[0]); });
+    return out;
+  }
+  function notes(k) { var r = RV.items[k] || { auto: [], ai: [] }; return { auto: r.auto || [], ai: r.ai || [] }; }
+
+  function draw() {
+    app.innerHTML = '';
+    var all = keys(), done = all.filter(function (k) { return mine[k]; }).length, fix = all.filter(function (k) { return mine[k] && mine[k].v === 'fix'; }).length;
+    var hd = el('section', 'card');
+    hd.append(el('h1', '', '확인문제 사람 검토'));
+    var p = el('p', 'muted'); p.textContent = '국어·영어·과학·사회 확인문제 ' + all.length + '개를 한 문제씩 보고 정답이 맞는지 확인해요. 기계 점검과 AI가 먼저 읽고 남긴 의견이 있는 문제는 표시돼요. 검토 결과는 이 기기에만 저장되니, 끝나면 파일로 저장해 주세요.';
+    hd.append(p);
+    var bar = el('div', 'prog'), inb = el('div'); inb.style.width = (done / all.length * 100) + '%'; bar.append(inb); hd.append(bar);
+    hd.append(el('p', 'small', '검토 ' + done + ' / ' + all.length + ' · 고쳐야 해요 ' + fix + '개'));
+    var f = el('div', 'filt');
+    [['all', '전체 과목'], ['k', '국어'], ['e', '영어'], ['s', '과학'], ['c', '사회']].forEach(function (x) {
+      var b = el('button', filt.s === x[0] ? 'on' : '', x[1]); b.type = 'button'; b.addEventListener('click', function () { filt.s = x[0]; draw(); }); f.append(b);
+    });
+    var f2 = el('div', 'filt');
+    [['flag', '의견 있는 것만'], ['todo', '아직 안 본 것'], ['fix', '고쳐야 해요'], ['all', '모두']].forEach(function (x) {
+      var b = el('button', filt.only === x[0] ? 'on' : '', x[1]); b.type = 'button'; b.addEventListener('click', function () { filt.only = x[0]; draw(); }); f2.append(b);
+    });
+    hd.append(f, f2);
+    var io = el('div', 'io'), ex = el('button', 'btn sm', '검토 결과 파일로 저장'); ex.type = 'button';
+    ex.addEventListener('click', function () {
+      var out = { app: 'uriai', kind: 'quiz-review', v: 1, at: new Date().toISOString().slice(0, 10), quiz: 'quiz_v0.8', items: mine };
+      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }));
+      a.download = 'quiz-review-' + out.at + '.json'; document.body.append(a); a.click(); a.remove();
+    });
+    var imL = el('label', 'linkish', '파일 불러오기'), im = el('input'); im.type = 'file'; im.accept = '.json'; im.hidden = true; imL.append(im);
+    im.addEventListener('change', function () { var r = new FileReader(); r.onload = function () { try { var o = JSON.parse(r.result); if (o.kind !== 'quiz-review') throw 0; Object.keys(o.items).forEach(function (k) { mine[k] = o.items[k]; }); save(); draw(); } catch (e) { alert('검토 결과 파일이 아니에요.'); } }; r.readAsText(im.files[0]); });
+    io.append(ex, imL); hd.append(io);
+    app.append(hd);
+
+    var list = all.filter(function (k) {
+      if (filt.s !== 'all' && k[0] !== filt.s) return false;
+      var n = notes(k);
+      if (filt.only === 'flag') return n.auto.length || n.ai.length;
+      if (filt.only === 'todo') return !mine[k];
+      if (filt.only === 'fix') return mine[k] && mine[k].v === 'fix';
+      return true;
+    });
+    if (!list.length) app.append(el('p', 'muted', '여기에 해당하는 문제가 없어요.'));
+    list.forEach(function (k) { app.append(card(k)); });
+  }
+
+  function card(k) {
+    var id = k.split(':')[0], t = k.split(':')[1], x = Q[id][t], ck = CK[id] || {}, n = notes(k), m = mine[k];
+    var c = el('section', 'card q' + (m ? ' done-' + m.v : ''));
+    var top = el('div', 'qtop');
+    top.append(el('b', '', SUBJ[id[0]] + ' ' + (ck.grade || '') + '학년 · ' + TIER[t]), el('span', 'muted', id + ' ' + (ck.can_do || '')));
+    c.append(top);
+    c.append(el('p', 'stem', x.stem));
+    var ul = el('ul', 'ch');
+    var li = el('li', 'ok'); li.append(el('span', 'mk', '정답'), document.createTextNode(' ' + x.correct)); ul.append(li);
+    (x.wrong || []).forEach(function (w, i) { var l = el('li'); l.append(el('span', 'mk x', '오답'), document.createTextNode(' ' + w + (x.wrong_kinds && x.wrong_kinds[i] ? '  ' : ''))); if (x.wrong_kinds && x.wrong_kinds[i]) l.append(el('small', 'muted', '(' + x.wrong_kinds[i] + ')')); ul.append(l); });
+    c.append(ul);
+    if (x.hint) c.append(el('p', 'small muted', '힌트: ' + x.hint));
+    n.auto.forEach(function (s) { c.append(el('p', 'flag auto', '⚙️ ' + s)); });
+    n.ai.forEach(function (s) { c.append(el('p', 'flag ai', '🤖 ' + s)); });
+    var row = el('div', 'act'), memo = el('input');
+    memo.placeholder = '고칠 점 메모(선택)'; memo.value = (m && m.memo) || ''; memo.setAttribute('aria-label', '메모');
+    [['ok', '✓ 맞아요'], ['fix', '✎ 고쳐야 해요']].forEach(function (b) {
+      var bt = el('button', 'v v-' + b[0], b[1]); bt.type = 'button'; bt.setAttribute('aria-pressed', String(!!(m && m.v === b[0])));
+      bt.addEventListener('click', function () {
+        if (mine[k] && mine[k].v === b[0]) delete mine[k]; else mine[k] = { v: b[0], memo: memo.value.trim(), at: new Date().toISOString().slice(0, 10) };
+        save(); var nc = card(k); c.replaceWith(nc); refreshHead();
+      });
+      row.append(bt);
+    });
+    memo.addEventListener('change', function () { if (mine[k]) { mine[k].memo = memo.value.trim(); save(); } });
+    row.append(memo); c.append(row);
+    return c;
+  }
+  function refreshHead() {
+    var all = keys(), done = all.filter(function (k) { return mine[k]; }).length, fix = all.filter(function (k) { return mine[k] && mine[k].v === 'fix'; }).length;
+    var hd = app.querySelector('.card'); hd.querySelector('.prog div').style.width = (done / all.length * 100) + '%';
+    hd.querySelector('p.small').textContent = '검토 ' + done + ' / ' + all.length + ' · 고쳐야 해요 ' + fix + '개';
+  }
+})();
+</script>
+</body>
+</html>
