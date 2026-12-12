@@ -56,7 +56,7 @@ a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
   <noscript>이 보고서는 자바스크립트가 켜져 있어야 해요.</noscript>
 </main>
 <script src="./assets/concepts_math_v0.9.js"></script>
-<script src="./assets/children_v0.1.js?v=20261210c"></script>
+<script src="./assets/children_v0.1.js?v=20261212x"></script>
 <script src="./assets/records_v0.1.js?v=20261211a"></script>
 <script>
 /* 부모 보고서 v0.1 (2026-12-10)
@@ -132,6 +132,7 @@ a.cn.r{background:#fff0e3;color:#a14a00}a.cn.b{background:#e7f1fb;color:#1d4f9c}
     app.innerHTML = '';
     var act = K.active();
     app.append(kids());
+    var lvl = el('p', 'no-print'); var la = el('a', '', '🎮 레벨·배지·이번 주 요약·가족 보상 약속 보기 →'); la.href = './level.html#parent'; lvl.append(la); app.append(lvl);
     Promise.all(SUBJ.map(function (s) { return fetch(s[2]).then(function (r) { return r.json(); }).then(function (d) { return d.items || []; }).catch(function () { return []; }); })
       .concat([window.URIAI_Records.collect(act ? act.name : '')]))
       .then(function (all) { report(act, all.slice(0, 5), all[5]); });

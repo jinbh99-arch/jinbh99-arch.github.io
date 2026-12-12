@@ -190,7 +190,8 @@
   function home() {
     app.replaceChildren();
     if (K) K.bar(app);
-    app.append(el('h1', '', '📅 오늘의 공부'));
+    var h1 = el('h1', '', '📅 오늘의 공부'); app.append(h1);
+    if (window.URIAI_XP) window.URIAI_XP.chip(h1, { after: true });
     app.append(el('p', 'lead', '진단 결과에 맞춰 매일 20분(18문제)씩 과목별 문제를 골라 줘요. 다 풀면 달력에 도장이 찍히고, 푼 결과는 개념 지도와 부모 보고서에 바로 반영돼요.'));
     var g = grade(), s = subj();
     var gc = el('div', 'card'); gc.append(el('h2', '', '학년'));
@@ -285,6 +286,7 @@
 
   function summary(box, src, rec, again) {
     var s = src.s, ok = rec.ans.filter(function (a) { return a[1]; }).length;
+    if (window.URIAI_XP && !document.querySelector('.xp-chip')) { var xs = el('span'); box.append(xs); window.URIAI_XP.chip(xs); xs.remove(); }
     box.append(el('h2', '', (rec.extra ? '✏️ 더 풀기 끝! ' : '⭐ 오늘의 ' + SUBJ[s][0] + ' 끝! ') + rec.ans.length + '문제 중 ' + ok + '개 맞혔어요' + (rec.min ? ' (' + rec.min + '분)' : '')));
     var ul = el('ul', 'res');
     rec.plan.forEach(function (id) {

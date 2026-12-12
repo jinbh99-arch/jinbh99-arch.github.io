@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="공부할수록 경험치(XP)가 쌓이고 레벨이 올라요. 오늘의 미션, 배지, 부모님이 보는 이번 주 요약과 가족 보상 약속까지 한 화면에서.">
+<link rel="canonical" href="https://jinbh99-arch.github.io/level.html">
+<script src="./assets/stats_v0.44.js" defer></script>
+<title>내 레벨 · 공부할수록 레벨업 · 우리아이레벨테스트</title>
+<link rel="stylesheet" href="./assets/fonts/pretendard/pretendard_v1.3.9.css">
+<link rel="stylesheet" href="./assets/home_v0.31.css?v=20261210z">
+<style>
+.lv{padding-top:14px;padding-bottom:40px}
+.lv h1{font-size:clamp(22px,5.6vw,30px);font-weight:800;margin:6px 0 4px}
+.lv .lead{color:var(--muted);margin:0 0 12px;font-size:14.5px;line-height:1.55}
+.lv .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}
+.lv .card h2{font-size:17px;margin:0 0 10px}
+.lv .muted{color:var(--muted)}.lv .small{font-size:13px}
+.lv .tabs{display:flex;gap:6px;margin:6px 0 4px}
+.lv .tabs button{flex:1;min-height:48px;border-radius:14px;border:1px solid var(--line);background:#fff;font:inherit;font-weight:800;font-size:15.5px;cursor:pointer}
+.lv .tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.lv .hero{background:linear-gradient(135deg,#FFF6D8 0%,#FFE9F0 50%,#E6F3FF 100%);border:1px solid #F1DFA6;text-align:center;padding:22px 16px}
+.lv .badge-big{font-size:64px;line-height:1;margin:2px 0 6px;display:inline-block}
+.lv .lvnum{font-size:clamp(30px,8vw,42px);font-weight:900;color:#c2410c;letter-spacing:-.5px}
+.lv .tname{font-size:18px;font-weight:800;margin:2px 0 12px}
+.lv .xpbar{height:16px;border-radius:99px;background:#fff;overflow:hidden;border:1px solid #F1DFA6;max-width:460px;margin:0 auto}
+.lv .xpbar i{display:block;height:100%;background:linear-gradient(90deg,#FFB020,#FF7A45);border-radius:99px;transition:width .6s}
+.lv .xpline{font-size:14px;font-weight:700;color:#7a5a00;margin-top:8px}
+.lv .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.lv .stats div{background:rgba(255,255,255,.75);border-radius:12px;padding:8px 4px;font-size:12.5px;color:var(--muted)}
+.lv .stats b{display:block;font-size:20px;color:var(--ink)}
+.lv .mis{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.lv .mis li{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:15px}
+.lv .mis li.done{background:#E8F6EF;border-color:#BFE6D0}
+.lv .mis .ic{font-size:22px;flex:none}.lv .mis .tx{flex:1}.lv .mis .pt{font-weight:800;color:#c2410c;white-space:nowrap;font-size:14px}
+.lv .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;border:0;background:var(--navy);color:#fff;font:inherit;font-weight:800;font-size:16px;cursor:pointer;text-decoration:none}
+.lv .btn.sub{background:#fff;color:var(--ink);border:1px solid var(--line);font-weight:700}
+.lv .btn.wide{width:100%;margin-top:12px}
+.lv .bdg{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.lv .bdg div{border-radius:14px;padding:10px 6px;text-align:center;border:1px solid var(--line);background:#FAFBFC;font-size:12.5px;line-height:1.35}
+.lv .bdg div .e{display:block;font-size:30px;line-height:1.2}
+.lv .bdg div b{display:block;font-size:13.5px;margin:2px 0}
+.lv .bdg div.on{background:#FFF8E1;border-color:#F5D77A}
+.lv .bdg div.off{opacity:.55}.lv .bdg div.off .e{filter:grayscale(1)}
+.lv .bdg div.new{outline:3px solid #FF7A45}
+.lv table.how{width:100%;border-collapse:collapse;font-size:14px}
+.lv table.how td{border-bottom:1px dashed var(--line);padding:7px 2px}.lv table.how td:last-child{text-align:right;font-weight:800;color:#c2410c;white-space:nowrap}
+.lv .week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;align-items:end;height:150px;margin:6px 0 4px}
+.lv .week .c{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11.5px;color:var(--muted)}
+.lv .week .b{width:70%;max-width:34px;border-radius:8px 8px 3px 3px;background:#FFB020;min-height:3px}
+.lv .week .b.z{background:#E6EAF0}
+.lv .week .v{font-weight:800;color:var(--ink);font-size:11.5px;margin-bottom:2px}
+.lv .week .c.today .d{color:var(--navy);font-weight:800}
+.lv .sum{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+@media(min-width:620px){.lv .sum{grid-template-columns:repeat(4,1fr)}}
+.lv .sum div{background:#F7F8FA;border-radius:12px;padding:10px;font-size:13px;color:var(--muted)}.lv .sum b{display:block;font-size:20px;color:var(--ink)}
+.lv .praise{background:#F0F7FF;border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.6;margin:8px 0}
+.lv .rw{list-style:none;padding:0;margin:8px 0;display:grid;gap:8px}
+.lv .rw li{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:14.5px;flex-wrap:wrap}
+.lv .rw li.ready{background:#FFF4E5;border-color:#FFC98B}.lv .rw li.given{background:#F3F4F6;color:var(--muted)}
+.lv .rw .tx{flex:1;min-width:150px}
+.lv .rw button{min-height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;font:inherit;font-weight:700;cursor:pointer;padding:0 12px}
+.lv .rw button.go{background:#FF7A45;color:#fff;border-color:#FF7A45}
+.lv .add{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.lv .add input,.lv .add select{min-height:44px;border-radius:10px;border:1px solid var(--line);padding:0 10px;font:inherit;font-size:15px;background:#fff}
+.lv .add input{flex:1;min-width:160px}
+.lv .note{font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:10px}
+.lv .boom{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.86);z-index:50}
+.lv .boom .in{background:#fff;border:2px solid #FFB020;border-radius:24px;padding:26px 22px;text-align:center;max-width:340px;box-shadow:0 10px 40px rgba(255,140,0,.25);animation:pop .45s ease-out}
+.lv .boom .in .e{font-size:72px;display:block;animation:bounce 1s ease-in-out infinite}
+.lv .boom h2{font-size:26px;margin:8px 0 4px;color:#c2410c}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.lv .boom .in,.lv .boom .in .e{animation:none}.lv .xpbar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="topbar"><div class="brands" style="display:flex;align-items:center;gap:16px;flex-wrap:wrap"><a class="brandwrap" href="./index.html" style="text-decoration:none"><span class="brand">우리아이레벨테스트</span><span class="tagline">학교에서 무엇을 배우는지 한눈에</span></a><a class="brand2" href="/uri-wrong-answer-qa/" style="display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#8B95A1;text-decoration:none;white-space:nowrap"><span aria-hidden="true" style="width:9px;height:9px;border-radius:3px;background:#C5CDD8;display:inline-block"></span>우리아이 오답노트</a></div><a class="menu-btn" href="./sitemap.html" aria-label="전체 메뉴(사이트맵)"><span aria-hidden="true">☰</span></a></div><nav class="nav" aria-label="사이트 메뉴"><a href="./index.html"><span class="ni" aria-hidden="true">📝</span>우리 아이 진단</a><a href="./guide.html"><span class="ni" aria-hidden="true">📖</span>학년·과목 안내</a><a href="./concept.html"><span class="ni" aria-hidden="true">🧭</span>개념 지도</a><a href="./life.html"><span class="ni" aria-hidden="true">🏫</span>학교생활 안내</a></nav></div></header>
+<main class="lv wrap" id="app">
+  <noscript>이 화면은 자바스크립트가 켜져 있어야 해요.</noscript>
+</main>
+<script src="./assets/children_v0.1.js?v=20261212x"></script>
+<script src="./assets/xp_v0.1.js?v=20261212a"></script>
+<script>
+(function () {
+  'use strict';
+  var app = document.getElementById('app'), X = window.URIAI_XP, K = window.URIAI_Children;
+  if (!app || !X) return;
+  function el(t, c, x) { var n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = String(x); return n; }
+  var DOW = ['일', '월', '화', '수', '목', '금', '토'];
+  var tab = location.hash === '#parent' ? 'parent' : 'kid';
+  var s = X.state();
+  var kid = K && K.active(), NAME = kid ? kid.name : '우리 아이';
+
+  function render() {
+    app.replaceChildren();
+    if (K) K.bar(app);
+    app.append(el('h1', '', '🎮 공부할수록 레벨업'));
+    app.append(el('p', 'lead', '오늘의 공부·진단·단원 카드에서 문제를 풀면 경험치(XP)가 쌓이고 레벨이 올라요. 틀려도 도전 점수가 있어요!'));
+    var tb = el('div', 'tabs'); tb.setAttribute('role', 'tablist');
+    [['kid', '🧒 아이 화면'], ['parent', '👪 부모 화면']].forEach(function (t) {
+      var b = el('button', '', t[1]); b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', String(tab === t[0]));
+      b.onclick = function () { tab = t[0]; history.replaceState(null, '', t[0] === 'parent' ? '#parent' : '#'); render(); };
+      tb.append(b);
+    });
+    app.append(tb);
+    if (tab === 'kid') kidView(); else parentView();
+  }
+
+  /* 🧒 아이 화면 */
+  function kidView() {
+    var h = el('section', 'card hero');
+    var big = el('span', 'badge-big', s.title.icon); big.setAttribute('aria-hidden', 'true');
+    var pct = s.need ? Math.round(s.into / s.need * 100) : 100;
+    var bar = el('div', 'xpbar'), bi = el('i'); bi.style.width = '0%'; bar.append(bi); setTimeout(function () { bi.style.width = pct + '%'; }, 60);
+    bar.setAttribute('role', 'progressbar'); bar.setAttribute('aria-valuemin', '0'); bar.setAttribute('aria-valuemax', String(s.need)); bar.setAttribute('aria-valuenow', String(s.into));
+    h.append(big, el('div', 'lvnum', 'Lv.' + s.lv), el('div', 'tname', s.title.name), bar,
+      el('div', 'xpline', s.need ? '다음 레벨까지 ' + (s.need - s.into) + ' XP 남았어요 (' + s.into + ' / ' + s.need + ')' : '최고 레벨이에요!'));
+    if (s.title.next) h.append(el('p', 'muted small', '레벨 ' + s.title.next[0] + '이 되면 ' + s.title.next[1] + ' ' + s.title.next[2] + '(으)로 바뀌어요'));
+    var st = el('div', 'stats');
+    [['모은 XP', s.xp], ['🔥 연속', s.streak + '일'], ['맞힌 문제', s.ok]].forEach(function (x) { var d = el('div'); d.append(el('b', '', x[1]), x[0]); st.append(d); });
+    h.append(st);
+    app.append(h);
+
+    var t = s.today, m = el('section', 'card');
+    m.append(el('h2', '', '🎯 오늘의 미션 · 오늘 +' + (t.xp || 0) + ' XP'));
+    var ul = el('ul', 'mis');
+    function mi(done, ic, tx, pt) { var li = el('li', done ? 'done' : ''); li.append(el('span', 'ic', done ? '✅' : ic), el('span', 'tx', tx), el('span', 'pt', pt)); ul.append(li); }
+    mi((t.doneN || 0) >= 1, '📅', '오늘의 공부 한 과목 끝내기', '+30');
+    mi((t.ok || 0) >= 10, '⭕', '문제 10개 맞히기 (' + Math.min(10, t.ok || 0) + '/10)', '+100');
+    mi((t.doneN || 0) >= 2, '📚', '두 번째 과목도 끝내기', '+30');
+    mi(s.streak >= 3 && (t.doneN || 0) >= 1, '🔥', s.streak >= 1 ? '연속 공부 이어 가기 (지금 ' + s.streak + '일)' : '3일 연속 공부하기', s.streak >= 7 ? '+50' : '+20');
+    m.append(ul);
+    var go = el('a', 'btn wide', (t.doneN || 0) ? '📅 다른 과목도 풀러 가기' : '📅 오늘의 공부 시작'); go.href = './daily.html'; m.append(go);
+    app.append(m);
+
+    var b = el('section', 'card'), got = Object.keys(s.badges).length;
+    b.append(el('h2', '', '🏅 배지 ' + got + ' / ' + X.BADGES.length));
+    var g = el('div', 'bdg');
+    X.BADGES.forEach(function (x) {
+      var on = !!s.badges[x[0]], d = el('div', on ? 'on' : 'off');
+      if (s.fresh.indexOf(x[0]) >= 0) d.classList.add('new');
+      d.append(el('span', 'e', x[1]), el('b', '', x[2]), on ? x[3] : '아직이에요');
+      d.title = x[3]; g.append(d);
+    });
+    b.append(g); app.append(b);
+
+    var w = el('section', 'card');
+    w.append(el('h2', '', '✨ XP 얻는 방법'));
+    var tbl = el('table', 'how');
+    [['문제를 맞히면', '+10'], ['틀려도 끝까지 풀면 (도전 점수)', '+3'], ['오늘의 공부 한 과목 끝내기', '+30'], ['오늘의 공부 만점', '+20'], ['진단 끝내기 (하루 2번까지)', '+40'], ['3일 넘게 연속 공부한 날', '+20'], ['7일 넘게 연속 공부한 날', '+50']].forEach(function (r) {
+      var tr = el('tr'); tr.append(el('td', '', r[0]), el('td', '', r[1])); tbl.append(tr);
+    });
+    w.append(tbl, el('p', 'note', '문제 풀이 XP는 하루 ' + X.CAP + '까지 쌓여요. 오래 하는 것보다 매일 조금씩 하는 게 레벨이 더 빨리 올라요.'));
+    app.append(w);
+  }
+
+  /* 👪 부모 화면 */
+  function parentView() {
+    var today = X.ymd(), wk = [], i;
+    for (i = 6; i >= 0; i--) wk.push(X.addDays(today, -i));
+    var c = el('section', 'card');
+    c.append(el('h2', '', '📊 ' + NAME + '의 최근 7일'));
+    var max = 1; wk.forEach(function (k) { max = Math.max(max, (s.days[k] || {}).xp || 0); });
+    var w = el('div', 'week'), sxp = 0, sok = 0, sn = 0, sd = 0, subj = {};
+    wk.forEach(function (k) {
+      var d = s.days[k] || {}, v = d.xp || 0, col = el('div', 'c' + (k === today ? ' today' : '')), b = el('div', 'b' + (v ? '' : ' z'));
+      b.style.height = Math.max(3, Math.round(v / max * 110)) + 'px';
+      var p = k.split('-'), dt = new Date(+p[0], +p[1] - 1, +p[2]);
+      col.append(el('span', 'v', v ? v : ''), b, el('span', 'd', (k === today ? '오늘' : DOW[dt.getDay()])));
+      col.setAttribute('aria-label', (+p[1]) + '월 ' + (+p[2]) + '일 ' + v + ' XP');
+      w.append(col);
+      sxp += v; sok += d.ok || 0; sn += d.n || 0; if (v) sd++; (d.subj || []).forEach(function (x) { subj[x] = (subj[x] || 0) + 1; });
+    });
+    c.append(w);
+    var sm = el('div', 'sum');
+    [['공부한 날', sd + '일'], ['얻은 XP', sxp], ['푼 문제', sn + '개'], ['정답률', sn ? Math.round(sok / sn * 100) + '%' : '-']].forEach(function (x) { var d = el('div'); d.append(el('b', '', x[1]), x[0]); sm.append(d); });
+    c.append(sm);
+    var sl = Object.keys(subj).map(function (k) { return (X.SUBJ[k] || k) + ' ' + subj[k] + '일'; });
+    c.append(el('p', 'muted small', sl.length ? '오늘의 공부를 끝낸 과목: ' + sl.join(' · ') : '최근 7일 동안 끝낸 오늘의 공부가 없어요.'));
+    app.append(c);
+
+    var pr = el('section', 'card');
+    pr.append(el('h2', '', '💬 오늘 이렇게 칭찬해 주세요'));
+    praise().forEach(function (t) { pr.append(el('div', 'praise', t)); });
+    pr.append(el('p', 'note', '점수보다 꾸준함과 노력을 칭찬하면 아이가 스스로 공부를 이어 가기 쉬워요. 틀린 문제는 "어디서 헷갈렸어?"라고 물어봐 주세요.'));
+    app.append(pr);
+
+    app.append(rewards());
+
+    var more = el('section', 'card');
+    more.append(el('h2', '', '🔎 무엇을 알고 무엇이 약한지'));
+    more.append(el('p', 'muted small', '레벨은 공부한 양과 꾸준함을 보여 주는 점수예요. 개념별로 아는 것·다시 볼 것은 부모 보고서에서 확인하세요.'));
+    var rp = el('a', 'btn sub', '👪 부모 보고서 보기'); rp.href = './report.html'; more.append(rp);
+    app.append(more);
+  }
+
+  function praise() {
+    var t = s.today, out = [], y = s.days[X.addDays(X.ymd(), -1)] || {};
+    if ((t.doneN || 0) >= 2) out.push('“오늘 ' + t.doneN + '과목이나 끝냈네! 스스로 해낸 거 정말 멋지다.”');
+    else if ((t.doneN || 0) === 1) out.push('“오늘 공부 끝까지 했구나. 약속 지킨 거 대단해!”');
+    if (s.streak >= 3) out.push('“벌써 ' + s.streak + '일째 이어서 하고 있네. 매일 하는 힘이 제일 커.”');
+    if (t.n && t.ok / t.n >= 0.9) out.push('“오늘 문제 ' + t.n + '개 중 ' + t.ok + '개 맞혔어. 집중 잘했다!”');
+    else if (t.n && t.n - t.ok >= 3) out.push('“틀린 문제도 끝까지 풀었네. 틀리면서 배우는 거야. 어디가 헷갈렸는지 같이 볼까?”');
+    if (s.upFrom || s.lv >= 2 && !out.length) out.push('“레벨 ' + s.lv + '까지 왔네! 다음 레벨까지 ' + (s.need - s.into) + ' XP 남았대.”');
+    if (!out.length) out.push(y.doneN ? '“어제도 잘했지? 오늘도 20분만 같이 해 볼까?”' : '“오늘은 딱 20분만 같이 해 보자. 끝나면 레벨이 올라가 있을 거야!”');
+    return out.slice(0, 3);
+  }
+
+  function rewards() {
+    var box = el('section', 'card'), list = s.rewards.slice();
+    box.append(el('h2', '', '🎁 가족 보상 약속'));
+    box.append(el('p', 'muted small', '레벨이 오르면 집에서 받을 작은 보상을 아이와 함께 정해 두세요. (예: 레벨 5 → 주말 보드게임, 레벨 10 → 좋아하는 간식)'));
+    var ul = el('ul', 'rw');
+    list.sort(function (a, b) { return a.lv - b.lv; });
+    if (!list.length) ul.append(el('li', 'given', '아직 약속이 없어요. 아래에서 만들어 보세요.'));
+    list.forEach(function (r) {
+      var ready = s.lv >= r.lv && !r.given, li = el('li', r.given ? 'given' : ready ? 'ready' : '');
+      li.append(el('span', '', r.given ? '✅' : ready ? '🎁' : '🔒'), el('span', 'tx', '레벨 ' + r.lv + ' → ' + r.text + (r.given ? ' (줬어요 ' + r.given + ')' : ready ? ' · 지금 줄 수 있어요!' : ' · ' + (r.lv - s.lv) + '레벨 남음')));
+      if (ready) { var g = el('button', 'go', '줬어요'); g.type = 'button'; g.onclick = function () { r.given = X.ymd(); X.saveRewards(list); s = X.state(); render(); }; li.append(g); }
+      var d = el('button', '', '지우기'); d.type = 'button'; d.setAttribute('aria-label', '레벨 ' + r.lv + ' 약속 지우기');
+      d.onclick = function () { list = list.filter(function (x) { return x !== r; }); X.saveRewards(list); s = X.state(); render(); };
+      li.append(d); ul.append(li);
+    });
+    box.append(ul);
+    var f = el('form', 'add'), sel = el('select'), inp = el('input');
+    sel.setAttribute('aria-label', '레벨');
+    var start = s.lv + 1, opts = [];
+    for (var L = start; L <= start + 30; L++) opts.push(L);
+    [5, 10, 15, 20, 30, 40, 50].forEach(function (L) { if (L > start + 30) opts.push(L); });
+    opts.forEach(function (L) { var o = el('option', '', '레벨 ' + L); o.value = L; sel.append(o); });
+    var pick = [5, 10, 15, 20, 30].filter(function (L) { return L > s.lv; })[0] || start; sel.value = pick;
+    inp.placeholder = '보상 (예: 주말 보드게임)'; inp.maxLength = 40; inp.setAttribute('aria-label', '보상 내용');
+    var b = el('button', '', '약속 추가'); b.type = 'submit'; b.className = 'btn'; b.style.minHeight = '44px';
+    f.append(sel, inp, b);
+    f.onsubmit = function (e) {
+      e.preventDefault(); var t = inp.value.trim(); if (!t) { inp.focus(); return; }
+      list.push({ id: 'r' + Date.now(), lv: Number(sel.value), text: t, given: '' }); X.saveRewards(list); s = X.state(); render();
+    };
+    box.append(f, el('p', 'note', '약속은 이 기기에만 저장되고, 아이를 바꾸면 아이마다 따로 보여요.'));
+    return box;
+  }
+
+  function celebrate() {
+    if (!s.upFrom) return;
+    var o = el('div', 'boom'), inn = el('div', 'in');
+    o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', '레벨 업');
+    var ready = s.rewards.filter(function (r) { return !r.given && s.lv >= r.lv; });
+    inn.append(el('span', 'e', s.title.icon), el('h2', '', '레벨 업! Lv.' + s.lv), el('p', '', 'Lv.' + s.upFrom + ' → Lv.' + s.lv + ' · ' + s.title.name));
+    if (ready.length) inn.append(el('p', '', '🎁 부모님과 약속한 보상: ' + ready.map(function (r) { return r.text; }).join(', ')));
+    var b = el('button', 'btn wide', '좋아요!'); b.type = 'button';
+    b.onclick = function () { o.remove(); };
+    inn.append(b); o.append(inn); app.append(o); b.focus();
+    X.seen(s.lv);
+  }
+
+  render();
+  celebrate();
+  if (!s.upFrom) X.seen(s.lv);
+})();
+</script>
+</body>
+</html>
