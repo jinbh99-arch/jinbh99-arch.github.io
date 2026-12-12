@@ -25,7 +25,7 @@
   var name=NAME[subject];var head=el('div','cphead');var h=el('h2','',grade+'학년 '+name);h.id='cell-title';h.tabIndex=-1;head.append(h);
   var close=el('button','obtn','닫기');close.type='button';close.addEventListener('click',function(){panel.hidden=true;mark(0,'');try{history.replaceState(null,'','?grade='+grade)}catch(e){}});head.append(close);
   var body=[head],cat=(D.catalog.subjects.filter(function(s){return s.subject_id===subject})[0]);
-  var act=el('div','cp-act');var CH={math:1,korean:1,english:3,science:3,social_studies:3};if(CH[subject]&&grade>=CH[subject]){var ca=el('a','cp-btn','✅ '+grade+'학년 '+name+' 점검하기');ca.href='./check.html?'+(subject==='math'?'':'subject='+(subject==='social_studies'?'social':subject)+'&')+'grade='+grade;act.append(ca)}
+  var act=el('div','cp-act');var CH={math:1,korean:1,english:3,science:3,social_studies:3};if(CH[subject]&&grade>=CH[subject]){var ca=el('a','cp-btn','✅ '+grade+'학년 '+name+' 점검하기');ca.href='./index.html?'+(subject==='math'?'':'subject='+(subject==='social_studies'?'social':subject)+'&')+'grade='+grade;act.append(ca)}
   var ga=el('a','cp-btn ghost','📘 '+grade+'학년 1년 안내 글');ga.href='./guide-'+grade+'.html';act.append(ga);body.push(act);
   if(subject==='math'){
    body.push(el('p','lead','단원을 누르면 쉬운 설명과 아이에게 물어볼 질문, 관련 성취기준이 나와요.'),tag('goe'));

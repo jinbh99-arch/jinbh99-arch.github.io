@@ -108,7 +108,7 @@
         }
         res.key = s[0]; res.name = s[1]; res.icon = s[4];
         res.diag = s[0] === 'math' ? './diag-math.html?g=' + G : './diag-subject.html?s=' + s[0] + '&g=' + G;
-        res.check = './check.html?' + (s[0] === 'math' ? '' : 'subject=' + s[0] + '&') + 'grade=' + G;
+        res.check = './index.html?' + (s[0] === 'math' ? '' : 'subject=' + s[0] + '&') + 'grade=' + G;
         out.subjects.push(res);
       });
       return out;
