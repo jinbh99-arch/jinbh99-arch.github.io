@@ -9,7 +9,7 @@
   var R=F.entries.map(function(e){var sc=0;if(norm(e.u).indexOf(n)>=0)sc=3;else if(e.k.some(function(k){return norm(k).indexOf(n)>=0||n.indexOf(norm(k))>=0&&norm(k).length>=2}))sc=2;else if(norm(e.t).indexOf(n)>=0)sc=1;return [sc,e]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]||(a[1].sid==='math'?-1:0)-(b[1].sid==='math'?-1:0)||a[1].g-b[1].g||a[1].m-b[1].m}).slice(0,8);
   fr.replaceChildren();var st=el('p','muted',R.length?('“'+q+'” 관련 단원 '+R.length+'개'+(R.length===8?' (상위 8개)':'')):('“'+q+'”와 맞는 단원을 찾지 못했어요. 다른 말로 찾아보세요.'));st.setAttribute('role','status');fr.append(st);
   R.forEach(function(x){var e=x[1];var w=el('div','fres');var a=el('a','fitem');a.href='./curriculum.html?grade='+e.g+'&subject='+e.sid;a.append(el('span','fg',e.g+'학년 '+e.m+'학기'),el('b','',e.s+' · '+e.u),el('span','ft',e.t),el('span','fgo','단원 설명 보기 →'));w.append(a);
-   if(CHK[e.sid]&&CHK[e.sid].indexOf(e.g)>=0){var c=el('a','fcheck',e.g+'학년 '+e.s+' 점검하기 →');c.href='./index.html?'+(e.sid==='math'?'':'subject='+e.sid+'&')+'grade='+e.g;w.append(c)}fr.append(w)});
+   if(CHK[e.sid]&&CHK[e.sid].indexOf(e.g)>=0){var c=el('a','fcheck',e.g+'학년 '+e.s+' 점검하기 →');c.href='./check.html?'+(e.sid==='math'?'':'subject='+e.sid+'&')+'grade='+e.g;w.append(c)}fr.append(w)});
   try{history.replaceState(null,'','?q='+encodeURIComponent(q))}catch(e){}}
  if(fi){var tm;fi.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(function(){find(fi.value)},120)});
   [].forEach.call(document.querySelectorAll('.fchip'),function(b){b.addEventListener('click',function(){fi.value=b.textContent;find(fi.value);fi.focus()})})}
