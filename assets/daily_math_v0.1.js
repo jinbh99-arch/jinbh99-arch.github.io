@@ -185,10 +185,10 @@
     rec.plan.forEach(function (id) {
       var a = rec.ans.filter(function (x) { return x[0] === id; }), o = a.filter(function (x) { return x[1]; }).length;
       var li = el('li'), lk = el('a', '', by[id].name); lk.href = './techtree-math.html?c=' + id;
-      li.append(lk, el('span', '', o + '/' + a.length + (a.length && a[a.length - 1][1] ? ' ✓' : ' · 내일 다시')));
+      li.append(lk, el('span', '', o + '/' + a.length + (a.length && o / a.length >= 0.8 ? ' ✓' : ' · 내일 다시')));
       ul.append(li);
     });
-    box.append(ul, el('p', 'muted small', '마지막 문제를 맞힌 개념은 개념 지도에서 "앎"으로, 틀린 개념은 "다시 볼 개념"으로 바뀌어 내일 다시 나와요.'));
+    box.append(ul, el('p', 'muted small', '최근 6문제 중 5개 이상 맞힌 개념은 개념 지도에서 "앎"으로 바뀌고, 아직인 개념은 "다시 볼 개념"으로 내일 다시 나와요.'));
     var row = el('div', 'row');
     var tt = el('a', 'btn sub', '🧭 개념 지도에서 보기'); tt.href = './techtree-math.html';
     var rp = el('a', 'btn sub', '👪 부모 보고서'); rp.href = './report.html';

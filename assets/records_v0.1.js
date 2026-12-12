@@ -84,15 +84,19 @@
     return ev;
   }
 
-  /* 판단: 직접 푼 기록이 있으면 그것만, 없으면 추정 기록으로. 가장 최근 기록이 맞음이면 앎. */
+  /* 판단(2026-12-11 바꿈): 직접 푼 기록이 있으면 그것만, 없으면 추정 기록으로.
+     - 최근 기록이 3개 이상이면 최근 6개 중 80% 이상(6개면 5개, 3개면 3개) 맞혀야 앎
+     - 기록이 1~2개(진단 결과 등)면 가장 최근 기록이 맞음이면 앎 */
   function status(ev) {
     var g = {}; ev.forEach(function (e) { (g[e.concept] = g[e.concept] || []).push(e); });
     var out = {};
     Object.keys(g).forEach(function (cid) {
       var a = g[cid], d = a.filter(function (e) { return !e.est; }), use = (d.length ? d : a).slice();
       use.sort(function (x, y) { return x.at < y.at ? -1 : x.at > y.at ? 1 : 0; });
-      var last = use[use.length - 1];
-      out[cid] = last.result === 1 ? (d.length ? 'known' : 'likely') : 'review';
+      var w = use.slice(-6), good;
+      if (w.length >= 3) { var sum = 0; w.forEach(function (e) { sum += e.result === 1 ? 1 : 0; }); good = sum / w.length >= 0.8; }
+      else good = w[w.length - 1].result === 1;
+      out[cid] = good ? (d.length ? 'known' : 'likely') : 'review';
     });
     return out;
   }
