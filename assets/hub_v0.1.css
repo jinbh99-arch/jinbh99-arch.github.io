@@ -26,10 +26,10 @@
 .hub .first{display:grid;gap:12px}
 @media(min-width:760px){.hub .first{grid-template-columns:1.1fr 1fr;align-items:center}}
 .hub .first img{display:block;width:100%;height:200px;object-fit:cover;object-position:50% 30%;border-radius:16px}
-.hub ol.steps{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}
-.hub ol.steps li{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--muted)}
-.hub ol.steps b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px}
-.hub ol.steps strong{color:var(--ink)}
+.hub ol.hsteps{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}
+.hub ol.hsteps li{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.hub ol.hsteps b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px}
+.hub ol.hsteps strong{color:var(--ink)}
 /* v0.2 우리 아이 지금 (2026-12-12) */
 .hub .q{display:flex;align-items:center;gap:8px;font-size:17px;margin:0 0 10px}
 .hub .q i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:14px}
