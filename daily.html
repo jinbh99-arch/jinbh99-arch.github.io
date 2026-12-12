@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="진단 결과에 맞춰 매일 20분 수학 문제를 내 주고, 달력에 공부한 날을 표시해요. 푼 결과는 개념 지도와 부모 보고서에 반영돼요.">
+<meta name="description" content="진단 결과에 맞춰 매일 20분 수학·국어·영어·과학·사회 문제를 내 주고, 달력에 공부한 날을 표시해요. 푼 결과는 개념 지도와 부모 보고서에 반영돼요.">
 <link rel="canonical" href="https://jinbh99-arch.github.io/daily.html">
 <script src="./assets/stats_v0.44.js" defer></script>
-<title>오늘의 공부 · 매일 20분 수학 · 우리아이레벨테스트</title>
+<title>오늘의 공부 · 매일 20분 수학·국어·영어·과학·사회 · 우리아이레벨테스트</title>
 <link rel="stylesheet" href="./assets/fonts/pretendard/pretendard_v1.3.9.css">
 <link rel="stylesheet" href="./assets/home_v0.31.css?v=20261210z">
 <style>
@@ -47,6 +47,9 @@
 .dl .streak span{background:#F7F8FA;border-radius:12px;padding:8px 12px;font-size:13.5px}.dl .streak b{font-size:18px;color:var(--navy)}
 .dl .res{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}.dl .res li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding:6px 0;font-size:14.5px}
 .dl .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.dl .ch.long{grid-template-columns:1fr}.dl .ch.long button{font-size:16.5px;text-align:left;padding:10px 14px;line-height:1.45}
+@media(min-width:700px){.dl .ch.long{grid-template-columns:1fr 1fr}}
+.dl .cal td .sc{white-space:nowrap;overflow:hidden;text-overflow:clip}
 @media(max-width:420px){.dl .ch button{font-size:16px;min-height:54px}.dl .cal td{height:46px}.dl .cal td .st{font-size:17px}}
 </style>
 </head>
@@ -60,6 +63,6 @@
 <script src="./assets/diag_math456_gen_v0.1.js?v=20261210g"></script>
 <script src="./assets/children_v0.1.js?v=20261210c"></script>
 <script src="./assets/records_v0.1.js?v=20261211a"></script>
-<script src="./assets/daily_math_v0.1.js?v=20261211a"></script>
+<script src="./assets/daily_v0.2.js?v=20261211a"></script>
 </body>
 </html>
