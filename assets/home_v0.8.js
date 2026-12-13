@@ -6,7 +6,7 @@
  var ICON={korean:'📖',math:'🔢',english:'🔤'};
  var guide,catalog,current=0;
  function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=String(txt);return n}
- function tag(kind){return el('span','tag '+kind,kind==='ai'?'AI 예시':'교육청 자료')}
+ function tag(kind){if(kind==='ai')return document.createTextNode('');return el('span','tag '+kind,kind==='ai'?'AI 예시':'교육청 자료')}
  function chips(list){var ul=el('ul','chips');list.forEach(function(t){ul.append(el('li','',t))});return ul}
  function getJSON(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw Error(u);return r.json()})}
  function renderMap(){
@@ -74,7 +74,7 @@
   [[grade<=4?src.math_1_4:src.math_5_6,'수학 단원'],[src.korean,'국어 단원']].forEach(function(x){var li=el('li');li.append(document.createTextNode(x[1]+': '));var a=el('a','',x[0].title+' '+x[0].pages);a.href=x[0].url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);ul.append(li)});
   if(grade>=3)ul.append(el('li','','영어: '+src.english.title));
   ul.append(el('li','',guide.notice));
-  ul.append(el('li','','‘AI 예시’ 표시는 학부모 이해를 돕기 위해 AI가 쓴 설명·질문으로, 교육부 공식 기준이 아닙니다. 공식 성취기준 원문은 각 과목의 ‘자세히 보기’ 안에서 확인할 수 있어요.'));
+  ul.append(el('li','','쉬운 설명·질문은 학부모 이해를 돕기 위해 AI가 쓴 예시로, 교육부 공식 기준이 아닙니다. 공식 성취기준 원문은 각 과목의 ‘자세히 보기’ 안에서 확인할 수 있어요.'));
   basis.append(ul);
   panel.replaceChildren(head,sum,subs,others,cea,basis);
   if(scroll){try{panel.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){panel.scrollIntoView()}h.focus({preventScroll:true})}
