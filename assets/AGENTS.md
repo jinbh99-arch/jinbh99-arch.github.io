@@ -11,6 +11,7 @@
 - `overview_v0.1.js`: 결과·도울 곳(mychild) 요약(신호등, 뿌리 개념).
 - `children_v0.1.js`: 아이별 기록 전환. 아이를 바꾸면 `OWN` 목록의 키를 `uriai-child:<id>:<키>`로 옮김.
 - `daily_v0.2.js`: 오늘의 공부(daily.html). `xp_v0.1.js`: 개념 기준 경험치·레벨(level.html).
+- `unitwhy_math_v0.1.js`: 수학 단원 카드(concept-math)의 '왜 배울까'(왜 생겼을까·어디에 쓰일까·다음에 뭘 배울까·아이에게 물어볼 말). 3학년 12단원부터(결정 0019). 다음 단원 key는 data/math_graph_v1.0.json의 key와 같아야 하고 tools/ci_check.js가 확인함. 글은 아이 생활 이야기로, 인류사 설명은 짧게.
 - `stats_v0.44.js`: 방문 통계(GoatCounter, 쿠키 없음).
 
 ## 주의
