@@ -23,7 +23,7 @@
 9. **작게 만들어 바로 써 보기.** 큰 기능도 쪼개서 PR 하나씩. 합치기는 jin이 "합쳐줘"라고 할 때만. (0001)
 
 ## 구조
-- 빌드 없음. 순수 HTML/CSS/JS, `.nojekyll`. 페이지는 루트의 `*.html`(약 120개, topic-*·guide-*·flow-*·concept-* 등).
+- 빌드 없음. 순수 HTML/CSS/JS, `.nojekyll`. 페이지는 루트의 `*.html`(118개, topic-*·guide-*·flow-*·concept-* 등).
 - `assets/`: 화면 코드와 공통 CSS → [assets/AGENTS.md](assets/AGENTS.md)
 - `data/`: 교육과정·점검 항목·문제 JSON → [data/AGENTS.md](data/AGENTS.md)
 - `tools/`: Node로 돌리는 점검·시뮬레이션 → [tools/AGENTS.md](tools/AGENTS.md)
@@ -31,7 +31,9 @@
 
 ## 고칠 때 지키는 방법
 - **파일 이름에 버전**(`xp_v0.1.js`). 동작이 크게 바뀌면 새 버전 파일을 만들고 페이지의 `<script src>`를 바꿉니다. 작은 수정은 같은 파일 + 페이지의 `?v=날짜글자` 캐시 값을 올립니다.
-- **메뉴(nav)는 모든 페이지에 같은 문자열**로 들어 있습니다. 바꿀 때는 스크립트로 모든 `*.html`의 `<nav class="nav" ...>...</nav>`를 한꺼번에 교체하고, 페이지마다 `aria-current="page"`만 다르게 둡니다.
+- **메뉴(nav)는 모든 페이지에 같은 문자열**로 들어 있습니다. 바꿀 때는 스크립트로 모든 `*.html`의 `<nav class="nav" ...>...</nav>`를 한꺼번에 교체하고, 페이지마다 `aria-current="page"`만 다르게 둡니다. 예외: `404.html`은 절대경로(`/index.html`), `check.html`·`diag-math-3.html`은 옛 주소를 넘겨 주는 페이지라 메뉴가 없습니다.
+- 기록 키는 **먼저 있는 것을 찾아 다시 씁니다**(`grep -o "uriai-[a-z0-9-]*" assets/*.js`). 개념별 연습 기록은 이미 `uriai-practice-v1`(`{개념ID:[[날짜,1|0]]}`)이 있습니다.
+- 아이 전환: 아이를 바꾸면 `children_v0.1.js`가 지금 아이의 기록을 기본 키 자리로 옮겨 둡니다. 그래서 다른 페이지는 아이를 몰라도 기본 키(`uriai-check-3` 등)만 읽으면 됩니다.
 - 새 localStorage 키를 만들면 `uriai-` 로 시작하고, 아이별로 나눠야 하면 `assets/children_v0.1.js`의 `OWN` 목록에 더합니다.
 - 새 페이지는 `sitemap.html`과 `sitemap.xml`에 더합니다. 시험용 페이지는 `<meta name="robots" content="noindex">`.
 - 쉬운 한국어로 씁니다. 학부모가 읽는 문장에 전문용어를 피합니다.
