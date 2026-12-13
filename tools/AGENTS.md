@@ -7,3 +7,8 @@ Node로 돌리는 점검·시뮬레이션. 사이트에는 쓰이지 않습니�
 - `diag_gen_test.js`, `diag_gen456_test.js`: 수학 진단 문제 생성기 시험.
 
 진단 엔진이나 문제 생성기를 바꾸면 해당 시험을 돌리고 결과를 PR에 적으세요.
+
+## PR 자동 검사 (.github/workflows/pr-check.yml)
+PR을 올리면 GitHub가 자동으로 돌립니다. 빨간불이면 합치기 전에 고칩니다.
+- `ci_check.js`: 위 진단·문제 시험을 돌리고, 잘못 만든 문제나 못 찾은 경우가 있으면 실패.
+- `smoke_pages.js`: 모든 페이지를 휴대폰 폭(390px)으로 열어 스크립트 오류나 없는 파일(404)이 있으면 실패. 로컬에서는 `python3 -m http.server 8765`를 켜고 `node tools/smoke_pages.js .`(브라우저 경로는 `CHROME=` 환경변수).
