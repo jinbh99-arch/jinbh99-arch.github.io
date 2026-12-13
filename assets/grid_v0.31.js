@@ -4,7 +4,7 @@
  var grid=document.getElementById('sgrid'),panel=document.getElementById('cell-panel');if(!grid||!panel)return;
  var Q0=new URLSearchParams(location.search),D={},NAME={korean:'국어',math:'수학',english:'영어',right_living:'바른 생활',ethics:'도덕',wise_living:'슬기로운 생활',social_studies:'사회',science:'과학',joyful_living:'즐거운 생활',physical_education:'체육',music:'음악',art:'미술',practical_arts:'실과',cea:'창의적 체험활동'};
  function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!==undefined)n.textContent=String(x);return n}
- function tag(k,src){return el('span','tag '+k,k==='ai'?'AI 예시':k==='tp'?('교육부 '+(src==='[별책 5] 국어과'?'별책5':'별책8')+' 원문 대조'):'교육청 자료')}
+ function tag(k,src){if(k==='ai')return document.createTextNode('');return el('span','tag '+k,k==='ai'?'AI 예시':k==='tp'?('교육부 '+(src==='[별책 5] 국어과'?'별책5':'별책8')+' 원문 대조'):'교육청 자료')}
  function J(u){return fetch(u,{cache:'no-cache'}).then(function(r){if(!r.ok)throw Error(u);return r.json()})}
  function stdList(list,label){var d=el('details','stds');d.append(el('summary','','관련 성취기준 '+list.length+'개 보기'));var ul=el('ul');
   list.forEach(function(s){var li=el('li');li.append(el('b','',s.code+' '),document.createTextNode(s.text||''));ul.append(li)});d.append(ul,el('p','muted',label));return d}
